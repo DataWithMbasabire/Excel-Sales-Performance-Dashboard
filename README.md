@@ -17,7 +17,7 @@ It transforms sales data into meaningful visual insights to support data-driven 
 
 ## 📸 Dashboard Preview
 
-![Sales Dashboard](images/sales-dashboard.png)
+![Sales Dashboard](Dashboard.png)
 
 ---
 
@@ -68,14 +68,6 @@ This visualization helps identify revenue patterns and periods of strong or weak
 
 A column chart compares revenue across five geographical regions.
 
-| Region | Revenue |
-|--------|---------|
-| Central | $557K |
-| East | $468K |
-| North | $562K |
-| South | $444K |
-| West | $421K |
-
 **Key insights:**
 
 - The **North region** generated the highest revenue at approximately $562K.
@@ -98,9 +90,6 @@ The dashboard analyzes revenue across six product categories:
 **Key insights:**
 
 - Computers generated approximately **$1.35M**, making them the leading product category.
-- Monitors contributed approximately **$527K**.
-- Networking generated approximately **$259K**.
-- Storage contributed approximately **$230K**.
 - Accessories and Office Supplies generated comparatively lower revenue.
 
 This analysis highlights the product categories contributing most to overall sales.
@@ -141,47 +130,6 @@ The dashboard highlights the five highest-revenue products.
 - The Gaming Laptop generated the highest revenue.
 - Laptop products dominate the top-performing product list.
 - Computers represent a major source of revenue.
-
----
-
-## 🎛️ Interactive Dashboard Filters
-
-The dashboard includes interactive slicers and timeline controls.
-
-### Available Filters
-
-**Customer Type**
-- New
-- Returning
-
-**Sales Channel**
-- Corporate Sales
-- Marketplace
-- Online
-- Retail Store
-
-**Region**
-- Central
-- East
-- North
-- South
-- West
-
-**Product Category**
-- Accessories
-- Computers
-- Monitors
-- Networking
-- Office Supplies
-- Storage
-
-**Date Filters**
-- Years
-- Quarters
-- Months
-- Days
-
-These filters allow users to explore sales performance across different business dimensions.
 
 ---
 
