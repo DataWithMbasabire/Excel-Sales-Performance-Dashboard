@@ -163,5 +163,5 @@ Based on the dashboard findings, the following actions could be considered:
 [![ResearchGate](https://img.shields.io/badge/RESEARCHGATE-00CCBB?style=for-the-badge&logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Protogene-Mbasabire)
 
 ---
-### 🌍 Beyond Data, Toward Intelligence.
-#### Transforming Data into Actionable Insights, Informed Decisions, and Meaningful Impact
+####                        🌍 Beyond Data, Toward Intelligence.
+#####   Transforming Data into Actionable Insights, Informed Decisions, and Meaningful Impact
