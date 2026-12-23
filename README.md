@@ -137,25 +137,11 @@ The dashboard highlights the five highest-revenue products.
 
 Based on the dashboard analysis, several important insights emerge:
 
-**1. Strong regional performance**
-
-The North and Central regions contribute the highest revenue, making them important markets for the business.
-
-**2. Computers dominate product revenue**
-
-Computers generate substantially more revenue than other product categories.
-
-**3. Online sales lead revenue contribution**
-
-Online sales represent the largest share of revenue, highlighting the importance of digital sales channels.
-
-**4. Gaming Laptop is the top-performing product**
-
-The Gaming Laptop leads individual product revenue, making it an important product in the sales portfolio.
-
-**5. Monthly revenue fluctuates**
-
-Revenue varies throughout the year, with November recording the highest monthly revenue.
+- **Strong regional performance:** The North and Central regions contribute the highest revenue, making them important markets for the business.
+- **Computers dominate product revenue:** Computers generate substantially more revenue than other product categories.
+- **Online sales lead revenue contribution:** Online sales represent the largest share of revenue, highlighting the importance of digital sales channels.
+- **Gaming Laptop is the top-performing product:** The Gaming Laptop leads individual product revenue, making it an important product in the sales portfolio.
+- **Monthly revenue fluctuates:** Revenue varies throughout the year, with November recording the highest monthly revenue.
 
 ---
 
@@ -163,21 +149,18 @@ Revenue varies throughout the year, with November recording the highest monthly 
 
 Based on the dashboard findings, the following actions could be considered:
 
-1. **Strengthen high-performing regions:** Explore opportunities to maintain growth in the North and Central regions.
-
-2. **Optimize product strategy:** Prioritize inventory planning and marketing analysis for high-revenue computer products.
-
-3. **Improve underperforming categories:** Investigate factors contributing to lower revenue in Accessories and Office Supplies.
-
-4. **Enhance sales channel performance:** Examine opportunities to improve Marketplace sales while maintaining strong Online performance.
-
-5. **Investigate monthly revenue fluctuations:** Analyze the factors contributing to revenue peaks and declines.
+- **Strengthen high-performing regions:** Explore opportunities to maintain growth in the North and Central regions.
+- **Optimize product strategy:** Prioritize inventory planning and marketing analysis for high-revenue computer products.
+- **Improve underperforming categories:** Investigate factors contributing to lower revenue in Accessories and Office Supplies.
+- **Enhance sales channel performance:** Examine opportunities to improve Marketplace sales while maintaining strong Online performance.
+- **Investigate monthly revenue fluctuations:** Analyze the factors contributing to revenue peaks and declines.
 
 ---
 
 ## 📬 Connect With Me
 
-[![ResearchGate](https://img.shields.io/badge/ResearchGate-00CCBB?style=for-the-badge&logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Protogene-Mbasabire)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/protogene-mbasabire-46184a120/)
+[![ResearchGate](https://img.shields.io/badge/RESEARCHGATE-00CCBB?style=for-the-badge&logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Protogene-Mbasabire)
 
 ---
 ### 📊 Turning Data into Actionable Business Insights
