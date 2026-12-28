@@ -9,127 +9,95 @@
 
 This project presents an **interactive Sales Performance Dashboard developed using Microsoft Excel**.
 
-The dashboard provides a comprehensive overview of sales performance, enabling users to monitor key performance indicators (KPIs), analyze revenue trends, evaluate product performance, and explore sales distribution across different regions and sales channels.
+The dashboard provides a comprehensive overview of sales performance, enabling users to monitor key performance indicators (KPIs), analyze revenue trends, evaluate product performance, and explore sales distribution across different regions and sales channels. 
+
+The project demonstrates an end-to-end reporting workflow using **PivotTables, PivotCharts, slicers, and timelines** to monitor sales performance across key business dimensions.
 
 It transforms sales data into meaningful visual insights to support data-driven business decisions.
 
----
+## 🎯 Business Objective
 
-## 📸 Dashboard Preview
+A sales manager needs a consolidated view of performance to answer questions such as:
 
-![Sales Dashboard](Dashboard.png)
+- How much revenue has the business generated?
+- How many orders were placed, and how many units were sold?
+- What is the average order value?
+- How does sales performance change over time?
+- Which regions, product categories, and sales channels perform best?
+- What are the top five products?
 
----
+The dashboard brings these questions together in one interactive reporting view.
 
-## 🎯 Project Objectives
+## 🖼️ Dashboard Preview
 
-The primary objectives of this project are to:
-
-- Monitor overall sales performance using key business metrics.
-- Analyze monthly revenue trends.
-- Compare revenue performance across geographical regions.
-- Identify top-performing product categories.
-- Evaluate revenue contributions from different sales channels.
-- Identify the top five products generating the highest revenue.
-- Enable interactive exploration of sales data using dynamic filters.
-
----
-
-## 📊 Key Performance Indicators (KPIs)
-
-The dashboard highlights four key performance indicators:
-
-| KPI | Value |
-|-----|-------|
-| 💰 Total Revenue | $2.45M |
-| 🛒 Total Orders | 2,000 |
-| 📦 Quantity Sold | 5,552 |
-| 💳 Average Order Value | $1.23K |
-
-These metrics provide a high-level overview of business performance.
-
----
+![Sales dashboard preview](dashboard.png)
 
 ## 📈 Dashboard Features
 
-### 1. 📅 Monthly Revenue Analysis
+### Key Performance Indicators (KPIs)
 
-The dashboard includes a line chart displaying monthly revenue trends.
+- **Total Revenue:** Overall sales value
+- **Total Orders:** Number of orders
+- **Quantity Sold:** Total units sold
+- **Average Order Value:** Revenue per order
 
-**Key observations:**
+### Interactive Analysis
 
-- November recorded the highest monthly revenue at approximately **$274K**.
-- July recorded the lowest monthly revenue around **$151K**.
-- There is a revenue fluctuation throughout the year.
+- **Sales Trends:** Track performance over time
+- **Regional Performance:** Compare sales across regions
+- **Category Performance:** Explore product category contributions
+- **Sales Channels:** Compare sales by channel
+- **Top 5 Products:** Highlight leading products
+- **Slicers and Timelines:** Filter the dashboard interactively
 
-This visualization helps identify revenue patterns and periods of strong or weak sales performance.
+## 🛠️ Tools & Techniques
 
-### 2. 🌍 Revenue by Region
+| Tool / Technique | Purpose |
+| --- | --- |
+| Microsoft Excel | Data analysis and dashboard development |
+| PivotTables | Aggregate and summarize sales data |
+| PivotCharts | Visualize business metrics and comparisons |
+| Slicers | Filter dashboard views by business dimensions |
+| Timelines | Explore performance across time periods |
+| KPI Cards | Surface key sales metrics at a glance |
 
-A column chart compares revenue across five geographical regions.
+## 📁 Workbook Structure
 
-**Key insights:**
+| Worksheet | Description |
+| --- | --- |
+| `README` | Introduction and navigation notes |
+| `Dashboard_Plan` | Business questions and dashboard planning |
+| `Sales_Data` | Source sales dataset |
+| `Supporting_Pivots` | PivotTables powering the KPIs and charts |
+| `Sales_Dashboard` | Final interactive dashboard |
 
-- The **North region** generated the highest revenue at approximately $562K.
-- The **Central region** followed closely with $557K.
-- The **West region** recorded the lowest revenue around $421K.
+## 🔄 Project Workflow
 
-These insights help identify regional performance differences.
+1. **Understand the business questions:** Identify the KPIs and breakdowns the manager needs.
+2. **Review the source data:** Explore the sales records and available dimensions.
+3. **Build supporting PivotTables:** Summarize the data for each KPI and chart.
+4. **Create dashboard visuals:** Connect the PivotTables to PivotCharts and KPI cards.
+5. **Enable interaction:** Use slicers and timelines to explore different views.
+6. **Review the dashboard:** Check that each element answers a defined business question.
 
-### 3. 🛍️ Revenue by Product Category
+## 🚀 How to Explore the Dashboard
 
-The dashboard analyzes revenue across six product categories:
+1. Download [`Excel_Sales_Performance_Dashboard.xlsx`](Excel_Sales_Performance_Dashboard.xlsx) from this repository.
+2. Open the workbook in **Microsoft Excel**.
+3. Start with the `README` and `Dashboard_Plan` worksheets.
+4. Review `Sales_Data` and `Supporting_Pivots` to understand the reporting structure.
+5. Open `Sales_Dashboard` to explore the final report.
+6. Use the slicers and timeline controls to filter the analysis.
 
-- Computers
-- Monitors
-- Networking
-- Storage
-- Accessories
-- Office Supplies
+> **Tip:** Download and open the workbook in desktop Excel for the intended interactive experience. GitHub's file preview does not provide the full dashboard functionality.
 
-**Key insights:**
+## 💡 What This Project Demonstrates
 
-- Computers generated approximately **$1.35M**, making them the leading product category.
-- Accessories and Office Supplies generated comparatively lower revenue.
-
-This analysis highlights the product categories contributing most to overall sales.
-
-### 4. 🏪 Revenue by Sales Channel
-
-A doughnut chart illustrates the distribution of revenue across four sales channels:
-
-| Sales Channel | Revenue Contribution |
-|---------------|----------------------|
-| Online | 32% |
-| Corporate Sales | 29% |
-| Retail Store | 26% |
-| Marketplace | 13% |
-
-**Key insights:**
-
-- Online sales contributed the largest share of revenue.
-- Corporate Sales represented the second-largest contribution.
-- Marketplace recorded the smallest revenue share.
-
-This analysis supports the evaluation of sales channel performance.
-
-### 5. 🏆 Top 5 Products by Revenue
-
-The dashboard highlights the five highest-revenue products.
-
-| Rank | Product | Revenue |
-|------|---------|---------|
-| 1 | Gaming Laptop | $433K |
-| 2 | Laptop Air 13 | $274K |
-| 3 | Laptop Pro 14 | $263K |
-| 4 | All-in-One PC | $255K |
-| 5 | Ultrawide Monitor | $191K |
-
-**Key insights:**
-
-- The Gaming Laptop generated the highest revenue.
-- Laptop products dominate the top-performing product list.
-- Computers represent a major source of revenue.
+- Translating business questions into measurable KPIs
+- Structuring an Excel reporting workflow from raw data to dashboard
+- Using PivotTables as the analytical layer behind visuals
+- Creating interactive reports for management review
+- Communicating sales performance through clear, focused visualizations
 
 ---
 
