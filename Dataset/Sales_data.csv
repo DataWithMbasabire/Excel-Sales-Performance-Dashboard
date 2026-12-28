@@ -1,0 +1,2001 @@
+Order ID,Date,Region,Sales Channel,Customer Type,Product Category,Product,Salesperson,Quantity,Unit Price,Discount,Revenue
+ORD-1001,01-09-26,West,Online,New,Accessories,Mouse Pad,Sofia Tan,3,14.55,0%,43.65
+ORD-1002,17-03-26,East,Retail Store,Returning,Storage,Memory Card 256GB,Nora Chen,2,90,3%,174.6
+ORD-1003,06-10-26,West,Online,New,Networking,Ethernet Cable,Ben Ho,1,19.4,0%,19.4
+ORD-1004,26-08-26,North,Retail Store,New,Networking,Wi-Fi Router,Aisha Lim,5,280,5%,1330
+ORD-1005,23-08-26,North,Corporate Sales,Returning,Networking,Mesh Wi-Fi Set,Aisha Lim,6,727.5,5%,4146.75
+ORD-1006,12-03-26,North,Online,Returning,Storage,External HDD 2TB,Daniel Wong,1,320,5%,304
+ORD-1007,08-09-26,West,Marketplace,Returning,Accessories,Wireless Mouse,Priya Shah,2,45.9,0%,91.8
+ORD-1008,11-11-26,North,Retail Store,Returning,Storage,External HDD 2TB,Daniel Wong,1,320,15%,272
+ORD-1009,19-04-26,East,Retail Store,Returning,Networking,Mesh Wi-Fi Set,Nora Chen,1,795,0%,795
+ORD-1010,06-03-26,Central,Retail Store,New,Computers,Gaming Laptop,Chloe Lim,4,4200,10%,15120
+ORD-1011,04-09-26,West,Retail Store,New,Storage,External SSD 1TB,Priya Shah,2,450,5%,855
+ORD-1012,09-11-26,Central,Corporate Sales,Returning,Computers,Desktop Mini,Kevin Yap,1,1800,15%,1530
+ORD-1013,30-12-26,East,Online,New,Accessories,Laptop Stand,Grace Ng,1,38,5%,36.1
+ORD-1014,03-12-26,West,Marketplace,Returning,Monitors,27-inch Monitor,Sofia Tan,2,850,20%,1360
+ORD-1015,28-04-26,East,Marketplace,Returning,Storage,External HDD 2TB,Amir Hassan,2,320,10%,576
+ORD-1016,17-06-26,East,Online,New,Accessories,Webcam,Grace Ng,3,80,0%,240
+ORD-1017,08-09-26,North,Online,New,Monitors,Ultrawide Monitor,Daniel Wong,1,1590,0%,1590
+ORD-1018,08-08-26,Central,Marketplace,New,Accessories,USB-C Hub,Kevin Yap,2,56.1,8%,103.22
+ORD-1019,21-01-26,Central,Online,Returning,Computers,Laptop Pro 14,Chloe Lim,1,3200,5%,3040
+ORD-1020,09-06-26,East,Marketplace,New,Office Supplies,Sticky Notes,Nora Chen,1,7.76,20%,6.21
+ORD-1021,30-12-26,West,Online,Returning,Monitors,Portable Monitor,Ben Ho,1,665,0%,665
+ORD-1022,26-04-26,Central,Online,Returning,Storage,Memory Card 256GB,Chloe Lim,1,90,3%,87.3
+ORD-1023,18-08-26,North,Online,New,Monitors,27-inch Monitor,Mei Tan,4,807.5,0%,3230
+ORD-1024,03-01-26,West,Online,New,Office Supplies,Pen Pack,Priya Shah,3,11.4,3%,33.17
+ORD-1025,11-08-26,Central,Online,Returning,Accessories,USB-C Hub,Hafiz Rahman,4,55,3%,213.4
+ORD-1026,30-12-26,North,Retail Store,Returning,Networking,Wi-Fi Router,Aisha Lim,3,280,3%,814.8
+ORD-1027,29-11-26,South,Online,Returning,Monitors,Ultrawide Monitor,Jason Lee,2,1425,8%,2622
+ORD-1028,05-02-26,South,Marketplace,Returning,Accessories,Laptop Stand,Jason Lee,4,38,3%,147.44
+ORD-1029,17-11-26,East,Marketplace,Returning,Accessories,USB-C Hub,Nora Chen,1,55,5%,52.25
+ORD-1030,09-09-26,North,Retail Store,Returning,Monitors,24-inch Monitor,Mei Tan,4,562.6,8%,2070.37
+ORD-1031,27-07-26,South,Retail Store,Returning,Accessories,Laptop Stand,Raj Kumar,6,36.1,3%,210.1
+ORD-1032,12-09-26,Central,Marketplace,Returning,Storage,External HDD 2TB,Chloe Lim,5,320,20%,1280
+ORD-1033,01-11-26,North,Marketplace,Returning,Computers,Laptop Air 13,Aisha Lim,1,2500,10%,2250
+ORD-1034,28-11-26,East,Online,Returning,Computers,Laptop Air 13,Amir Hassan,1,2500,5%,2375
+ORD-1035,03-04-26,Central,Online,Returning,Computers,All-in-One PC,Hafiz Rahman,3,3060,0%,9180
+ORD-1036,31-03-26,Central,Online,Returning,Computers,Desktop Mini,Hafiz Rahman,1,1872,5%,1778.4
+ORD-1037,07-11-26,South,Corporate Sales,New,Networking,Mesh Wi-Fi Set,Farah Ali,6,765,20%,3672
+ORD-1038,22-08-26,Central,Corporate Sales,New,Computers,Gaming Laptop,Chloe Lim,1,4284,5%,4069.8
+ORD-1039,22-03-26,Central,Corporate Sales,Returning,Monitors,Ultrawide Monitor,Hafiz Rahman,2,1560,0%,3120
+ORD-1040,26-03-26,East,Corporate Sales,Returning,Monitors,27-inch Monitor,Grace Ng,3,901,20%,2162.4
+ORD-1041,03-03-26,South,Corporate Sales,Returning,Computers,Laptop Air 13,Raj Kumar,1,2500,3%,2425
+ORD-1042,16-01-26,East,Corporate Sales,Returning,Networking,Mesh Wi-Fi Set,Grace Ng,7,780,5%,5187
+ORD-1043,29-09-26,West,Corporate Sales,New,Monitors,27-inch Monitor,Sofia Tan,1,901,5%,855.95
+ORD-1044,26-06-26,East,Retail Store,Returning,Computers,Gaming Laptop,Nora Chen,2,4368,8%,8037.12
+ORD-1045,16-10-26,East,Corporate Sales,Returning,Computers,All-in-One PC,Nora Chen,1,3180,5%,3021
+ORD-1046,08-09-26,South,Online,Returning,Accessories,Keyboard,Raj Kumar,4,67.6,8%,248.77
+ORD-1047,11-06-26,East,Retail Store,New,Monitors,24-inch Monitor,Amir Hassan,1,603.2,20%,482.56
+ORD-1048,28-10-26,Central,Marketplace,Returning,Storage,External HDD 2TB,Chloe Lim,1,339.2,5%,322.24
+ORD-1049,22-06-26,West,Retail Store,New,Monitors,27-inch Monitor,Priya Shah,4,807.5,10%,2907
+ORD-1050,21-01-26,East,Marketplace,New,Accessories,Laptop Stand,Amir Hassan,2,38,5%,72.2
+ORD-1051,27-04-26,East,Marketplace,Returning,Storage,External SSD 1TB,Grace Ng,1,459,0%,459
+ORD-1052,01-01-26,Central,Online,New,Accessories,Keyboard,Chloe Lim,3,68.9,5%,196.37
+ORD-1053,09-06-26,West,Online,Returning,Storage,External SSD 1TB,Sofia Tan,7,450,3%,3055.5
+ORD-1054,19-12-26,West,Marketplace,Returning,Storage,External SSD 1TB,Priya Shah,1,450,15%,382.5
+ORD-1055,04-08-26,Central,Retail Store,New,Monitors,Ultrawide Monitor,Hafiz Rahman,2,1455,3%,2822.7
+ORD-1056,04-11-26,East,Online,Returning,Monitors,27-inch Monitor,Grace Ng,1,884,8%,813.28
+ORD-1057,26-04-26,Central,Corporate Sales,Returning,Office Supplies,Sticky Notes,Chloe Lim,5,8,5%,38
+ORD-1058,15-04-26,South,Retail Store,Returning,Computers,Laptop Pro 14,Raj Kumar,2,3392,3%,6580.48
+ORD-1059,09-05-26,South,Marketplace,Returning,Accessories,Wireless Mouse,Farah Ali,1,45,10%,40.5
+ORD-1060,08-07-26,West,Corporate Sales,Returning,Office Supplies,Notebook Set,Ben Ho,4,25,10%,90
+ORD-1061,12-09-26,East,Retail Store,Returning,Office Supplies,Desk Organizer,Amir Hassan,4,35.7,3%,138.52
+ORD-1062,24-03-26,North,Online,Returning,Storage,External HDD 2TB,Daniel Wong,1,320,5%,304
+ORD-1063,25-08-26,East,Online,New,Accessories,Keyboard,Grace Ng,1,66.3,0%,66.3
+ORD-1064,02-02-26,Central,Retail Store,Returning,Accessories,USB-C Hub,Hafiz Rahman,5,53.35,8%,245.41
+ORD-1065,11-06-26,North,Online,Returning,Monitors,24-inch Monitor,Daniel Wong,1,603.2,10%,542.88
+ORD-1066,05-01-26,Central,Marketplace,New,Accessories,Webcam,Chloe Lim,3,83.2,10%,224.64
+ORD-1067,13-10-26,East,Retail Store,Returning,Networking,Ethernet Cable,Nora Chen,3,19,10%,51.3
+ORD-1068,09-08-26,West,Online,New,Accessories,Wireless Mouse,Ben Ho,2,46.8,5%,88.92
+ORD-1069,10-01-26,West,Corporate Sales,Returning,Storage,USB Drive 128GB,Priya Shah,6,60,8%,331.2
+ORD-1070,09-03-26,Central,Online,New,Computers,All-in-One PC,Hafiz Rahman,1,3000,5%,2850
+ORD-1071,09-09-26,East,Retail Store,New,Accessories,USB-C Hub,Nora Chen,3,56.1,0%,168.3
+ORD-1072,27-12-26,Central,Retail Store,New,Office Supplies,Desk Organizer,Kevin Yap,4,33.25,3%,129.01
+ORD-1073,30-09-26,South,Marketplace,Returning,Office Supplies,Notebook Set,Jason Lee,2,26.5,5%,50.35
+ORD-1074,06-02-26,South,Corporate Sales,New,Networking,Wi-Fi Router,Raj Kumar,3,296.8,5%,845.88
+ORD-1075,13-12-26,Central,Marketplace,New,Office Supplies,Printer Paper,Kevin Yap,1,18.72,8%,17.22
+ORD-1076,21-10-26,East,Online,New,Accessories,Laptop Stand,Nora Chen,6,40.28,5%,229.6
+ORD-1077,20-12-26,Central,Corporate Sales,New,Accessories,USB-C Hub,Chloe Lim,4,53.35,15%,181.39
+ORD-1078,04-06-26,West,Online,Returning,Accessories,Mouse Pad,Ben Ho,2,15,8%,27.6
+ORD-1079,18-04-26,North,Online,Returning,Storage,External HDD 2TB,Aisha Lim,2,310.4,10%,558.72
+ORD-1080,26-05-26,East,Marketplace,New,Accessories,Webcam,Amir Hassan,5,84.8,5%,402.8
+ORD-1081,18-05-26,West,Online,Returning,Office Supplies,Pen Pack,Sofia Tan,1,12.48,10%,11.23
+ORD-1082,16-05-26,West,Marketplace,Returning,Storage,External HDD 2TB,Priya Shah,7,339.2,3%,2303.17
+ORD-1083,04-05-26,Central,Retail Store,Returning,Monitors,27-inch Monitor,Chloe Lim,3,884,20%,2121.6
+ORD-1084,09-06-26,South,Corporate Sales,Returning,Networking,Network Switch,Farah Ali,8,183.6,15%,1248.48
+ORD-1085,02-11-26,East,Online,Returning,Accessories,Keyboard,Grace Ng,2,63.05,3%,122.32
+ORD-1086,04-09-26,East,Corporate Sales,Returning,Accessories,Wireless Mouse,Nora Chen,5,45,5%,213.75
+ORD-1087,19-07-26,West,Online,New,Storage,Memory Card 256GB,Sofia Tan,3,90,5%,256.5
+ORD-1088,09-06-26,East,Corporate Sales,Returning,Monitors,Ultrawide Monitor,Grace Ng,1,1500,20%,1200
+ORD-1089,14-04-26,West,Retail Store,New,Networking,Network Switch,Priya Shah,1,174.6,5%,165.87
+ORD-1090,23-04-26,South,Marketplace,Returning,Accessories,Webcam,Farah Ali,6,76,10%,410.4
+ORD-1091,08-10-26,East,Online,Returning,Storage,External HDD 2TB,Amir Hassan,6,310.4,8%,1713.41
+ORD-1092,02-10-26,East,Corporate Sales,New,Computers,Gaming Laptop,Amir Hassan,1,4200,10%,3780
+ORD-1093,30-07-26,South,Online,Returning,Networking,Ethernet Cable,Raj Kumar,5,20.4,5%,96.9
+ORD-1094,31-03-26,North,Corporate Sales,Returning,Monitors,Ultrawide Monitor,Daniel Wong,3,1455,0%,4365
+ORD-1095,12-02-26,West,Corporate Sales,Returning,Office Supplies,Desk Organizer,Priya Shah,8,33.95,8%,249.87
+ORD-1096,18-11-26,South,Retail Store,Returning,Storage,Memory Card 256GB,Raj Kumar,3,90,3%,261.9
+ORD-1097,10-12-26,Central,Online,New,Monitors,Portable Monitor,Kevin Yap,1,742,20%,593.6
+ORD-1098,14-12-26,East,Corporate Sales,Returning,Storage,Memory Card 256GB,Grace Ng,13,93.6,5%,1155.96
+ORD-1099,15-05-26,East,Online,Returning,Networking,Ethernet Cable,Nora Chen,1,20.4,3%,19.79
+ORD-1100,27-12-26,East,Corporate Sales,Returning,Monitors,24-inch Monitor,Nora Chen,3,551,5%,1570.35
+ORD-1101,07-10-26,North,Corporate Sales,New,Computers,Laptop Air 13,Daniel Wong,2,2550,10%,4590
+ORD-1102,28-01-26,Central,Marketplace,Returning,Office Supplies,Notebook Set,Chloe Lim,1,23.75,5%,22.56
+ORD-1103,01-08-26,North,Online,Returning,Monitors,24-inch Monitor,Daniel Wong,1,614.8,5%,584.06
+ORD-1104,17-02-26,North,Retail Store,Returning,Office Supplies,Sticky Notes,Mei Tan,2,8,20%,12.8
+ORD-1105,28-12-26,South,Corporate Sales,Returning,Networking,Wi-Fi Router,Raj Kumar,5,271.6,3%,1317.26
+ORD-1106,21-04-26,East,Corporate Sales,Returning,Monitors,Ultrawide Monitor,Grace Ng,2,1590,5%,3021
+ORD-1107,21-02-26,West,Corporate Sales,Returning,Computers,Gaming Laptop,Ben Ho,1,4200,15%,3570
+ORD-1108,04-06-26,South,Online,New,Networking,Network Switch,Farah Ali,1,174.6,3%,169.36
+ORD-1109,24-02-26,South,Online,New,Networking,Ethernet Cable,Farah Ali,2,19.4,10%,34.92
+ORD-1110,24-11-26,North,Online,New,Accessories,Webcam,Mei Tan,1,80,8%,73.6
+ORD-1111,18-05-26,South,Corporate Sales,Returning,Office Supplies,Sticky Notes,Jason Lee,8,7.6,10%,54.72
+ORD-1112,06-04-26,South,Corporate Sales,Returning,Computers,Laptop Air 13,Raj Kumar,1,2500,5%,2375
+ORD-1113,01-10-26,North,Retail Store,Returning,Monitors,27-inch Monitor,Daniel Wong,1,867,3%,840.99
+ORD-1114,29-08-26,North,Online,Returning,Storage,USB Drive 128GB,Aisha Lim,3,63.6,5%,181.26
+ORD-1115,07-06-26,West,Online,Returning,Accessories,Mouse Pad,Sofia Tan,3,15.9,5%,45.32
+ORD-1116,20-06-26,North,Online,Returning,Storage,USB Drive 128GB,Daniel Wong,2,60,0%,120
+ORD-1117,05-06-26,South,Corporate Sales,Returning,Office Supplies,Desk Organizer,Farah Ali,6,33.95,15%,173.15
+ORD-1118,30-01-26,North,Online,Returning,Computers,Gaming Laptop,Aisha Lim,1,4200,0%,4200
+ORD-1119,31-03-26,East,Marketplace,Returning,Accessories,Wireless Mouse,Nora Chen,2,45,5%,85.5
+ORD-1120,10-06-26,West,Online,Returning,Accessories,Mouse Pad,Ben Ho,3,14.55,5%,41.47
+ORD-1121,31-05-26,Central,Marketplace,New,Accessories,Keyboard,Kevin Yap,3,65,10%,175.5
+ORD-1122,25-02-26,West,Retail Store,Returning,Monitors,Ultrawide Monitor,Ben Ho,1,1530,0%,1530
+ORD-1123,26-09-26,South,Online,Returning,Computers,Gaming Laptop,Raj Kumar,1,3990,10%,3591
+ORD-1124,28-09-26,North,Retail Store,Returning,Monitors,24-inch Monitor,Mei Tan,4,614.8,8%,2262.46
+ORD-1125,16-05-26,East,Marketplace,Returning,Office Supplies,Desk Organizer,Nora Chen,3,33.95,3%,98.79
+ORD-1126,15-09-26,East,Retail Store,Returning,Office Supplies,Printer Paper,Nora Chen,4,18.72,8%,68.89
+ORD-1127,21-10-26,South,Online,Returning,Computers,Desktop Mini,Raj Kumar,1,1800,8%,1656
+ORD-1128,10-12-26,Central,Corporate Sales,Returning,Monitors,24-inch Monitor,Hafiz Rahman,2,580,10%,1044
+ORD-1129,22-11-26,West,Marketplace,Returning,Office Supplies,Notebook Set,Ben Ho,3,26,0%,78
+ORD-1130,07-03-26,South,Corporate Sales,New,Networking,Mesh Wi-Fi Set,Jason Lee,5,727.5,10%,3273.75
+ORD-1131,27-10-26,West,Retail Store,Returning,Office Supplies,Sticky Notes,Sofia Tan,3,8,0%,24
+ORD-1132,25-11-26,West,Marketplace,Returning,Accessories,Laptop Stand,Priya Shah,7,38,10%,239.4
+ORD-1133,08-10-26,East,Online,Returning,Monitors,27-inch Monitor,Amir Hassan,2,867,8%,1595.28
+ORD-1134,10-06-26,West,Retail Store,Returning,Accessories,Keyboard,Ben Ho,5,65,0%,325
+ORD-1135,18-11-26,Central,Corporate Sales,Returning,Computers,Laptop Pro 14,Chloe Lim,1,3200,20%,2560
+ORD-1136,03-11-26,Central,Online,Returning,Computers,Laptop Pro 14,Chloe Lim,1,3328,8%,3061.76
+ORD-1137,03-06-26,South,Online,Returning,Office Supplies,Desk Organizer,Farah Ali,1,35,5%,33.25
+ORD-1138,05-09-26,West,Retail Store,Returning,Office Supplies,Notebook Set,Priya Shah,1,25,0%,25
+ORD-1139,14-08-26,North,Online,New,Accessories,USB-C Hub,Aisha Lim,1,58.3,10%,52.47
+ORD-1140,01-08-26,West,Retail Store,Returning,Computers,Laptop Pro 14,Priya Shah,1,3264,5%,3100.8
+ORD-1141,17-09-26,Central,Online,Returning,Monitors,24-inch Monitor,Hafiz Rahman,3,603.2,0%,1809.6
+ORD-1142,09-12-26,West,Online,New,Accessories,Mouse Pad,Ben Ho,4,14.55,10%,52.38
+ORD-1143,12-02-26,East,Marketplace,New,Office Supplies,Printer Paper,Nora Chen,3,19.08,15%,48.65
+ORD-1144,15-09-26,North,Online,Returning,Office Supplies,Desk Organizer,Daniel Wong,3,35,20%,84
+ORD-1145,02-06-26,West,Online,New,Storage,USB Drive 128GB,Ben Ho,1,60,8%,55.2
+ORD-1146,29-10-26,Central,Online,New,Storage,USB Drive 128GB,Chloe Lim,5,60,8%,276
+ORD-1147,27-06-26,North,Online,New,Computers,Desktop Mini,Mei Tan,1,1800,10%,1620
+ORD-1148,12-09-26,East,Corporate Sales,Returning,Monitors,Portable Monitor,Nora Chen,2,700,10%,1260
+ORD-1149,21-02-26,South,Retail Store,Returning,Accessories,Wireless Mouse,Farah Ali,5,45,8%,207
+ORD-1150,03-01-26,North,Corporate Sales,Returning,Networking,Wi-Fi Router,Aisha Lim,8,280,20%,1792
+ORD-1151,03-06-26,East,Retail Store,Returning,Storage,External HDD 2TB,Grace Ng,1,310.4,5%,294.88
+ORD-1152,18-06-26,North,Corporate Sales,Returning,Computers,All-in-One PC,Mei Tan,1,3000,20%,2400
+ORD-1153,28-02-26,North,Online,Returning,Networking,Ethernet Cable,Aisha Lim,4,20.4,5%,77.52
+ORD-1154,28-11-26,North,Corporate Sales,Returning,Computers,Desktop Mini,Mei Tan,1,1800,5%,1710
+ORD-1155,16-04-26,North,Retail Store,Returning,Office Supplies,Sticky Notes,Aisha Lim,3,8,0%,24
+ORD-1156,23-06-26,West,Retail Store,Returning,Office Supplies,Notebook Set,Ben Ho,7,25,10%,157.5
+ORD-1157,17-06-26,South,Marketplace,Returning,Storage,External HDD 2TB,Raj Kumar,2,320,20%,512
+ORD-1158,17-11-26,North,Online,New,Storage,USB Drive 128GB,Daniel Wong,5,60,5%,285
+ORD-1159,09-12-26,North,Online,Returning,Monitors,27-inch Monitor,Daniel Wong,1,850,10%,765
+ORD-1160,30-05-26,East,Marketplace,New,Accessories,Mouse Pad,Amir Hassan,3,15,10%,40.5
+ORD-1161,01-08-26,East,Retail Store,New,Networking,Network Switch,Amir Hassan,5,180,8%,828
+ORD-1162,23-06-26,North,Retail Store,Returning,Accessories,Webcam,Daniel Wong,2,80,10%,144
+ORD-1163,12-12-26,Central,Online,Returning,Monitors,Ultrawide Monitor,Chloe Lim,1,1500,5%,1425
+ORD-1164,02-03-26,South,Retail Store,Returning,Computers,Laptop Air 13,Raj Kumar,3,2550,8%,7038
+ORD-1165,16-10-26,Central,Retail Store,Returning,Monitors,24-inch Monitor,Chloe Lim,2,603.2,20%,965.12
+ORD-1166,02-08-26,North,Retail Store,Returning,Storage,Memory Card 256GB,Aisha Lim,3,90,10%,243
+ORD-1167,09-02-26,West,Corporate Sales,Returning,Monitors,27-inch Monitor,Priya Shah,2,867,0%,1734
+ORD-1168,18-06-26,South,Marketplace,Returning,Accessories,Wireless Mouse,Jason Lee,2,46.8,20%,74.88
+ORD-1169,25-12-26,North,Retail Store,Returning,Accessories,Wireless Mouse,Daniel Wong,4,45,15%,153
+ORD-1170,20-06-26,Central,Online,Returning,Computers,Gaming Laptop,Kevin Yap,1,4200,8%,3864
+ORD-1171,23-07-26,East,Retail Store,New,Computers,Laptop Pro 14,Grace Ng,1,3328,8%,3061.76
+ORD-1172,21-11-26,North,Retail Store,Returning,Office Supplies,Sticky Notes,Mei Tan,4,8,10%,28.8
+ORD-1173,24-07-26,East,Marketplace,New,Storage,External SSD 1TB,Amir Hassan,1,436.5,5%,414.68
+ORD-1174,23-03-26,North,Retail Store,Returning,Monitors,24-inch Monitor,Daniel Wong,2,580,5%,1102
+ORD-1175,13-06-26,South,Online,Returning,Computers,Desktop Mini,Raj Kumar,1,1800,5%,1710
+ORD-1176,10-04-26,North,Marketplace,New,Accessories,Keyboard,Daniel Wong,2,68.9,5%,130.91
+ORD-1177,04-04-26,East,Retail Store,Returning,Computers,Desktop Mini,Grace Ng,1,1800,3%,1746
+ORD-1178,15-02-26,West,Corporate Sales,New,Office Supplies,Desk Organizer,Priya Shah,3,35,8%,96.6
+ORD-1179,02-04-26,West,Retail Store,Returning,Accessories,USB-C Hub,Sofia Tan,4,56.1,0%,224.4
+ORD-1180,18-01-26,Central,Online,Returning,Office Supplies,Printer Paper,Hafiz Rahman,3,19.08,10%,51.52
+ORD-1181,21-05-26,North,Corporate Sales,Returning,Computers,Laptop Pro 14,Mei Tan,1,3200,15%,2720
+ORD-1182,13-12-26,Central,Online,Returning,Office Supplies,Desk Organizer,Chloe Lim,1,33.25,10%,29.93
+ORD-1183,11-12-26,South,Marketplace,Returning,Monitors,27-inch Monitor,Farah Ali,1,901,15%,765.85
+ORD-1184,15-03-26,West,Corporate Sales,New,Computers,Desktop Mini,Ben Ho,1,1800,15%,1530
+ORD-1185,17-11-26,South,Retail Store,New,Networking,Network Switch,Farah Ali,6,183.6,0%,1101.6
+ORD-1186,25-04-26,South,Online,Returning,Monitors,Ultrawide Monitor,Raj Kumar,2,1530,0%,3060
+ORD-1187,06-06-26,South,Retail Store,Returning,Storage,USB Drive 128GB,Farah Ali,3,58.2,20%,139.68
+ORD-1188,08-08-26,Central,Retail Store,Returning,Networking,Ethernet Cable,Kevin Yap,4,20.8,15%,70.72
+ORD-1189,27-11-26,North,Online,Returning,Office Supplies,Notebook Set,Daniel Wong,3,26.5,8%,73.14
+ORD-1190,27-02-26,East,Retail Store,Returning,Accessories,Laptop Stand,Grace Ng,1,40.28,3%,39.07
+ORD-1191,29-07-26,East,Marketplace,Returning,Monitors,Portable Monitor,Amir Hassan,2,665,10%,1197
+ORD-1192,13-10-26,South,Online,New,Accessories,USB-C Hub,Raj Kumar,4,56.1,5%,213.18
+ORD-1193,03-12-26,Central,Retail Store,New,Accessories,Keyboard,Hafiz Rahman,2,67.6,15%,114.92
+ORD-1194,30-11-26,South,Online,Returning,Office Supplies,Pen Pack,Farah Ali,1,12.24,20%,9.79
+ORD-1195,24-07-26,Central,Marketplace,Returning,Networking,Network Switch,Chloe Lim,3,187.2,15%,477.36
+ORD-1196,05-06-26,South,Marketplace,Returning,Accessories,Mouse Pad,Raj Kumar,3,15.6,20%,37.44
+ORD-1197,03-04-26,North,Online,Returning,Storage,External SSD 1TB,Mei Tan,4,450,5%,1710
+ORD-1198,25-07-26,Central,Online,Returning,Accessories,Mouse Pad,Hafiz Rahman,3,15.3,10%,41.31
+ORD-1199,29-04-26,North,Corporate Sales,New,Computers,Laptop Pro 14,Aisha Lim,1,3200,5%,3040
+ORD-1200,12-01-26,Central,Corporate Sales,Returning,Computers,Gaming Laptop,Kevin Yap,1,4368,5%,4149.6
+ORD-1201,28-06-26,North,Marketplace,New,Monitors,24-inch Monitor,Mei Tan,4,603.2,8%,2219.78
+ORD-1202,09-06-26,North,Corporate Sales,Returning,Networking,Wi-Fi Router,Daniel Wong,2,280,8%,515.2
+ORD-1203,28-08-26,North,Marketplace,Returning,Storage,External HDD 2TB,Aisha Lim,1,339.2,15%,288.32
+ORD-1204,01-12-26,North,Online,Returning,Storage,Memory Card 256GB,Aisha Lim,4,90,10%,324
+ORD-1205,18-12-26,South,Online,Returning,Storage,USB Drive 128GB,Farah Ali,2,60,15%,102
+ORD-1206,24-02-26,East,Marketplace,Returning,Computers,Gaming Laptop,Nora Chen,1,3990,3%,3870.3
+ORD-1207,18-01-26,Central,Retail Store,Returning,Accessories,Laptop Stand,Hafiz Rahman,2,38,10%,68.4
+ORD-1208,31-07-26,West,Online,Returning,Networking,Network Switch,Sofia Tan,1,190.8,10%,171.72
+ORD-1209,18-03-26,East,Marketplace,Returning,Storage,External SSD 1TB,Grace Ng,5,427.5,0%,2137.5
+ORD-1210,01-01-26,South,Marketplace,New,Storage,External SSD 1TB,Jason Lee,3,450,5%,1282.5
+ORD-1211,30-09-26,East,Retail Store,Returning,Accessories,Webcam,Amir Hassan,1,83.2,5%,79.04
+ORD-1212,10-07-26,North,Marketplace,Returning,Office Supplies,Pen Pack,Mei Tan,6,11.64,8%,64.25
+ORD-1213,17-03-26,South,Online,Returning,Accessories,USB-C Hub,Raj Kumar,3,58.3,20%,139.92
+ORD-1214,27-04-26,Central,Corporate Sales,Returning,Office Supplies,Notebook Set,Chloe Lim,6,26,8%,143.52
+ORD-1215,23-09-26,North,Retail Store,Returning,Office Supplies,Sticky Notes,Mei Tan,6,7.76,15%,39.58
+ORD-1216,28-03-26,West,Retail Store,New,Networking,Ethernet Cable,Sofia Tan,1,19,10%,17.1
+ORD-1217,19-12-26,North,Marketplace,Returning,Networking,Ethernet Cable,Aisha Lim,3,20,10%,54
+ORD-1218,18-09-26,South,Corporate Sales,New,Networking,Wi-Fi Router,Raj Kumar,2,285.6,5%,542.64
+ORD-1219,25-05-26,East,Retail Store,Returning,Computers,Desktop Mini,Amir Hassan,1,1908,5%,1812.6
+ORD-1220,22-06-26,East,Retail Store,Returning,Computers,Laptop Air 13,Grace Ng,1,2425,3%,2352.25
+ORD-1221,05-10-26,West,Online,New,Accessories,Laptop Stand,Sofia Tan,2,40.28,0%,80.56
+ORD-1222,14-02-26,East,Retail Store,Returning,Accessories,Laptop Stand,Amir Hassan,3,36.86,10%,99.52
+ORD-1223,14-01-26,South,Online,Returning,Networking,Mesh Wi-Fi Set,Farah Ali,4,750,0%,3000
+ORD-1224,16-04-26,North,Online,New,Accessories,Wireless Mouse,Daniel Wong,2,45.9,0%,91.8
+ORD-1225,20-07-26,North,Online,New,Networking,Ethernet Cable,Aisha Lim,5,20.8,3%,100.88
+ORD-1226,27-06-26,Central,Marketplace,New,Accessories,Mouse Pad,Hafiz Rahman,2,15,3%,29.1
+ORD-1227,10-12-26,West,Retail Store,Returning,Office Supplies,Desk Organizer,Ben Ho,2,36.4,15%,61.88
+ORD-1228,19-02-26,North,Marketplace,New,Storage,External SSD 1TB,Aisha Lim,7,477,3%,3238.83
+ORD-1229,03-11-26,Central,Corporate Sales,Returning,Monitors,Ultrawide Monitor,Hafiz Rahman,1,1500,3%,1455
+ORD-1230,03-10-26,East,Retail Store,Returning,Monitors,Portable Monitor,Grace Ng,3,665,5%,1895.25
+ORD-1231,30-08-26,North,Corporate Sales,Returning,Computers,All-in-One PC,Daniel Wong,1,2850,10%,2565
+ORD-1232,25-06-26,South,Corporate Sales,New,Computers,Laptop Air 13,Jason Lee,1,2500,8%,2300
+ORD-1233,17-08-26,North,Marketplace,Returning,Accessories,Wireless Mouse,Aisha Lim,5,43.65,10%,196.43
+ORD-1234,15-05-26,Central,Retail Store,New,Accessories,Mouse Pad,Kevin Yap,2,15.9,3%,30.85
+ORD-1235,28-02-26,South,Online,Returning,Networking,Mesh Wi-Fi Set,Farah Ali,3,750,5%,2137.5
+ORD-1236,08-12-26,Central,Retail Store,New,Storage,Memory Card 256GB,Hafiz Rahman,4,85.5,15%,290.7
+ORD-1237,13-08-26,North,Online,New,Storage,External SSD 1TB,Aisha Lim,5,436.5,5%,2073.38
+ORD-1238,15-05-26,North,Corporate Sales,Returning,Networking,Ethernet Cable,Aisha Lim,8,20.8,8%,153.09
+ORD-1239,15-05-26,East,Marketplace,Returning,Accessories,Webcam,Nora Chen,4,77.6,5%,294.88
+ORD-1240,06-04-26,South,Online,Returning,Monitors,Portable Monitor,Jason Lee,1,728,8%,669.76
+ORD-1241,30-12-26,Central,Retail Store,Returning,Accessories,Laptop Stand,Chloe Lim,3,40.28,15%,102.71
+ORD-1242,07-07-26,Central,Marketplace,Returning,Monitors,Portable Monitor,Chloe Lim,2,728,5%,1383.2
+ORD-1243,01-02-26,Central,Online,New,Accessories,Laptop Stand,Hafiz Rahman,4,38,5%,144.4
+ORD-1244,04-07-26,East,Online,Returning,Networking,Wi-Fi Router,Nora Chen,3,296.8,20%,712.32
+ORD-1245,21-10-26,West,Online,Returning,Monitors,Ultrawide Monitor,Sofia Tan,1,1455,20%,1164
+ORD-1246,24-03-26,East,Online,Returning,Storage,External HDD 2TB,Nora Chen,4,320,10%,1152
+ORD-1247,18-08-26,South,Retail Store,New,Storage,USB Drive 128GB,Jason Lee,7,60,5%,399
+ORD-1248,05-11-26,Central,Corporate Sales,Returning,Networking,Mesh Wi-Fi Set,Chloe Lim,5,750,10%,3375
+ORD-1249,22-10-26,South,Online,Returning,Storage,Memory Card 256GB,Raj Kumar,1,95.4,10%,85.86
+ORD-1250,24-06-26,South,Marketplace,Returning,Networking,Ethernet Cable,Raj Kumar,5,19,15%,80.75
+ORD-1251,15-10-26,West,Corporate Sales,Returning,Office Supplies,Printer Paper,Ben Ho,14,18,15%,214.2
+ORD-1252,27-04-26,South,Retail Store,New,Office Supplies,Desk Organizer,Farah Ali,1,33.25,5%,31.59
+ORD-1253,30-01-26,Central,Retail Store,New,Networking,Mesh Wi-Fi Set,Hafiz Rahman,6,750,3%,4365
+ORD-1254,12-02-26,South,Online,Returning,Accessories,USB-C Hub,Farah Ali,4,55,10%,198
+ORD-1255,23-09-26,North,Online,New,Monitors,Portable Monitor,Mei Tan,1,665,3%,645.05
+ORD-1256,14-12-26,West,Retail Store,New,Accessories,Wireless Mouse,Sofia Tan,2,43.65,15%,74.21
+ORD-1257,27-06-26,West,Online,Returning,Accessories,Webcam,Ben Ho,3,76,3%,221.16
+ORD-1258,21-10-26,West,Marketplace,Returning,Computers,Laptop Air 13,Sofia Tan,2,2425,3%,4704.5
+ORD-1259,13-08-26,South,Retail Store,Returning,Computers,Laptop Pro 14,Jason Lee,1,3200,8%,2944
+ORD-1260,23-04-26,North,Marketplace,Returning,Accessories,Webcam,Mei Tan,4,80,5%,304
+ORD-1261,26-10-26,Central,Retail Store,New,Monitors,24-inch Monitor,Chloe Lim,5,551,15%,2341.75
+ORD-1262,27-06-26,East,Online,Returning,Storage,External SSD 1TB,Nora Chen,3,427.5,0%,1282.5
+ORD-1263,02-01-26,Central,Retail Store,New,Storage,Memory Card 256GB,Kevin Yap,4,93.6,0%,374.4
+ORD-1264,05-07-26,South,Online,Returning,Accessories,Keyboard,Jason Lee,2,66.3,8%,121.99
+ORD-1265,03-09-26,South,Retail Store,Returning,Computers,Laptop Air 13,Jason Lee,3,2425,0%,7275
+ORD-1266,10-08-26,West,Corporate Sales,New,Accessories,Keyboard,Priya Shah,4,61.75,20%,197.6
+ORD-1267,27-07-26,West,Online,New,Storage,USB Drive 128GB,Ben Ho,4,58.2,0%,232.8
+ORD-1268,03-04-26,South,Marketplace,Returning,Monitors,Ultrawide Monitor,Farah Ali,1,1425,8%,1311
+ORD-1269,25-03-26,North,Retail Store,Returning,Computers,All-in-One PC,Mei Tan,1,2850,15%,2422.5
+ORD-1270,12-01-26,South,Online,Returning,Office Supplies,Sticky Notes,Jason Lee,1,8.32,3%,8.07
+ORD-1271,27-05-26,North,Online,Returning,Networking,Mesh Wi-Fi Set,Aisha Lim,5,750,20%,3000
+ORD-1272,15-01-26,Central,Corporate Sales,New,Computers,Gaming Laptop,Hafiz Rahman,1,3990,5%,3790.5
+ORD-1273,08-10-26,East,Retail Store,Returning,Office Supplies,Pen Pack,Nora Chen,1,12,15%,10.2
+ORD-1274,12-04-26,West,Corporate Sales,New,Computers,Gaming Laptop,Sofia Tan,1,4200,8%,3864
+ORD-1275,02-06-26,Central,Online,New,Accessories,Keyboard,Kevin Yap,4,67.6,8%,248.77
+ORD-1276,04-02-26,East,Retail Store,Returning,Monitors,24-inch Monitor,Amir Hassan,2,603.2,0%,1206.4
+ORD-1277,11-04-26,Central,Retail Store,Returning,Computers,Gaming Laptop,Chloe Lim,1,4200,15%,3570
+ORD-1278,19-10-26,North,Online,Returning,Computers,Laptop Pro 14,Aisha Lim,3,3264,3%,9498.24
+ORD-1279,28-06-26,North,Online,Returning,Office Supplies,Sticky Notes,Mei Tan,1,7.6,15%,6.46
+ORD-1280,08-02-26,Central,Retail Store,New,Computers,Laptop Air 13,Kevin Yap,3,2375,10%,6412.5
+ORD-1281,08-10-26,North,Online,Returning,Accessories,Wireless Mouse,Aisha Lim,1,45,10%,40.5
+ORD-1282,21-09-26,North,Retail Store,Returning,Accessories,Wireless Mouse,Mei Tan,6,45,5%,256.5
+ORD-1283,28-02-26,Central,Online,New,Monitors,27-inch Monitor,Chloe Lim,3,884,3%,2572.44
+ORD-1284,14-06-26,North,Online,New,Accessories,Keyboard,Daniel Wong,3,61.75,10%,166.73
+ORD-1285,14-04-26,Central,Retail Store,New,Computers,Gaming Laptop,Chloe Lim,1,4200,8%,3864
+ORD-1286,26-09-26,East,Online,Returning,Storage,Memory Card 256GB,Amir Hassan,2,95.4,5%,181.26
+ORD-1287,06-06-26,North,Retail Store,New,Office Supplies,Desk Organizer,Aisha Lim,5,33.25,8%,152.95
+ORD-1288,08-10-26,Central,Online,Returning,Accessories,Mouse Pad,Kevin Yap,4,14.25,15%,48.45
+ORD-1289,26-11-26,South,Marketplace,Returning,Accessories,Keyboard,Jason Lee,5,66.3,10%,298.35
+ORD-1290,23-01-26,South,Retail Store,New,Networking,Network Switch,Raj Kumar,1,180,0%,180
+ORD-1291,08-04-26,North,Retail Store,New,Storage,External HDD 2TB,Aisha Lim,4,326.4,15%,1109.76
+ORD-1292,05-01-26,East,Marketplace,Returning,Office Supplies,Desk Organizer,Amir Hassan,2,33.95,20%,54.32
+ORD-1293,11-08-26,South,Online,New,Networking,Network Switch,Jason Lee,1,183.6,15%,156.06
+ORD-1294,20-11-26,Central,Online,Returning,Accessories,Laptop Stand,Kevin Yap,1,38,10%,34.2
+ORD-1295,13-12-26,Central,Corporate Sales,Returning,Computers,Desktop Mini,Hafiz Rahman,1,1800,3%,1746
+ORD-1296,24-03-26,North,Online,New,Storage,External SSD 1TB,Mei Tan,2,459,0%,918
+ORD-1297,12-09-26,South,Online,New,Computers,Gaming Laptop,Farah Ali,2,4200,5%,7980
+ORD-1298,13-05-26,North,Retail Store,Returning,Storage,External HDD 2TB,Mei Tan,2,320,10%,576
+ORD-1299,11-04-26,South,Online,New,Office Supplies,Pen Pack,Raj Kumar,3,11.64,10%,31.43
+ORD-1300,20-05-26,Central,Corporate Sales,Returning,Storage,Memory Card 256GB,Chloe Lim,2,90,5%,171
+ORD-1301,18-06-26,West,Corporate Sales,New,Computers,Laptop Air 13,Ben Ho,1,2425,10%,2182.5
+ORD-1302,12-03-26,North,Online,Returning,Storage,Memory Card 256GB,Daniel Wong,1,90,3%,87.3
+ORD-1303,03-04-26,East,Online,Returning,Monitors,Ultrawide Monitor,Amir Hassan,2,1455,5%,2764.5
+ORD-1304,12-11-26,North,Online,Returning,Accessories,Laptop Stand,Mei Tan,1,36.1,10%,32.49
+ORD-1305,12-02-26,Central,Retail Store,Returning,Computers,Laptop Pro 14,Kevin Yap,2,3328,5%,6323.2
+ORD-1306,30-09-26,East,Marketplace,Returning,Accessories,Mouse Pad,Grace Ng,3,14.25,15%,36.34
+ORD-1307,20-09-26,North,Marketplace,Returning,Networking,Mesh Wi-Fi Set,Aisha Lim,5,750,3%,3637.5
+ORD-1308,22-02-26,East,Marketplace,Returning,Office Supplies,Desk Organizer,Nora Chen,6,35.7,15%,182.07
+ORD-1309,18-02-26,South,Online,New,Monitors,24-inch Monitor,Jason Lee,1,603.2,0%,603.2
+ORD-1310,25-08-26,Central,Online,New,Storage,USB Drive 128GB,Kevin Yap,5,61.2,0%,306
+ORD-1311,20-07-26,East,Online,Returning,Storage,Memory Card 256GB,Grace Ng,2,85.5,15%,145.35
+ORD-1312,24-04-26,East,Online,Returning,Computers,Desktop Mini,Grace Ng,1,1800,5%,1710
+ORD-1313,28-09-26,North,Online,Returning,Storage,USB Drive 128GB,Mei Tan,4,60,8%,220.8
+ORD-1314,07-03-26,Central,Retail Store,Returning,Monitors,Ultrawide Monitor,Hafiz Rahman,2,1425,0%,2850
+ORD-1315,13-09-26,North,Marketplace,Returning,Accessories,Keyboard,Aisha Lim,5,65,5%,308.75
+ORD-1316,12-01-26,West,Online,Returning,Monitors,24-inch Monitor,Ben Ho,1,551,5%,523.45
+ORD-1317,28-03-26,East,Retail Store,New,Office Supplies,Desk Organizer,Nora Chen,2,33.95,3%,65.86
+ORD-1318,25-11-26,Central,Marketplace,Returning,Storage,USB Drive 128GB,Kevin Yap,3,62.4,15%,159.12
+ORD-1319,30-01-26,North,Online,Returning,Accessories,Webcam,Aisha Lim,4,80,8%,294.4
+ORD-1320,13-06-26,Central,Retail Store,New,Computers,All-in-One PC,Kevin Yap,1,3120,0%,3120
+ORD-1321,27-12-26,South,Corporate Sales,Returning,Computers,Laptop Pro 14,Jason Lee,1,3392,20%,2713.6
+ORD-1322,09-05-26,South,Corporate Sales,Returning,Computers,Laptop Air 13,Jason Lee,2,2500,15%,4250
+ORD-1323,11-06-26,West,Corporate Sales,Returning,Networking,Ethernet Cable,Priya Shah,6,20.8,10%,112.32
+ORD-1324,19-09-26,Central,Online,Returning,Storage,Memory Card 256GB,Kevin Yap,3,91.8,10%,247.86
+ORD-1325,06-11-26,South,Retail Store,Returning,Office Supplies,Sticky Notes,Jason Lee,7,8,15%,47.6
+ORD-1326,12-02-26,North,Marketplace,Returning,Office Supplies,Desk Organizer,Mei Tan,3,35,8%,96.6
+ORD-1327,28-06-26,West,Retail Store,Returning,Monitors,27-inch Monitor,Ben Ho,3,824.5,8%,2275.62
+ORD-1328,28-06-26,Central,Online,New,Computers,All-in-One PC,Chloe Lim,1,3180,15%,2703
+ORD-1329,16-10-26,South,Marketplace,New,Accessories,USB-C Hub,Jason Lee,1,55,10%,49.5
+ORD-1330,16-10-26,Central,Corporate Sales,New,Monitors,Portable Monitor,Chloe Lim,1,728,8%,669.76
+ORD-1331,07-01-26,West,Marketplace,Returning,Storage,External HDD 2TB,Sofia Tan,4,304,8%,1118.72
+ORD-1332,29-03-26,South,Online,Returning,Monitors,27-inch Monitor,Farah Ali,3,824.5,3%,2399.3
+ORD-1333,17-06-26,East,Online,Returning,Networking,Ethernet Cable,Amir Hassan,2,21.2,5%,40.28
+ORD-1334,08-01-26,West,Online,Returning,Monitors,27-inch Monitor,Sofia Tan,1,824.5,8%,758.54
+ORD-1335,21-05-26,South,Retail Store,New,Networking,Wi-Fi Router,Farah Ali,1,266,0%,266
+ORD-1336,18-06-26,South,Corporate Sales,New,Storage,External SSD 1TB,Jason Lee,6,450,3%,2619
+ORD-1337,20-04-26,West,Retail Store,Returning,Monitors,24-inch Monitor,Sofia Tan,1,580,0%,580
+ORD-1338,25-08-26,South,Retail Store,New,Storage,USB Drive 128GB,Raj Kumar,1,60,5%,57
+ORD-1339,16-09-26,South,Online,Returning,Networking,Network Switch,Raj Kumar,7,180,10%,1134
+ORD-1340,04-10-26,Central,Corporate Sales,Returning,Networking,Ethernet Cable,Chloe Lim,2,21.2,15%,36.04
+ORD-1341,12-11-26,Central,Online,Returning,Accessories,Wireless Mouse,Chloe Lim,5,42.75,10%,192.38
+ORD-1342,29-05-26,East,Retail Store,Returning,Accessories,Laptop Stand,Amir Hassan,1,38,5%,36.1
+ORD-1343,13-04-26,West,Retail Store,Returning,Office Supplies,Pen Pack,Sofia Tan,1,11.64,8%,10.71
+ORD-1344,19-02-26,East,Retail Store,Returning,Storage,USB Drive 128GB,Grace Ng,5,57,15%,242.25
+ORD-1345,05-12-26,East,Retail Store,Returning,Monitors,24-inch Monitor,Grace Ng,2,580,0%,1160
+ORD-1346,24-07-26,East,Retail Store,Returning,Storage,USB Drive 128GB,Amir Hassan,2,58.2,8%,107.09
+ORD-1347,22-05-26,West,Online,Returning,Office Supplies,Sticky Notes,Priya Shah,1,7.6,15%,6.46
+ORD-1348,28-11-26,East,Online,Returning,Computers,Desktop Mini,Grace Ng,1,1800,5%,1710
+ORD-1349,27-05-26,North,Retail Store,Returning,Monitors,Portable Monitor,Daniel Wong,1,742,20%,593.6
+ORD-1350,04-09-26,South,Online,Returning,Office Supplies,Sticky Notes,Jason Lee,6,8,5%,45.6
+ORD-1351,11-09-26,South,Online,New,Monitors,Portable Monitor,Jason Lee,2,714,0%,1428
+ORD-1352,11-03-26,South,Retail Store,Returning,Monitors,Ultrawide Monitor,Raj Kumar,1,1455,0%,1455
+ORD-1353,24-11-26,West,Online,Returning,Accessories,USB-C Hub,Priya Shah,2,55,15%,93.5
+ORD-1354,25-05-26,South,Marketplace,Returning,Storage,Memory Card 256GB,Raj Kumar,3,95.4,20%,228.96
+ORD-1355,01-12-26,East,Online,Returning,Office Supplies,Printer Paper,Nora Chen,4,18,3%,69.84
+ORD-1356,22-02-26,East,Marketplace,Returning,Computers,All-in-One PC,Amir Hassan,1,3000,20%,2400
+ORD-1357,05-06-26,North,Retail Store,Returning,Monitors,Ultrawide Monitor,Aisha Lim,1,1500,10%,1350
+ORD-1358,30-09-26,West,Marketplace,Returning,Networking,Ethernet Cable,Priya Shah,4,19.4,8%,71.39
+ORD-1359,22-08-26,West,Corporate Sales,Returning,Monitors,Portable Monitor,Sofia Tan,2,665,0%,1330
+ORD-1360,02-01-26,North,Corporate Sales,New,Computers,Desktop Mini,Aisha Lim,2,1800,10%,3240
+ORD-1361,18-03-26,North,Marketplace,New,Office Supplies,Sticky Notes,Mei Tan,4,8,8%,29.44
+ORD-1362,26-07-26,Central,Online,Returning,Networking,Network Switch,Hafiz Rahman,7,187.2,20%,1048.32
+ORD-1363,02-12-26,North,Online,Returning,Storage,Memory Card 256GB,Daniel Wong,6,90,10%,486
+ORD-1364,19-05-26,East,Retail Store,Returning,Networking,Ethernet Cable,Nora Chen,1,21.2,8%,19.5
+ORD-1365,24-12-26,East,Online,Returning,Monitors,27-inch Monitor,Amir Hassan,2,850,5%,1615
+ORD-1366,30-06-26,North,Online,New,Accessories,Mouse Pad,Aisha Lim,3,15,10%,40.5
+ORD-1367,23-01-26,South,Online,New,Accessories,Webcam,Raj Kumar,2,80,5%,152
+ORD-1368,29-05-26,North,Online,Returning,Accessories,Webcam,Daniel Wong,8,84.8,10%,610.56
+ORD-1369,22-01-26,South,Online,Returning,Networking,Mesh Wi-Fi Set,Raj Kumar,4,712.5,3%,2764.5
+ORD-1370,18-06-26,West,Online,Returning,Storage,Memory Card 256GB,Sofia Tan,1,95.4,15%,81.09
+ORD-1371,03-05-26,Central,Online,Returning,Monitors,24-inch Monitor,Chloe Lim,1,562.6,8%,517.59
+ORD-1372,14-11-26,Central,Online,Returning,Office Supplies,Printer Paper,Hafiz Rahman,4,17.46,3%,67.74
+ORD-1373,02-09-26,North,Online,Returning,Monitors,27-inch Monitor,Aisha Lim,1,850,5%,807.5
+ORD-1374,01-06-26,South,Online,New,Storage,External SSD 1TB,Jason Lee,4,427.5,0%,1710
+ORD-1375,26-02-26,West,Retail Store,New,Networking,Network Switch,Sofia Tan,5,187.2,0%,936
+ORD-1376,05-07-26,West,Corporate Sales,Returning,Computers,Laptop Air 13,Priya Shah,1,2500,15%,2125
+ORD-1377,01-09-26,East,Retail Store,New,Accessories,Webcam,Amir Hassan,3,83.2,15%,212.16
+ORD-1378,24-03-26,Central,Online,Returning,Storage,External HDD 2TB,Hafiz Rahman,1,320,8%,294.4
+ORD-1379,06-03-26,West,Retail Store,New,Office Supplies,Sticky Notes,Priya Shah,3,8.48,0%,25.44
+ORD-1380,04-01-26,North,Retail Store,Returning,Computers,Laptop Air 13,Mei Tan,1,2425,0%,2425
+ORD-1381,15-05-26,South,Corporate Sales,Returning,Computers,All-in-One PC,Raj Kumar,2,3060,20%,4896
+ORD-1382,08-01-26,Central,Corporate Sales,Returning,Computers,Desktop Mini,Hafiz Rahman,1,1800,5%,1710
+ORD-1383,12-06-26,West,Retail Store,New,Storage,External SSD 1TB,Priya Shah,5,450,3%,2182.5
+ORD-1384,24-03-26,Central,Online,New,Accessories,Webcam,Kevin Yap,5,76,5%,361
+ORD-1385,02-03-26,East,Retail Store,Returning,Monitors,27-inch Monitor,Grace Ng,1,867,15%,736.95
+ORD-1386,10-10-26,North,Retail Store,New,Computers,Laptop Pro 14,Daniel Wong,2,3200,10%,5760
+ORD-1387,25-09-26,East,Retail Store,New,Networking,Mesh Wi-Fi Set,Amir Hassan,6,795,0%,4770
+ORD-1388,09-04-26,South,Online,New,Networking,Ethernet Cable,Raj Kumar,2,20.8,5%,39.52
+ORD-1389,21-01-26,South,Corporate Sales,Returning,Office Supplies,Desk Organizer,Jason Lee,6,35,5%,199.5
+ORD-1390,27-09-26,North,Online,Returning,Accessories,USB-C Hub,Aisha Lim,5,56.1,5%,266.48
+ORD-1391,01-11-26,East,Online,New,Accessories,Mouse Pad,Amir Hassan,1,15,5%,14.25
+ORD-1392,27-08-26,North,Online,Returning,Storage,Memory Card 256GB,Daniel Wong,2,95.4,8%,175.54
+ORD-1393,01-11-26,South,Online,Returning,Accessories,Webcam,Raj Kumar,6,76,3%,442.32
+ORD-1394,06-04-26,East,Retail Store,Returning,Storage,USB Drive 128GB,Amir Hassan,1,58.2,8%,53.54
+ORD-1395,06-11-26,North,Retail Store,New,Monitors,27-inch Monitor,Aisha Lim,1,850,10%,765
+ORD-1396,03-08-26,North,Retail Store,New,Accessories,Webcam,Mei Tan,5,83.2,5%,395.2
+ORD-1397,20-06-26,East,Marketplace,Returning,Storage,External SSD 1TB,Grace Ng,3,477,20%,1144.8
+ORD-1398,29-11-26,Central,Corporate Sales,Returning,Monitors,24-inch Monitor,Hafiz Rahman,1,603.2,15%,512.72
+ORD-1399,26-05-26,West,Corporate Sales,Returning,Computers,Laptop Air 13,Sofia Tan,1,2500,3%,2425
+ORD-1400,29-04-26,East,Online,New,Storage,External SSD 1TB,Nora Chen,3,436.5,3%,1270.22
+ORD-1401,11-09-26,South,Online,Returning,Monitors,Ultrawide Monitor,Jason Lee,2,1560,8%,2870.4
+ORD-1402,07-06-26,South,Corporate Sales,Returning,Computers,All-in-One PC,Farah Ali,1,3180,5%,3021
+ORD-1403,13-10-26,West,Marketplace,Returning,Storage,Memory Card 256GB,Ben Ho,1,90,8%,82.8
+ORD-1404,20-11-26,West,Corporate Sales,New,Networking,Wi-Fi Router,Priya Shah,10,271.6,8%,2498.72
+ORD-1405,03-06-26,South,Online,Returning,Storage,Memory Card 256GB,Raj Kumar,4,90,10%,324
+ORD-1406,15-09-26,North,Marketplace,Returning,Monitors,27-inch Monitor,Daniel Wong,3,807.5,8%,2228.7
+ORD-1407,06-04-26,West,Online,Returning,Networking,Wi-Fi Router,Ben Ho,4,280,5%,1064
+ORD-1408,07-06-26,East,Corporate Sales,New,Computers,Desktop Mini,Nora Chen,1,1836,15%,1560.6
+ORD-1409,07-08-26,East,Retail Store,New,Accessories,Webcam,Amir Hassan,3,77.6,5%,221.16
+ORD-1410,26-12-26,East,Online,Returning,Storage,USB Drive 128GB,Nora Chen,7,63.6,10%,400.68
+ORD-1411,31-10-26,West,Corporate Sales,Returning,Networking,Network Switch,Sofia Tan,5,174.6,5%,829.35
+ORD-1412,08-09-26,Central,Retail Store,New,Monitors,Ultrawide Monitor,Kevin Yap,1,1500,3%,1455
+ORD-1413,03-11-26,East,Online,New,Accessories,Webcam,Nora Chen,1,80,15%,68
+ORD-1414,07-07-26,North,Online,New,Accessories,Keyboard,Mei Tan,1,66.3,0%,66.3
+ORD-1415,22-09-26,East,Online,Returning,Networking,Network Switch,Grace Ng,3,183.6,5%,523.26
+ORD-1416,16-11-26,North,Corporate Sales,Returning,Monitors,27-inch Monitor,Daniel Wong,2,807.5,8%,1485.8
+ORD-1417,12-01-26,South,Corporate Sales,New,Networking,Network Switch,Raj Kumar,9,183.6,0%,1652.4
+ORD-1418,04-05-26,South,Retail Store,New,Monitors,27-inch Monitor,Farah Ali,1,850,5%,807.5
+ORD-1419,14-03-26,North,Corporate Sales,Returning,Networking,Ethernet Cable,Daniel Wong,4,21.2,3%,82.26
+ORD-1420,27-09-26,North,Online,New,Computers,Gaming Laptop,Mei Tan,1,4200,15%,3570
+ORD-1421,01-06-26,North,Retail Store,Returning,Office Supplies,Sticky Notes,Daniel Wong,4,8.16,5%,31.01
+ORD-1422,02-11-26,South,Corporate Sales,New,Office Supplies,Printer Paper,Farah Ali,6,17.46,5%,99.52
+ORD-1423,18-05-26,Central,Online,New,Accessories,Mouse Pad,Kevin Yap,3,15,5%,42.75
+ORD-1424,25-03-26,South,Online,Returning,Storage,Memory Card 256GB,Jason Lee,2,87.3,3%,169.36
+ORD-1425,28-12-26,North,Marketplace,New,Storage,Memory Card 256GB,Aisha Lim,1,87.3,5%,82.94
+ORD-1426,10-05-26,West,Retail Store,Returning,Office Supplies,Desk Organizer,Sofia Tan,2,37.1,3%,71.97
+ORD-1427,08-02-26,West,Marketplace,Returning,Accessories,Keyboard,Ben Ho,1,67.6,0%,67.6
+ORD-1428,01-07-26,West,Retail Store,Returning,Accessories,Webcam,Ben Ho,1,80,15%,68
+ORD-1429,08-05-26,West,Retail Store,New,Monitors,27-inch Monitor,Ben Ho,1,807.5,3%,783.28
+ORD-1430,15-11-26,Central,Retail Store,New,Monitors,27-inch Monitor,Kevin Yap,2,901,10%,1621.8
+ORD-1431,21-06-26,West,Online,New,Monitors,24-inch Monitor,Sofia Tan,1,614.8,8%,565.62
+ORD-1432,01-04-26,East,Corporate Sales,New,Computers,All-in-One PC,Amir Hassan,1,2850,8%,2622
+ORD-1433,25-04-26,East,Online,New,Accessories,Laptop Stand,Amir Hassan,2,38,5%,72.2
+ORD-1434,23-04-26,West,Retail Store,Returning,Computers,Gaming Laptop,Priya Shah,1,4200,10%,3780
+ORD-1435,22-11-26,South,Corporate Sales,Returning,Computers,Laptop Air 13,Jason Lee,1,2425,5%,2303.75
+ORD-1436,15-06-26,South,Retail Store,New,Accessories,Wireless Mouse,Farah Ali,1,42.75,3%,41.47
+ORD-1437,15-02-26,West,Online,New,Monitors,Ultrawide Monitor,Ben Ho,1,1560,8%,1435.2
+ORD-1438,26-06-26,North,Online,Returning,Accessories,Laptop Stand,Mei Tan,1,39.52,8%,36.36
+ORD-1439,09-11-26,Central,Marketplace,New,Storage,External HDD 2TB,Kevin Yap,4,332.8,8%,1224.7
+ORD-1440,07-12-26,East,Corporate Sales,Returning,Networking,Network Switch,Amir Hassan,9,187.2,5%,1600.56
+ORD-1441,24-03-26,North,Marketplace,Returning,Accessories,Mouse Pad,Daniel Wong,1,15,15%,12.75
+ORD-1442,04-03-26,North,Retail Store,New,Office Supplies,Sticky Notes,Mei Tan,2,7.76,0%,15.52
+ORD-1443,23-08-26,East,Retail Store,Returning,Accessories,Keyboard,Grace Ng,1,68.9,8%,63.39
+ORD-1444,12-01-26,West,Corporate Sales,Returning,Computers,Laptop Air 13,Ben Ho,4,2550,10%,9180
+ORD-1445,15-11-26,West,Online,Returning,Storage,USB Drive 128GB,Ben Ho,2,57,8%,104.88
+ORD-1446,16-07-26,North,Online,New,Storage,USB Drive 128GB,Aisha Lim,1,60,0%,60
+ORD-1447,18-11-26,South,Online,Returning,Computers,Laptop Air 13,Jason Lee,1,2375,8%,2185
+ORD-1448,24-04-26,North,Marketplace,Returning,Accessories,Mouse Pad,Aisha Lim,4,15.9,3%,61.69
+ORD-1449,21-05-26,South,Online,Returning,Accessories,Keyboard,Farah Ali,5,65,3%,315.25
+ORD-1450,02-03-26,East,Marketplace,Returning,Monitors,Ultrawide Monitor,Nora Chen,1,1425,8%,1311
+ORD-1451,30-01-26,North,Retail Store,Returning,Accessories,Mouse Pad,Aisha Lim,2,14.25,10%,25.65
+ORD-1452,26-11-26,West,Marketplace,New,Accessories,Wireless Mouse,Priya Shah,1,45,5%,42.75
+ORD-1453,24-02-26,North,Retail Store,New,Storage,External HDD 2TB,Daniel Wong,4,332.8,8%,1224.7
+ORD-1454,15-05-26,West,Retail Store,New,Office Supplies,Sticky Notes,Priya Shah,3,8.32,5%,23.71
+ORD-1455,15-12-26,Central,Marketplace,Returning,Networking,Ethernet Cable,Kevin Yap,4,20.8,8%,76.54
+ORD-1456,08-05-26,East,Online,Returning,Networking,Ethernet Cable,Amir Hassan,7,20.4,5%,135.66
+ORD-1457,02-01-26,Central,Retail Store,Returning,Networking,Ethernet Cable,Hafiz Rahman,2,19,3%,36.86
+ORD-1458,27-01-26,Central,Marketplace,Returning,Monitors,27-inch Monitor,Chloe Lim,1,824.5,5%,783.28
+ORD-1459,29-04-26,East,Online,Returning,Accessories,USB-C Hub,Amir Hassan,4,55,8%,202.4
+ORD-1460,27-03-26,Central,Corporate Sales,Returning,Computers,Desktop Mini,Chloe Lim,2,1710,8%,3146.4
+ORD-1461,30-10-26,West,Online,Returning,Computers,Laptop Pro 14,Sofia Tan,2,3200,10%,5760
+ORD-1462,21-09-26,South,Online,New,Monitors,27-inch Monitor,Raj Kumar,2,867,0%,1734
+ORD-1463,13-09-26,Central,Corporate Sales,Returning,Computers,Gaming Laptop,Hafiz Rahman,2,4200,3%,8148
+ORD-1464,19-02-26,West,Retail Store,New,Computers,Gaming Laptop,Sofia Tan,2,4200,5%,7980
+ORD-1465,21-07-26,East,Retail Store,Returning,Monitors,27-inch Monitor,Grace Ng,1,824.5,5%,783.28
+ORD-1466,03-12-26,North,Retail Store,Returning,Accessories,Laptop Stand,Aisha Lim,4,36.1,3%,140.07
+ORD-1467,26-08-26,East,Online,New,Office Supplies,Pen Pack,Nora Chen,1,12.24,8%,11.26
+ORD-1468,02-02-26,South,Retail Store,New,Office Supplies,Desk Organizer,Farah Ali,2,33.25,10%,59.85
+ORD-1469,01-06-26,South,Corporate Sales,New,Monitors,Ultrawide Monitor,Jason Lee,2,1590,20%,2544
+ORD-1470,01-09-26,South,Marketplace,Returning,Accessories,Wireless Mouse,Farah Ali,1,45,10%,40.5
+ORD-1471,21-01-26,Central,Online,Returning,Storage,USB Drive 128GB,Kevin Yap,1,58.2,15%,49.47
+ORD-1472,13-06-26,East,Corporate Sales,Returning,Monitors,24-inch Monitor,Grace Ng,1,580,20%,464
+ORD-1473,01-12-26,North,Marketplace,New,Monitors,27-inch Monitor,Daniel Wong,1,807.5,5%,767.13
+ORD-1474,17-04-26,South,Online,New,Computers,Laptop Pro 14,Farah Ali,1,3200,3%,3104
+ORD-1475,03-09-26,West,Retail Store,Returning,Office Supplies,Pen Pack,Ben Ho,1,12.48,0%,12.48
+ORD-1476,11-12-26,East,Online,Returning,Monitors,27-inch Monitor,Grace Ng,1,850,10%,765
+ORD-1477,14-12-26,Central,Marketplace,New,Networking,Mesh Wi-Fi Set,Kevin Yap,1,765,8%,703.8
+ORD-1478,11-02-26,Central,Online,New,Computers,Gaming Laptop,Kevin Yap,1,4368,8%,4018.56
+ORD-1479,09-12-26,North,Online,New,Accessories,Webcam,Daniel Wong,3,80,10%,216
+ORD-1480,22-04-26,North,Online,Returning,Accessories,Webcam,Aisha Lim,4,84.8,5%,322.24
+ORD-1481,05-07-26,North,Online,Returning,Networking,Ethernet Cable,Mei Tan,1,20.8,8%,19.14
+ORD-1482,03-10-26,North,Marketplace,Returning,Storage,USB Drive 128GB,Mei Tan,6,63.6,5%,362.52
+ORD-1483,27-08-26,South,Online,Returning,Storage,External SSD 1TB,Raj Kumar,2,436.5,10%,785.7
+ORD-1484,08-11-26,East,Retail Store,Returning,Monitors,24-inch Monitor,Amir Hassan,1,580,8%,533.6
+ORD-1485,10-10-26,East,Retail Store,Returning,Accessories,Webcam,Nora Chen,2,80,8%,147.2
+ORD-1486,04-10-26,North,Retail Store,Returning,Monitors,Portable Monitor,Aisha Lim,1,728,0%,728
+ORD-1487,23-08-26,Central,Marketplace,New,Accessories,Mouse Pad,Chloe Lim,4,15,3%,58.2
+ORD-1488,21-09-26,South,Retail Store,Returning,Office Supplies,Sticky Notes,Raj Kumar,2,8,5%,15.2
+ORD-1489,19-12-26,Central,Marketplace,New,Accessories,Mouse Pad,Hafiz Rahman,2,14.25,5%,27.08
+ORD-1490,06-04-26,North,Online,New,Storage,USB Drive 128GB,Daniel Wong,2,57,10%,102.6
+ORD-1491,20-11-26,Central,Online,Returning,Monitors,Portable Monitor,Chloe Lim,1,742,10%,667.8
+ORD-1492,09-11-26,East,Retail Store,Returning,Accessories,Keyboard,Nora Chen,3,61.75,0%,185.25
+ORD-1493,27-09-26,East,Online,New,Accessories,Keyboard,Grace Ng,4,65,5%,247
+ORD-1494,19-09-26,Central,Online,Returning,Monitors,24-inch Monitor,Hafiz Rahman,2,562.6,3%,1091.44
+ORD-1495,25-11-26,East,Retail Store,New,Accessories,Mouse Pad,Nora Chen,2,15,8%,27.6
+ORD-1496,20-09-26,North,Retail Store,Returning,Monitors,24-inch Monitor,Daniel Wong,2,614.8,8%,1131.23
+ORD-1497,20-04-26,Central,Online,Returning,Storage,External HDD 2TB,Hafiz Rahman,3,339.2,8%,936.19
+ORD-1498,29-11-26,East,Corporate Sales,Returning,Accessories,Wireless Mouse,Nora Chen,8,47.7,3%,370.15
+ORD-1499,14-11-26,South,Online,Returning,Storage,External SSD 1TB,Raj Kumar,4,450,5%,1710
+ORD-1500,17-05-26,East,Corporate Sales,New,Computers,Gaming Laptop,Amir Hassan,2,3990,3%,7740.6
+ORD-1501,16-12-26,Central,Corporate Sales,Returning,Monitors,Portable Monitor,Kevin Yap,1,714,15%,606.9
+ORD-1502,17-01-26,South,Corporate Sales,New,Monitors,27-inch Monitor,Farah Ali,3,867,15%,2210.85
+ORD-1503,05-01-26,South,Online,Returning,Storage,External HDD 2TB,Farah Ali,1,332.8,0%,332.8
+ORD-1504,11-09-26,West,Online,New,Office Supplies,Desk Organizer,Priya Shah,5,37.1,3%,179.94
+ORD-1505,04-04-26,South,Online,New,Accessories,Webcam,Raj Kumar,5,76,15%,323
+ORD-1506,30-03-26,East,Marketplace,New,Accessories,Wireless Mouse,Amir Hassan,1,45,0%,45
+ORD-1507,17-09-26,North,Online,New,Office Supplies,Notebook Set,Daniel Wong,2,25.5,0%,51
+ORD-1508,24-10-26,South,Retail Store,New,Office Supplies,Desk Organizer,Farah Ali,1,35,0%,35
+ORD-1509,22-10-26,North,Online,New,Accessories,Webcam,Aisha Lim,1,77.6,3%,75.27
+ORD-1510,23-04-26,Central,Retail Store,New,Computers,Desktop Mini,Kevin Yap,1,1908,0%,1908
+ORD-1511,13-01-26,North,Retail Store,New,Monitors,Portable Monitor,Daniel Wong,1,714,10%,642.6
+ORD-1512,26-10-26,East,Marketplace,Returning,Monitors,27-inch Monitor,Amir Hassan,3,824.5,15%,2102.48
+ORD-1513,10-02-26,West,Corporate Sales,Returning,Computers,Laptop Air 13,Ben Ho,2,2500,8%,4600
+ORD-1514,23-06-26,Central,Online,Returning,Computers,Gaming Laptop,Hafiz Rahman,1,3990,3%,3870.3
+ORD-1515,06-06-26,South,Online,Returning,Monitors,Portable Monitor,Farah Ali,1,679,10%,611.1
+ORD-1516,13-07-26,East,Online,New,Accessories,USB-C Hub,Grace Ng,1,57.2,0%,57.2
+ORD-1517,26-08-26,Central,Retail Store,New,Storage,External HDD 2TB,Hafiz Rahman,4,310.4,8%,1142.27
+ORD-1518,20-02-26,East,Retail Store,Returning,Accessories,USB-C Hub,Grace Ng,3,53.35,8%,147.25
+ORD-1519,13-10-26,South,Corporate Sales,New,Computers,Laptop Air 13,Farah Ali,2,2375,10%,4275
+ORD-1520,13-07-26,East,Retail Store,New,Office Supplies,Desk Organizer,Grace Ng,6,35,15%,178.5
+ORD-1521,12-12-26,Central,Retail Store,Returning,Monitors,27-inch Monitor,Chloe Lim,1,850,20%,680
+ORD-1522,18-01-26,Central,Online,Returning,Office Supplies,Pen Pack,Hafiz Rahman,4,12.48,5%,47.42
+ORD-1523,13-09-26,South,Retail Store,Returning,Monitors,27-inch Monitor,Farah Ali,3,884,5%,2519.4
+ORD-1524,28-03-26,West,Online,New,Accessories,Mouse Pad,Sofia Tan,3,15.9,20%,38.16
+ORD-1525,21-02-26,Central,Marketplace,Returning,Storage,Memory Card 256GB,Hafiz Rahman,2,90,5%,171
+ORD-1526,08-06-26,North,Retail Store,Returning,Office Supplies,Pen Pack,Aisha Lim,2,12,8%,22.08
+ORD-1527,02-01-26,East,Corporate Sales,New,Monitors,24-inch Monitor,Amir Hassan,2,580,8%,1067.2
+ORD-1528,03-06-26,East,Retail Store,New,Storage,External SSD 1TB,Grace Ng,3,450,20%,1080
+ORD-1529,16-10-26,East,Marketplace,Returning,Accessories,Laptop Stand,Grace Ng,2,38,0%,76
+ORD-1530,24-10-26,Central,Online,Returning,Monitors,24-inch Monitor,Hafiz Rahman,3,580,8%,1600.8
+ORD-1531,05-07-26,East,Marketplace,New,Accessories,Laptop Stand,Nora Chen,5,38,0%,190
+ORD-1532,30-08-26,East,Online,Returning,Office Supplies,Desk Organizer,Nora Chen,2,35,10%,63
+ORD-1533,03-05-26,Central,Retail Store,Returning,Office Supplies,Printer Paper,Kevin Yap,1,18.72,5%,17.78
+ORD-1534,19-03-26,West,Online,Returning,Storage,External SSD 1TB,Ben Ho,1,427.5,5%,406.13
+ORD-1535,25-06-26,Central,Online,Returning,Computers,Desktop Mini,Hafiz Rahman,1,1800,8%,1656
+ORD-1536,15-12-26,South,Online,Returning,Networking,Wi-Fi Router,Jason Lee,7,285.6,8%,1839.26
+ORD-1537,11-11-26,South,Marketplace,New,Storage,Memory Card 256GB,Raj Kumar,4,90,10%,324
+ORD-1538,22-07-26,West,Online,Returning,Storage,External SSD 1TB,Priya Shah,2,427.5,5%,812.25
+ORD-1539,08-06-26,West,Online,New,Storage,External SSD 1TB,Priya Shah,7,450,10%,2835
+ORD-1540,03-12-26,Central,Online,Returning,Office Supplies,Sticky Notes,Hafiz Rahman,6,8,10%,43.2
+ORD-1541,22-04-26,Central,Retail Store,Returning,Computers,Gaming Laptop,Hafiz Rahman,1,4284,10%,3855.6
+ORD-1542,13-10-26,South,Marketplace,New,Office Supplies,Pen Pack,Raj Kumar,1,12.72,20%,10.18
+ORD-1543,06-08-26,West,Online,Returning,Computers,All-in-One PC,Sofia Tan,3,2910,8%,8031.6
+ORD-1544,03-01-26,East,Online,Returning,Office Supplies,Pen Pack,Amir Hassan,6,11.4,8%,62.93
+ORD-1545,11-03-26,Central,Retail Store,Returning,Networking,Network Switch,Chloe Lim,2,190.8,10%,343.44
+ORD-1546,01-07-26,South,Corporate Sales,Returning,Computers,All-in-One PC,Raj Kumar,1,3060,5%,2907
+ORD-1547,21-09-26,North,Retail Store,Returning,Accessories,USB-C Hub,Mei Tan,3,55,0%,165
+ORD-1548,22-12-26,North,Corporate Sales,Returning,Storage,USB Drive 128GB,Daniel Wong,3,63.6,10%,171.72
+ORD-1549,02-03-26,North,Corporate Sales,Returning,Monitors,24-inch Monitor,Aisha Lim,1,580,20%,464
+ORD-1550,01-12-26,North,Online,Returning,Accessories,Wireless Mouse,Aisha Lim,5,45,10%,202.5
+ORD-1551,28-12-26,Central,Online,Returning,Networking,Wi-Fi Router,Kevin Yap,2,280,0%,560
+ORD-1552,23-01-26,West,Online,Returning,Networking,Wi-Fi Router,Sofia Tan,3,296.8,10%,801.36
+ORD-1553,04-11-26,North,Retail Store,Returning,Accessories,Keyboard,Daniel Wong,2,67.6,15%,114.92
+ORD-1554,11-09-26,North,Corporate Sales,Returning,Computers,Laptop Air 13,Mei Tan,1,2375,5%,2256.25
+ORD-1555,25-04-26,South,Corporate Sales,Returning,Monitors,24-inch Monitor,Jason Lee,1,580,15%,493
+ORD-1556,06-05-26,North,Retail Store,New,Accessories,Wireless Mouse,Aisha Lim,2,45,10%,81
+ORD-1557,07-09-26,North,Online,Returning,Accessories,Keyboard,Daniel Wong,3,61.75,8%,170.43
+ORD-1558,21-12-26,Central,Online,Returning,Monitors,27-inch Monitor,Kevin Yap,5,824.5,20%,3298
+ORD-1559,25-05-26,Central,Retail Store,Returning,Storage,External HDD 2TB,Chloe Lim,1,320,0%,320
+ORD-1560,30-09-26,East,Online,Returning,Accessories,Mouse Pad,Amir Hassan,2,15.3,5%,29.07
+ORD-1561,29-08-26,West,Online,Returning,Networking,Mesh Wi-Fi Set,Sofia Tan,4,750,5%,2850
+ORD-1562,08-01-26,West,Retail Store,New,Accessories,Mouse Pad,Sofia Tan,1,15.3,0%,15.3
+ORD-1563,24-02-26,South,Online,Returning,Accessories,Webcam,Raj Kumar,1,84.8,5%,80.56
+ORD-1564,15-12-26,North,Online,Returning,Accessories,Laptop Stand,Daniel Wong,1,38,3%,36.86
+ORD-1565,09-08-26,North,Marketplace,Returning,Accessories,Laptop Stand,Daniel Wong,6,38,8%,209.76
+ORD-1566,29-12-26,North,Marketplace,Returning,Accessories,Webcam,Aisha Lim,5,84.8,5%,402.8
+ORD-1567,09-11-26,North,Retail Store,Returning,Computers,Gaming Laptop,Mei Tan,2,4200,10%,7560
+ORD-1568,29-12-26,North,Marketplace,New,Monitors,24-inch Monitor,Daniel Wong,2,603.2,8%,1109.89
+ORD-1569,15-11-26,East,Online,Returning,Storage,Memory Card 256GB,Grace Ng,1,90,5%,85.5
+ORD-1570,01-12-26,East,Online,Returning,Office Supplies,Sticky Notes,Nora Chen,7,7.6,8%,48.94
+ORD-1571,13-11-26,North,Marketplace,Returning,Storage,External SSD 1TB,Daniel Wong,2,436.5,10%,785.7
+ORD-1572,14-01-26,West,Corporate Sales,Returning,Monitors,27-inch Monitor,Sofia Tan,2,824.5,5%,1566.55
+ORD-1573,30-07-26,West,Marketplace,New,Computers,All-in-One PC,Priya Shah,1,2850,3%,2764.5
+ORD-1574,18-09-26,West,Online,Returning,Accessories,Wireless Mouse,Priya Shah,4,47.7,10%,171.72
+ORD-1575,24-03-26,West,Online,Returning,Monitors,Portable Monitor,Ben Ho,1,700,5%,665
+ORD-1576,17-07-26,Central,Retail Store,Returning,Office Supplies,Desk Organizer,Kevin Yap,3,37.1,10%,100.17
+ORD-1577,29-11-26,North,Marketplace,Returning,Accessories,Keyboard,Mei Tan,7,65,0%,455
+ORD-1578,23-04-26,North,Online,New,Networking,Wi-Fi Router,Mei Tan,2,280,8%,515.2
+ORD-1579,14-06-26,East,Corporate Sales,New,Accessories,Keyboard,Grace Ng,6,66.3,5%,377.91
+ORD-1580,16-10-26,East,Corporate Sales,Returning,Monitors,Ultrawide Monitor,Amir Hassan,3,1500,5%,4275
+ORD-1581,12-03-26,Central,Corporate Sales,New,Computers,Gaming Laptop,Kevin Yap,1,4200,3%,4074
+ORD-1582,06-04-26,Central,Corporate Sales,Returning,Computers,Laptop Air 13,Chloe Lim,1,2425,5%,2303.75
+ORD-1583,12-06-26,North,Retail Store,New,Computers,Desktop Mini,Mei Tan,1,1800,8%,1656
+ORD-1584,04-07-26,Central,Retail Store,Returning,Accessories,USB-C Hub,Kevin Yap,1,56.1,20%,44.88
+ORD-1585,11-12-26,West,Online,Returning,Networking,Mesh Wi-Fi Set,Ben Ho,2,795,3%,1542.3
+ORD-1586,05-11-26,West,Online,New,Storage,External HDD 2TB,Priya Shah,2,339.2,5%,644.48
+ORD-1587,19-09-26,East,Corporate Sales,Returning,Computers,Laptop Pro 14,Grace Ng,1,3392,20%,2713.6
+ORD-1588,16-06-26,South,Retail Store,Returning,Office Supplies,Desk Organizer,Farah Ali,1,36.4,15%,30.94
+ORD-1589,01-06-26,South,Online,Returning,Office Supplies,Notebook Set,Farah Ali,4,25,8%,92
+ORD-1590,10-11-26,North,Corporate Sales,Returning,Storage,Memory Card 256GB,Mei Tan,11,90,10%,891
+ORD-1591,16-03-26,Central,Retail Store,New,Networking,Network Switch,Hafiz Rahman,1,174.6,5%,165.87
+ORD-1592,18-06-26,East,Retail Store,Returning,Accessories,USB-C Hub,Amir Hassan,3,55,0%,165
+ORD-1593,10-11-26,East,Corporate Sales,New,Office Supplies,Pen Pack,Grace Ng,5,12,10%,54
+ORD-1594,21-06-26,West,Online,New,Networking,Mesh Wi-Fi Set,Sofia Tan,1,712.5,5%,676.88
+ORD-1595,12-08-26,East,Retail Store,Returning,Storage,Memory Card 256GB,Nora Chen,2,87.3,10%,157.14
+ORD-1596,06-11-26,East,Online,Returning,Storage,USB Drive 128GB,Grace Ng,1,60,8%,55.2
+ORD-1597,12-12-26,North,Online,Returning,Accessories,Keyboard,Mei Tan,4,65,10%,234
+ORD-1598,28-07-26,South,Marketplace,Returning,Accessories,Mouse Pad,Raj Kumar,1,15.3,8%,14.08
+ORD-1599,17-01-26,South,Corporate Sales,Returning,Networking,Mesh Wi-Fi Set,Raj Kumar,4,727.5,8%,2677.2
+ORD-1600,18-10-26,East,Marketplace,Returning,Monitors,24-inch Monitor,Nora Chen,1,603.2,0%,603.2
+ORD-1601,16-12-26,South,Corporate Sales,New,Monitors,Ultrawide Monitor,Raj Kumar,2,1500,0%,3000
+ORD-1602,28-03-26,West,Corporate Sales,New,Computers,Laptop Pro 14,Sofia Tan,1,3328,10%,2995.2
+ORD-1603,16-01-26,West,Online,New,Storage,External SSD 1TB,Sofia Tan,1,477,0%,477
+ORD-1604,01-04-26,West,Corporate Sales,Returning,Computers,Laptop Air 13,Sofia Tan,1,2500,0%,2500
+ORD-1605,09-11-26,Central,Online,New,Monitors,27-inch Monitor,Chloe Lim,1,824.5,10%,742.05
+ORD-1606,23-07-26,North,Online,Returning,Monitors,24-inch Monitor,Aisha Lim,4,580,10%,2088
+ORD-1607,19-05-26,North,Corporate Sales,New,Office Supplies,Printer Paper,Mei Tan,4,18.72,3%,72.63
+ORD-1608,11-10-26,North,Online,New,Storage,USB Drive 128GB,Aisha Lim,1,57,5%,54.15
+ORD-1609,20-04-26,West,Corporate Sales,Returning,Computers,Gaming Laptop,Sofia Tan,4,4200,5%,15960
+ORD-1610,26-11-26,East,Corporate Sales,New,Networking,Network Switch,Grace Ng,6,174.6,8%,963.79
+ORD-1611,05-02-26,South,Corporate Sales,Returning,Office Supplies,Pen Pack,Raj Kumar,6,11.64,3%,67.74
+ORD-1612,13-08-26,North,Marketplace,Returning,Accessories,Mouse Pad,Aisha Lim,4,15,15%,51
+ORD-1613,22-05-26,East,Retail Store,Returning,Computers,Gaming Laptop,Nora Chen,1,4074,5%,3870.3
+ORD-1614,05-08-26,North,Corporate Sales,Returning,Monitors,24-inch Monitor,Mei Tan,1,580,10%,522
+ORD-1615,20-04-26,North,Online,Returning,Storage,Memory Card 256GB,Daniel Wong,2,90,5%,171
+ORD-1616,11-04-26,Central,Retail Store,New,Office Supplies,Printer Paper,Hafiz Rahman,2,17.46,3%,33.87
+ORD-1617,02-06-26,North,Retail Store,Returning,Computers,Laptop Air 13,Aisha Lim,1,2650,5%,2517.5
+ORD-1618,04-07-26,East,Retail Store,Returning,Monitors,Portable Monitor,Nora Chen,2,742,0%,1484
+ORD-1619,16-06-26,East,Online,Returning,Storage,USB Drive 128GB,Nora Chen,1,61.2,10%,55.08
+ORD-1620,12-11-26,Central,Retail Store,Returning,Storage,Memory Card 256GB,Hafiz Rahman,2,87.3,20%,139.68
+ORD-1621,22-05-26,South,Online,New,Accessories,Mouse Pad,Raj Kumar,5,14.55,0%,72.75
+ORD-1622,11-01-26,North,Corporate Sales,Returning,Monitors,Portable Monitor,Mei Tan,1,700,8%,644
+ORD-1623,13-12-26,East,Online,New,Monitors,27-inch Monitor,Grace Ng,1,867,15%,736.95
+ORD-1624,20-05-26,South,Marketplace,New,Storage,External SSD 1TB,Jason Lee,2,450,0%,900
+ORD-1625,08-06-26,West,Marketplace,Returning,Storage,USB Drive 128GB,Ben Ho,1,60,15%,51
+ORD-1626,12-06-26,Central,Corporate Sales,New,Office Supplies,Printer Paper,Kevin Yap,4,18.36,8%,67.56
+ORD-1627,22-07-26,West,Online,New,Storage,External HDD 2TB,Priya Shah,1,339.2,15%,288.32
+ORD-1628,09-12-26,Central,Retail Store,Returning,Office Supplies,Printer Paper,Chloe Lim,3,17.1,8%,47.2
+ORD-1629,24-04-26,West,Online,Returning,Computers,Laptop Pro 14,Ben Ho,2,3200,3%,6208
+ORD-1630,09-09-26,West,Online,New,Accessories,Wireless Mouse,Ben Ho,5,45,3%,218.25
+ORD-1631,14-08-26,East,Marketplace,New,Accessories,Wireless Mouse,Grace Ng,4,45,5%,171
+ORD-1632,28-03-26,North,Corporate Sales,Returning,Accessories,Wireless Mouse,Aisha Lim,8,45.9,15%,312.12
+ORD-1633,22-11-26,West,Online,Returning,Storage,External HDD 2TB,Sofia Tan,1,320,10%,288
+ORD-1634,27-07-26,East,Corporate Sales,Returning,Monitors,24-inch Monitor,Amir Hassan,2,580,10%,1044
+ORD-1635,19-05-26,West,Marketplace,Returning,Networking,Mesh Wi-Fi Set,Ben Ho,1,750,3%,727.5
+ORD-1636,09-06-26,Central,Online,Returning,Storage,External SSD 1TB,Chloe Lim,3,459,8%,1266.84
+ORD-1637,29-12-26,Central,Online,Returning,Computers,Desktop Mini,Chloe Lim,1,1710,20%,1368
+ORD-1638,22-11-26,Central,Online,Returning,Storage,USB Drive 128GB,Hafiz Rahman,2,62.4,20%,99.84
+ORD-1639,22-11-26,North,Marketplace,Returning,Computers,Gaming Laptop,Mei Tan,1,4200,20%,3360
+ORD-1640,28-04-26,Central,Marketplace,Returning,Office Supplies,Printer Paper,Hafiz Rahman,2,17.1,0%,34.2
+ORD-1641,14-06-26,Central,Online,Returning,Networking,Wi-Fi Router,Hafiz Rahman,4,280,8%,1030.4
+ORD-1642,24-06-26,Central,Corporate Sales,Returning,Accessories,Wireless Mouse,Chloe Lim,8,45,15%,306
+ORD-1643,07-01-26,West,Online,New,Accessories,Webcam,Ben Ho,5,80,8%,368
+ORD-1644,28-06-26,West,Online,Returning,Office Supplies,Desk Organizer,Ben Ho,1,35,8%,32.2
+ORD-1645,27-11-26,Central,Online,Returning,Networking,Mesh Wi-Fi Set,Kevin Yap,7,727.5,5%,4837.88
+ORD-1646,02-11-26,South,Retail Store,New,Accessories,Laptop Stand,Jason Lee,7,38,3%,258.02
+ORD-1647,25-07-26,Central,Retail Store,Returning,Accessories,Mouse Pad,Hafiz Rahman,1,15,15%,12.75
+ORD-1648,16-04-26,South,Retail Store,New,Accessories,Laptop Stand,Raj Kumar,2,38,3%,73.72
+ORD-1649,09-01-26,North,Retail Store,New,Monitors,Portable Monitor,Aisha Lim,1,679,0%,679
+ORD-1650,13-12-26,West,Corporate Sales,Returning,Storage,USB Drive 128GB,Ben Ho,3,58.2,0%,174.6
+ORD-1651,16-12-26,Central,Marketplace,Returning,Networking,Wi-Fi Router,Hafiz Rahman,2,266,10%,478.8
+ORD-1652,22-12-26,South,Marketplace,Returning,Storage,USB Drive 128GB,Farah Ali,3,60,20%,144
+ORD-1653,11-02-26,West,Retail Store,New,Computers,Laptop Air 13,Priya Shah,2,2650,10%,4770
+ORD-1654,14-05-26,South,Marketplace,Returning,Storage,USB Drive 128GB,Jason Lee,2,61.2,3%,118.73
+ORD-1655,25-12-26,Central,Retail Store,Returning,Storage,Memory Card 256GB,Chloe Lim,1,85.5,0%,85.5
+ORD-1656,09-01-26,North,Retail Store,New,Office Supplies,Printer Paper,Daniel Wong,2,17.1,20%,27.36
+ORD-1657,16-07-26,North,Corporate Sales,New,Computers,Laptop Air 13,Daniel Wong,1,2500,3%,2425
+ORD-1658,19-11-26,Central,Retail Store,Returning,Networking,Mesh Wi-Fi Set,Hafiz Rahman,6,780,5%,4446
+ORD-1659,29-09-26,South,Online,Returning,Accessories,Laptop Stand,Raj Kumar,5,36.86,0%,184.3
+ORD-1660,23-06-26,West,Retail Store,Returning,Monitors,24-inch Monitor,Ben Ho,4,591.6,10%,2129.76
+ORD-1661,24-05-26,Central,Marketplace,Returning,Accessories,Wireless Mouse,Chloe Lim,2,45,0%,90
+ORD-1662,20-07-26,South,Retail Store,New,Networking,Network Switch,Farah Ali,1,174.6,0%,174.6
+ORD-1663,10-10-26,West,Marketplace,New,Accessories,USB-C Hub,Ben Ho,6,55,8%,303.6
+ORD-1664,27-09-26,South,Online,Returning,Computers,Desktop Mini,Farah Ali,1,1872,5%,1778.4
+ORD-1665,14-08-26,West,Online,Returning,Networking,Mesh Wi-Fi Set,Priya Shah,6,750,5%,4275
+ORD-1666,10-07-26,East,Online,Returning,Computers,Laptop Air 13,Amir Hassan,2,2500,5%,4750
+ORD-1667,18-08-26,North,Online,New,Computers,Laptop Pro 14,Aisha Lim,1,3392,5%,3222.4
+ORD-1668,19-05-26,North,Retail Store,New,Storage,External HDD 2TB,Aisha Lim,5,320,0%,1600
+ORD-1669,10-11-26,South,Corporate Sales,Returning,Monitors,Ultrawide Monitor,Raj Kumar,4,1530,15%,5202
+ORD-1670,03-03-26,West,Retail Store,Returning,Accessories,Webcam,Sofia Tan,1,76,0%,76
+ORD-1671,15-09-26,West,Marketplace,Returning,Storage,Memory Card 256GB,Ben Ho,3,90,20%,216
+ORD-1672,23-09-26,West,Marketplace,New,Accessories,Keyboard,Sofia Tan,5,63.05,10%,283.73
+ORD-1673,07-11-26,East,Online,New,Office Supplies,Sticky Notes,Nora Chen,1,8,15%,6.8
+ORD-1674,01-06-26,North,Marketplace,Returning,Computers,Gaming Laptop,Mei Tan,1,4452,8%,4095.84
+ORD-1675,19-03-26,Central,Retail Store,New,Accessories,Mouse Pad,Kevin Yap,7,15.6,10%,98.28
+ORD-1676,24-08-26,East,Online,Returning,Monitors,Portable Monitor,Amir Hassan,2,700,5%,1330
+ORD-1677,18-08-26,North,Marketplace,Returning,Monitors,Portable Monitor,Mei Tan,1,714,5%,678.3
+ORD-1678,07-04-26,East,Retail Store,Returning,Monitors,Ultrawide Monitor,Grace Ng,1,1590,3%,1542.3
+ORD-1679,14-06-26,Central,Corporate Sales,Returning,Office Supplies,Pen Pack,Kevin Yap,5,12,15%,51
+ORD-1680,06-07-26,North,Retail Store,New,Computers,Gaming Laptop,Mei Tan,1,4200,5%,3990
+ORD-1681,09-05-26,South,Online,Returning,Office Supplies,Notebook Set,Raj Kumar,2,24.25,0%,48.5
+ORD-1682,08-02-26,East,Marketplace,Returning,Storage,USB Drive 128GB,Grace Ng,5,60,15%,255
+ORD-1683,23-09-26,North,Marketplace,Returning,Networking,Wi-Fi Router,Mei Tan,4,271.6,8%,999.49
+ORD-1684,02-11-26,East,Online,New,Accessories,Laptop Stand,Grace Ng,4,38,10%,136.8
+ORD-1685,28-07-26,North,Corporate Sales,New,Computers,Laptop Air 13,Mei Tan,3,2650,10%,7155
+ORD-1686,26-04-26,East,Online,New,Accessories,Mouse Pad,Nora Chen,2,15.6,8%,28.7
+ORD-1687,17-10-26,East,Online,Returning,Computers,Gaming Laptop,Grace Ng,3,4452,5%,12688.2
+ORD-1688,01-05-26,East,Corporate Sales,Returning,Monitors,24-inch Monitor,Nora Chen,1,562.6,5%,534.47
+ORD-1689,13-06-26,West,Corporate Sales,Returning,Networking,Wi-Fi Router,Priya Shah,6,280,15%,1428
+ORD-1690,10-07-26,West,Online,New,Office Supplies,Sticky Notes,Sofia Tan,4,8,5%,30.4
+ORD-1691,20-11-26,Central,Corporate Sales,Returning,Networking,Network Switch,Kevin Yap,11,180,3%,1920.6
+ORD-1692,24-05-26,West,Marketplace,Returning,Monitors,27-inch Monitor,Ben Ho,2,824.5,5%,1566.55
+ORD-1693,06-10-26,North,Marketplace,Returning,Accessories,Laptop Stand,Mei Tan,8,39.52,0%,316.16
+ORD-1694,09-11-26,West,Online,New,Storage,External SSD 1TB,Ben Ho,2,477,10%,858.6
+ORD-1695,08-05-26,Central,Marketplace,Returning,Office Supplies,Sticky Notes,Kevin Yap,2,8,5%,15.2
+ORD-1696,05-08-26,West,Retail Store,New,Computers,All-in-One PC,Sofia Tan,2,3000,3%,5820
+ORD-1697,14-03-26,Central,Online,New,Office Supplies,Printer Paper,Kevin Yap,2,18,3%,34.92
+ORD-1698,18-06-26,East,Retail Store,New,Monitors,Portable Monitor,Grace Ng,2,742,20%,1187.2
+ORD-1699,27-12-26,North,Retail Store,Returning,Monitors,24-inch Monitor,Mei Tan,1,580,0%,580
+ORD-1700,12-12-26,Central,Online,Returning,Accessories,Laptop Stand,Hafiz Rahman,1,38,3%,36.86
+ORD-1701,12-04-26,South,Retail Store,Returning,Accessories,Webcam,Farah Ali,1,83.2,15%,70.72
+ORD-1702,27-03-26,West,Online,Returning,Accessories,Wireless Mouse,Ben Ho,2,46.8,3%,90.79
+ORD-1703,26-11-26,South,Marketplace,Returning,Accessories,Keyboard,Raj Kumar,4,68.9,10%,248.04
+ORD-1704,11-11-26,North,Retail Store,Returning,Computers,Gaming Laptop,Aisha Lim,1,4284,20%,3427.2
+ORD-1705,21-10-26,North,Online,New,Storage,USB Drive 128GB,Daniel Wong,3,58.2,0%,174.6
+ORD-1706,25-07-26,North,Retail Store,New,Monitors,24-inch Monitor,Mei Tan,2,562.6,5%,1068.94
+ORD-1707,07-04-26,South,Corporate Sales,Returning,Monitors,Ultrawide Monitor,Raj Kumar,2,1560,8%,2870.4
+ORD-1708,06-05-26,South,Marketplace,New,Accessories,Wireless Mouse,Raj Kumar,3,43.65,5%,124.4
+ORD-1709,03-04-26,North,Marketplace,Returning,Accessories,Laptop Stand,Aisha Lim,1,38,0%,38
+ORD-1710,05-02-26,South,Online,Returning,Office Supplies,Notebook Set,Jason Lee,1,23.75,10%,21.38
+ORD-1711,17-04-26,West,Retail Store,New,Accessories,USB-C Hub,Priya Shah,1,57.2,0%,57.2
+ORD-1712,29-04-26,North,Retail Store,Returning,Accessories,Webcam,Mei Tan,2,80,5%,152
+ORD-1713,17-11-26,North,Marketplace,Returning,Networking,Mesh Wi-Fi Set,Mei Tan,7,780,8%,5023.2
+ORD-1714,15-01-26,Central,Retail Store,Returning,Accessories,Wireless Mouse,Kevin Yap,2,47.7,3%,92.54
+ORD-1715,12-06-26,Central,Online,Returning,Accessories,Keyboard,Chloe Lim,2,63.05,8%,116.01
+ORD-1716,24-11-26,East,Online,Returning,Storage,USB Drive 128GB,Grace Ng,3,61.2,20%,146.88
+ORD-1717,08-06-26,West,Online,New,Networking,Ethernet Cable,Sofia Tan,6,19,3%,110.58
+ORD-1718,01-08-26,Central,Corporate Sales,Returning,Networking,Network Switch,Kevin Yap,7,187.2,10%,1179.36
+ORD-1719,18-09-26,North,Marketplace,Returning,Storage,USB Drive 128GB,Mei Tan,5,62.4,5%,296.4
+ORD-1720,26-11-26,West,Online,Returning,Networking,Network Switch,Ben Ho,1,171,0%,171
+ORD-1721,23-09-26,South,Online,Returning,Computers,Laptop Air 13,Raj Kumar,4,2500,20%,8000
+ORD-1722,29-04-26,West,Retail Store,New,Networking,Network Switch,Ben Ho,5,174.6,5%,829.35
+ORD-1723,07-03-26,West,Retail Store,Returning,Monitors,24-inch Monitor,Priya Shah,2,580,0%,1160
+ORD-1724,29-11-26,East,Corporate Sales,New,Storage,USB Drive 128GB,Grace Ng,2,63.6,8%,117.02
+ORD-1725,02-12-26,Central,Online,Returning,Computers,Laptop Pro 14,Chloe Lim,1,3392,8%,3120.64
+ORD-1726,08-11-26,North,Marketplace,Returning,Accessories,USB-C Hub,Mei Tan,2,55,15%,93.5
+ORD-1727,08-12-26,Central,Retail Store,New,Computers,Laptop Air 13,Chloe Lim,1,2550,10%,2295
+ORD-1728,14-01-26,Central,Retail Store,Returning,Computers,Desktop Mini,Hafiz Rahman,1,1800,3%,1746
+ORD-1729,27-11-26,South,Corporate Sales,Returning,Office Supplies,Sticky Notes,Jason Lee,10,8.48,10%,76.32
+ORD-1730,02-02-26,Central,Online,Returning,Storage,External HDD 2TB,Hafiz Rahman,6,304,5%,1732.8
+ORD-1731,14-08-26,North,Corporate Sales,Returning,Computers,Gaming Laptop,Mei Tan,1,4368,10%,3931.2
+ORD-1732,26-11-26,West,Online,Returning,Storage,External SSD 1TB,Sofia Tan,3,459,10%,1239.3
+ORD-1733,11-06-26,East,Online,New,Storage,External HDD 2TB,Amir Hassan,3,320,5%,912
+ORD-1734,20-06-26,East,Online,Returning,Accessories,Laptop Stand,Amir Hassan,3,39.52,10%,106.7
+ORD-1735,29-05-26,East,Online,Returning,Storage,USB Drive 128GB,Grace Ng,7,61.2,5%,406.98
+ORD-1736,02-09-26,North,Marketplace,Returning,Accessories,Laptop Stand,Mei Tan,7,38,10%,239.4
+ORD-1737,11-10-26,North,Retail Store,Returning,Monitors,Ultrawide Monitor,Mei Tan,2,1530,5%,2907
+ORD-1738,26-02-26,Central,Retail Store,Returning,Storage,External HDD 2TB,Kevin Yap,3,339.2,3%,987.07
+ORD-1739,27-10-26,South,Corporate Sales,New,Computers,Laptop Pro 14,Jason Lee,1,3264,5%,3100.8
+ORD-1740,10-02-26,East,Retail Store,Returning,Computers,Laptop Pro 14,Amir Hassan,1,3200,0%,3200
+ORD-1741,11-09-26,Central,Online,New,Accessories,Laptop Stand,Hafiz Rahman,1,36.86,8%,33.91
+ORD-1742,29-09-26,North,Marketplace,New,Accessories,Laptop Stand,Daniel Wong,7,38,20%,212.8
+ORD-1743,29-11-26,West,Online,Returning,Accessories,Keyboard,Ben Ho,3,65,10%,175.5
+ORD-1744,21-08-26,South,Online,Returning,Accessories,Webcam,Raj Kumar,4,80,3%,310.4
+ORD-1745,09-08-26,Central,Marketplace,Returning,Office Supplies,Pen Pack,Kevin Yap,4,11.64,10%,41.9
+ORD-1746,17-01-26,South,Marketplace,Returning,Computers,All-in-One PC,Jason Lee,1,3180,10%,2862
+ORD-1747,23-09-26,Central,Retail Store,Returning,Storage,External SSD 1TB,Chloe Lim,1,450,3%,436.5
+ORD-1748,10-06-26,East,Online,New,Office Supplies,Desk Organizer,Amir Hassan,1,33.95,3%,32.93
+ORD-1749,08-07-26,East,Retail Store,Returning,Monitors,Portable Monitor,Amir Hassan,1,728,10%,655.2
+ORD-1750,01-04-26,North,Online,Returning,Computers,Laptop Pro 14,Daniel Wong,2,3200,5%,6080
+ORD-1751,09-02-26,Central,Online,New,Accessories,Keyboard,Hafiz Rahman,1,66.3,3%,64.31
+ORD-1752,25-10-26,West,Online,Returning,Networking,Ethernet Cable,Ben Ho,4,19,3%,73.72
+ORD-1753,13-10-26,Central,Marketplace,Returning,Accessories,Mouse Pad,Kevin Yap,5,15,3%,72.75
+ORD-1754,16-10-26,North,Retail Store,Returning,Monitors,Portable Monitor,Mei Tan,3,714,3%,2077.74
+ORD-1755,23-06-26,South,Retail Store,Returning,Accessories,Keyboard,Farah Ali,2,65,10%,117
+ORD-1756,27-11-26,South,Online,Returning,Storage,USB Drive 128GB,Raj Kumar,3,61.2,10%,165.24
+ORD-1757,05-12-26,Central,Marketplace,Returning,Office Supplies,Sticky Notes,Hafiz Rahman,8,8.32,5%,63.23
+ORD-1758,13-01-26,North,Online,Returning,Monitors,Ultrawide Monitor,Mei Tan,1,1455,8%,1338.6
+ORD-1759,23-01-26,East,Online,New,Networking,Network Switch,Grace Ng,1,180,3%,174.6
+ORD-1760,02-01-26,South,Online,New,Networking,Network Switch,Farah Ali,8,180,0%,1440
+ORD-1761,03-06-26,South,Marketplace,New,Office Supplies,Desk Organizer,Raj Kumar,5,36.4,10%,163.8
+ORD-1762,31-08-26,South,Online,Returning,Monitors,27-inch Monitor,Farah Ali,5,807.5,5%,3835.63
+ORD-1763,08-08-26,East,Marketplace,Returning,Monitors,24-inch Monitor,Amir Hassan,1,562.6,15%,478.21
+ORD-1764,27-05-26,West,Online,Returning,Office Supplies,Pen Pack,Priya Shah,1,12.48,15%,10.61
+ORD-1765,13-06-26,Central,Online,Returning,Computers,Laptop Pro 14,Kevin Yap,2,3200,3%,6208
+ORD-1766,22-07-26,Central,Corporate Sales,Returning,Computers,Gaming Laptop,Hafiz Rahman,4,4368,8%,16074.24
+ORD-1767,04-02-26,East,Corporate Sales,Returning,Computers,Laptop Air 13,Grace Ng,1,2375,0%,2375
+ORD-1768,15-09-26,South,Corporate Sales,Returning,Monitors,24-inch Monitor,Farah Ali,1,580,15%,493
+ORD-1769,15-09-26,East,Online,Returning,Accessories,USB-C Hub,Nora Chen,2,55,3%,106.7
+ORD-1770,01-03-26,East,Online,New,Storage,External HDD 2TB,Amir Hassan,4,310.4,0%,1241.6
+ORD-1771,12-03-26,North,Corporate Sales,Returning,Monitors,Portable Monitor,Daniel Wong,3,665,15%,1695.75
+ORD-1772,22-09-26,Central,Retail Store,New,Accessories,Wireless Mouse,Chloe Lim,4,42.75,8%,157.32
+ORD-1773,08-05-26,North,Online,New,Accessories,Keyboard,Daniel Wong,1,63.05,10%,56.75
+ORD-1774,06-03-26,North,Retail Store,Returning,Computers,Laptop Air 13,Aisha Lim,3,2500,5%,7125
+ORD-1775,07-02-26,North,Online,New,Storage,External SSD 1TB,Daniel Wong,1,468,0%,468
+ORD-1776,21-11-26,West,Online,Returning,Computers,All-in-One PC,Priya Shah,4,3180,3%,12338.4
+ORD-1777,30-10-26,Central,Online,Returning,Monitors,Portable Monitor,Kevin Yap,1,700,8%,644
+ORD-1778,28-05-26,West,Online,New,Networking,Network Switch,Priya Shah,3,187.2,8%,516.67
+ORD-1779,01-08-26,North,Retail Store,Returning,Computers,Gaming Laptop,Aisha Lim,1,4200,0%,4200
+ORD-1780,07-07-26,North,Online,New,Networking,Network Switch,Mei Tan,1,183.6,3%,178.09
+ORD-1781,14-07-26,West,Online,New,Office Supplies,Desk Organizer,Priya Shah,1,35.7,5%,33.92
+ORD-1782,26-12-26,West,Corporate Sales,Returning,Monitors,Ultrawide Monitor,Ben Ho,1,1500,0%,1500
+ORD-1783,07-01-26,North,Marketplace,Returning,Accessories,Keyboard,Daniel Wong,1,65,0%,65
+ORD-1784,06-06-26,West,Online,New,Accessories,Laptop Stand,Ben Ho,7,40.28,5%,267.86
+ORD-1785,12-02-26,South,Online,Returning,Monitors,Portable Monitor,Raj Kumar,3,700,10%,1890
+ORD-1786,14-10-26,Central,Corporate Sales,Returning,Monitors,27-inch Monitor,Hafiz Rahman,1,850,8%,782
+ORD-1787,18-04-26,East,Online,New,Monitors,27-inch Monitor,Grace Ng,1,850,10%,765
+ORD-1788,16-10-26,South,Retail Store,Returning,Office Supplies,Printer Paper,Raj Kumar,2,19.08,20%,30.53
+ORD-1789,02-06-26,Central,Online,Returning,Accessories,USB-C Hub,Hafiz Rahman,4,55,15%,187
+ORD-1790,16-07-26,West,Online,New,Computers,Gaming Laptop,Ben Ho,1,4200,0%,4200
+ORD-1791,22-09-26,North,Corporate Sales,New,Monitors,27-inch Monitor,Daniel Wong,1,850,8%,782
+ORD-1792,01-11-26,North,Online,Returning,Computers,All-in-One PC,Aisha Lim,1,2910,5%,2764.5
+ORD-1793,14-03-26,South,Online,Returning,Storage,Memory Card 256GB,Jason Lee,4,90,10%,324
+ORD-1794,04-11-26,West,Corporate Sales,New,Computers,Laptop Air 13,Sofia Tan,1,2600,0%,2600
+ORD-1795,01-11-26,North,Corporate Sales,Returning,Monitors,Ultrawide Monitor,Daniel Wong,1,1560,8%,1435.2
+ORD-1796,16-02-26,North,Marketplace,Returning,Office Supplies,Pen Pack,Mei Tan,1,12,3%,11.64
+ORD-1797,29-04-26,Central,Retail Store,Returning,Accessories,Mouse Pad,Chloe Lim,1,15,0%,15
+ORD-1798,11-04-26,North,Online,Returning,Storage,External SSD 1TB,Daniel Wong,2,427.5,20%,684
+ORD-1799,02-08-26,North,Retail Store,New,Storage,USB Drive 128GB,Aisha Lim,2,63.6,3%,123.38
+ORD-1800,22-05-26,Central,Marketplace,Returning,Networking,Network Switch,Hafiz Rahman,3,187.2,20%,449.28
+ORD-1801,01-11-26,East,Corporate Sales,Returning,Networking,Mesh Wi-Fi Set,Amir Hassan,8,712.5,15%,4845
+ORD-1802,25-12-26,Central,Online,Returning,Storage,Memory Card 256GB,Kevin Yap,3,93.6,0%,280.8
+ORD-1803,27-12-26,South,Retail Store,Returning,Networking,Ethernet Cable,Jason Lee,1,21.2,8%,19.5
+ORD-1804,03-08-26,South,Marketplace,Returning,Monitors,24-inch Monitor,Raj Kumar,1,603.2,3%,585.1
+ORD-1805,29-11-26,East,Marketplace,Returning,Accessories,Wireless Mouse,Amir Hassan,5,45,20%,180
+ORD-1806,15-03-26,Central,Retail Store,Returning,Computers,Laptop Air 13,Chloe Lim,1,2425,20%,1940
+ORD-1807,30-03-26,South,Retail Store,New,Storage,Memory Card 256GB,Jason Lee,3,87.3,15%,222.62
+ORD-1808,03-10-26,Central,Online,New,Monitors,24-inch Monitor,Kevin Yap,1,591.6,8%,544.27
+ORD-1809,21-10-26,West,Retail Store,Returning,Office Supplies,Pen Pack,Sofia Tan,1,12,0%,12
+ORD-1810,19-05-26,Central,Corporate Sales,New,Computers,Desktop Mini,Chloe Lim,1,1872,0%,1872
+ORD-1811,07-08-26,Central,Marketplace,New,Computers,Laptop Air 13,Hafiz Rahman,1,2500,0%,2500
+ORD-1812,27-05-26,Central,Marketplace,Returning,Monitors,Ultrawide Monitor,Kevin Yap,2,1500,15%,2550
+ORD-1813,11-01-26,South,Marketplace,New,Networking,Network Switch,Farah Ali,3,180,10%,486
+ORD-1814,26-01-26,South,Marketplace,New,Storage,External HDD 2TB,Farah Ali,6,304,10%,1641.6
+ORD-1815,10-10-26,Central,Corporate Sales,Returning,Networking,Network Switch,Hafiz Rahman,6,183.6,8%,1013.47
+ORD-1816,13-10-26,North,Corporate Sales,New,Networking,Network Switch,Daniel Wong,3,174.6,10%,471.42
+ORD-1817,02-11-26,Central,Corporate Sales,Returning,Computers,Laptop Air 13,Chloe Lim,1,2650,5%,2517.5
+ORD-1818,26-03-26,West,Corporate Sales,New,Storage,External SSD 1TB,Priya Shah,6,450,20%,2160
+ORD-1819,30-11-26,North,Online,Returning,Networking,Wi-Fi Router,Daniel Wong,3,285.6,20%,685.44
+ORD-1820,08-10-26,North,Online,Returning,Storage,External HDD 2TB,Daniel Wong,4,332.8,20%,1064.96
+ORD-1821,25-09-26,East,Marketplace,Returning,Storage,Memory Card 256GB,Nora Chen,1,91.8,0%,91.8
+ORD-1822,22-07-26,Central,Online,Returning,Networking,Network Switch,Kevin Yap,4,180,0%,720
+ORD-1823,16-03-26,Central,Corporate Sales,New,Computers,Desktop Mini,Kevin Yap,1,1746,15%,1484.1
+ORD-1824,27-03-26,West,Retail Store,Returning,Office Supplies,Sticky Notes,Priya Shah,1,8.48,10%,7.63
+ORD-1825,26-09-26,West,Corporate Sales,New,Storage,External SSD 1TB,Sofia Tan,11,450,10%,4455
+ORD-1826,26-07-26,South,Online,Returning,Storage,External SSD 1TB,Raj Kumar,5,450,0%,2250
+ORD-1827,12-07-26,Central,Online,Returning,Storage,External HDD 2TB,Hafiz Rahman,1,320,15%,272
+ORD-1828,15-09-26,North,Retail Store,New,Office Supplies,Desk Organizer,Mei Tan,4,35,8%,128.8
+ORD-1829,07-04-26,North,Marketplace,New,Accessories,Webcam,Daniel Wong,3,80,5%,228
+ORD-1830,03-08-26,East,Online,Returning,Accessories,USB-C Hub,Grace Ng,7,53.35,8%,343.57
+ORD-1831,07-03-26,North,Corporate Sales,Returning,Storage,External HDD 2TB,Daniel Wong,7,326.4,10%,2056.32
+ORD-1832,14-08-26,Central,Online,Returning,Computers,All-in-One PC,Chloe Lim,1,3000,0%,3000
+ORD-1833,14-09-26,North,Corporate Sales,Returning,Computers,Desktop Mini,Mei Tan,2,1800,3%,3492
+ORD-1834,08-02-26,South,Online,Returning,Accessories,Mouse Pad,Raj Kumar,3,15,10%,40.5
+ORD-1835,23-07-26,East,Online,New,Accessories,Wireless Mouse,Nora Chen,2,45,8%,82.8
+ORD-1836,24-05-26,West,Corporate Sales,Returning,Networking,Network Switch,Priya Shah,8,190.8,5%,1450.08
+ORD-1837,05-07-26,West,Online,Returning,Accessories,Mouse Pad,Priya Shah,4,15.3,3%,59.36
+ORD-1838,15-06-26,North,Marketplace,Returning,Monitors,Ultrawide Monitor,Mei Tan,2,1560,10%,2808
+ORD-1839,28-04-26,North,Online,Returning,Office Supplies,Notebook Set,Mei Tan,4,24.25,15%,82.45
+ORD-1840,03-08-26,West,Retail Store,Returning,Office Supplies,Printer Paper,Priya Shah,2,18,5%,34.2
+ORD-1841,23-11-26,North,Online,New,Office Supplies,Notebook Set,Mei Tan,4,26,15%,88.4
+ORD-1842,22-12-26,Central,Marketplace,Returning,Monitors,24-inch Monitor,Kevin Yap,4,614.8,10%,2213.28
+ORD-1843,06-11-26,North,Marketplace,Returning,Networking,Network Switch,Mei Tan,2,190.8,8%,351.07
+ORD-1844,22-05-26,South,Retail Store,Returning,Accessories,Laptop Stand,Jason Lee,2,40.28,3%,78.14
+ORD-1845,13-09-26,North,Online,Returning,Storage,External SSD 1TB,Mei Tan,6,477,10%,2575.8
+ORD-1846,20-05-26,East,Online,New,Computers,Laptop Air 13,Amir Hassan,1,2600,0%,2600
+ORD-1847,17-03-26,East,Online,New,Monitors,27-inch Monitor,Amir Hassan,1,850,3%,824.5
+ORD-1848,29-05-26,North,Marketplace,New,Computers,Gaming Laptop,Mei Tan,1,4200,10%,3780
+ORD-1849,28-05-26,West,Online,New,Accessories,USB-C Hub,Sofia Tan,6,56.1,0%,336.6
+ORD-1850,31-12-26,West,Online,Returning,Monitors,27-inch Monitor,Ben Ho,2,867,15%,1473.9
+ORD-1851,30-07-26,West,Marketplace,New,Networking,Wi-Fi Router,Priya Shah,1,280,8%,257.6
+ORD-1852,22-04-26,Central,Retail Store,Returning,Accessories,USB-C Hub,Hafiz Rahman,2,55,0%,110
+ORD-1853,05-04-26,West,Online,New,Accessories,Laptop Stand,Ben Ho,3,38,3%,110.58
+ORD-1854,26-09-26,North,Corporate Sales,Returning,Computers,All-in-One PC,Mei Tan,1,3000,3%,2910
+ORD-1855,07-04-26,Central,Retail Store,Returning,Accessories,Wireless Mouse,Kevin Yap,2,46.8,3%,90.79
+ORD-1856,08-12-26,South,Retail Store,Returning,Storage,USB Drive 128GB,Farah Ali,2,58.2,5%,110.58
+ORD-1857,08-09-26,South,Online,New,Accessories,Mouse Pad,Jason Lee,1,15.3,5%,14.54
+ORD-1858,06-02-26,South,Retail Store,New,Accessories,Mouse Pad,Raj Kumar,4,14.25,8%,52.44
+ORD-1859,24-05-26,Central,Corporate Sales,Returning,Monitors,27-inch Monitor,Chloe Lim,1,850,5%,807.5
+ORD-1860,24-02-26,East,Online,Returning,Office Supplies,Pen Pack,Nora Chen,4,12,15%,40.8
+ORD-1861,20-12-26,South,Corporate Sales,Returning,Computers,Laptop Air 13,Jason Lee,1,2375,8%,2185
+ORD-1862,29-04-26,West,Marketplace,Returning,Accessories,Laptop Stand,Ben Ho,3,40.28,0%,120.84
+ORD-1863,14-01-26,East,Marketplace,Returning,Accessories,Laptop Stand,Nora Chen,2,38,20%,60.8
+ORD-1864,23-10-26,North,Marketplace,Returning,Monitors,24-inch Monitor,Daniel Wong,1,580,8%,533.6
+ORD-1865,13-10-26,East,Online,New,Monitors,24-inch Monitor,Amir Hassan,2,614.8,8%,1131.23
+ORD-1866,08-04-26,South,Online,New,Accessories,Webcam,Farah Ali,2,80,5%,152
+ORD-1867,09-12-26,Central,Online,Returning,Networking,Mesh Wi-Fi Set,Kevin Yap,1,727.5,5%,691.13
+ORD-1868,11-12-26,North,Corporate Sales,Returning,Storage,Memory Card 256GB,Mei Tan,5,90,0%,450
+ORD-1869,08-11-26,West,Online,New,Accessories,Mouse Pad,Priya Shah,4,14.55,10%,52.38
+ORD-1870,21-04-26,West,Retail Store,Returning,Computers,Desktop Mini,Ben Ho,1,1800,10%,1620
+ORD-1871,08-03-26,West,Retail Store,New,Monitors,Portable Monitor,Sofia Tan,1,700,10%,630
+ORD-1872,16-03-26,Central,Online,New,Computers,Laptop Air 13,Chloe Lim,1,2600,0%,2600
+ORD-1873,08-01-26,East,Corporate Sales,Returning,Storage,External HDD 2TB,Nora Chen,8,304,5%,2310.4
+ORD-1874,01-02-26,West,Corporate Sales,New,Computers,Laptop Pro 14,Sofia Tan,1,3200,8%,2944
+ORD-1875,01-10-26,Central,Online,Returning,Computers,Laptop Pro 14,Hafiz Rahman,1,3200,10%,2880
+ORD-1876,10-11-26,South,Online,New,Storage,External SSD 1TB,Farah Ali,5,427.5,3%,2073.38
+ORD-1877,27-02-26,South,Online,New,Accessories,USB-C Hub,Jason Lee,2,55,3%,106.7
+ORD-1878,29-06-26,West,Marketplace,Returning,Networking,Mesh Wi-Fi Set,Sofia Tan,7,727.5,5%,4837.88
+ORD-1879,04-08-26,South,Marketplace,New,Accessories,Keyboard,Raj Kumar,2,65,5%,123.5
+ORD-1880,05-09-26,Central,Corporate Sales,Returning,Computers,Laptop Pro 14,Hafiz Rahman,3,3200,10%,8640
+ORD-1881,23-11-26,Central,Corporate Sales,Returning,Networking,Mesh Wi-Fi Set,Hafiz Rahman,4,765,8%,2815.2
+ORD-1882,04-11-26,East,Marketplace,New,Accessories,Keyboard,Amir Hassan,4,65,5%,247
+ORD-1883,23-06-26,Central,Retail Store,Returning,Accessories,Mouse Pad,Kevin Yap,2,15,8%,27.6
+ORD-1884,18-07-26,East,Online,New,Storage,External HDD 2TB,Nora Chen,1,310.4,0%,310.4
+ORD-1885,16-05-26,Central,Marketplace,New,Accessories,Keyboard,Kevin Yap,2,65,15%,110.5
+ORD-1886,30-12-26,East,Online,New,Storage,External SSD 1TB,Amir Hassan,2,450,0%,900
+ORD-1887,23-05-26,North,Retail Store,Returning,Monitors,27-inch Monitor,Mei Tan,1,807.5,0%,807.5
+ORD-1888,19-02-26,Central,Retail Store,Returning,Monitors,27-inch Monitor,Hafiz Rahman,1,850,8%,782
+ORD-1889,23-10-26,North,Online,New,Storage,External HDD 2TB,Daniel Wong,1,320,10%,288
+ORD-1890,15-12-26,East,Marketplace,Returning,Monitors,27-inch Monitor,Nora Chen,4,884,5%,3359.2
+ORD-1891,31-07-26,North,Online,Returning,Accessories,Keyboard,Aisha Lim,5,63.05,5%,299.49
+ORD-1892,13-09-26,Central,Online,Returning,Storage,External HDD 2TB,Kevin Yap,1,320,0%,320
+ORD-1893,11-10-26,North,Online,Returning,Accessories,Webcam,Daniel Wong,4,76,3%,294.88
+ORD-1894,30-03-26,North,Online,Returning,Monitors,Portable Monitor,Aisha Lim,1,665,0%,665
+ORD-1895,12-01-26,West,Marketplace,Returning,Accessories,USB-C Hub,Sofia Tan,7,56.1,10%,353.43
+ORD-1896,29-05-26,West,Online,Returning,Accessories,Webcam,Sofia Tan,2,83.2,15%,141.44
+ORD-1897,05-04-26,West,Online,Returning,Networking,Mesh Wi-Fi Set,Priya Shah,5,750,8%,3450
+ORD-1898,31-03-26,East,Marketplace,Returning,Monitors,Ultrawide Monitor,Amir Hassan,3,1590,5%,4531.5
+ORD-1899,31-08-26,East,Marketplace,Returning,Computers,Laptop Air 13,Amir Hassan,3,2425,8%,6693
+ORD-1900,01-02-26,North,Marketplace,Returning,Networking,Wi-Fi Router,Aisha Lim,1,296.8,5%,281.96
+ORD-1901,09-03-26,East,Online,New,Storage,Memory Card 256GB,Amir Hassan,8,90,20%,576
+ORD-1902,05-09-26,Central,Marketplace,Returning,Computers,Desktop Mini,Kevin Yap,1,1872,8%,1722.24
+ORD-1903,12-02-26,East,Retail Store,New,Accessories,USB-C Hub,Grace Ng,2,58.3,10%,104.94
+ORD-1904,21-01-26,North,Corporate Sales,Returning,Monitors,27-inch Monitor,Aisha Lim,1,824.5,3%,799.77
+ORD-1905,08-11-26,South,Retail Store,New,Monitors,Portable Monitor,Farah Ali,1,679,10%,611.1
+ORD-1906,07-10-26,South,Online,New,Storage,External HDD 2TB,Jason Lee,1,339.2,5%,322.24
+ORD-1907,16-03-26,North,Online,Returning,Networking,Network Switch,Aisha Lim,6,171,5%,974.7
+ORD-1908,07-12-26,North,Marketplace,Returning,Storage,USB Drive 128GB,Mei Tan,3,60,3%,174.6
+ORD-1909,03-04-26,South,Corporate Sales,Returning,Monitors,Ultrawide Monitor,Farah Ali,3,1500,0%,4500
+ORD-1910,25-05-26,South,Online,Returning,Monitors,27-inch Monitor,Farah Ali,1,884,8%,813.28
+ORD-1911,18-11-26,Central,Retail Store,New,Storage,External HDD 2TB,Kevin Yap,3,326.4,15%,832.32
+ORD-1912,24-10-26,West,Online,Returning,Networking,Network Switch,Ben Ho,1,183.6,20%,146.88
+ORD-1913,24-04-26,North,Retail Store,Returning,Accessories,USB-C Hub,Mei Tan,1,53.35,10%,48.02
+ORD-1914,18-06-26,West,Retail Store,New,Accessories,Keyboard,Ben Ho,2,61.75,8%,113.62
+ORD-1915,17-11-26,Central,Online,Returning,Networking,Network Switch,Hafiz Rahman,2,187.2,15%,318.24
+ORD-1916,25-07-26,South,Marketplace,Returning,Computers,All-in-One PC,Jason Lee,1,3000,5%,2850
+ORD-1917,14-09-26,West,Corporate Sales,Returning,Networking,Wi-Fi Router,Priya Shah,10,271.6,0%,2716
+ORD-1918,30-01-26,South,Retail Store,Returning,Networking,Wi-Fi Router,Jason Lee,3,296.8,10%,801.36
+ORD-1919,14-04-26,North,Corporate Sales,Returning,Computers,Gaming Laptop,Aisha Lim,1,4074,10%,3666.6
+ORD-1920,27-06-26,West,Corporate Sales,Returning,Networking,Mesh Wi-Fi Set,Ben Ho,5,750,10%,3375
+ORD-1921,26-11-26,Central,Corporate Sales,New,Networking,Wi-Fi Router,Kevin Yap,2,266,15%,452.2
+ORD-1922,20-11-26,South,Online,Returning,Computers,All-in-One PC,Raj Kumar,1,3120,10%,2808
+ORD-1923,19-11-26,East,Marketplace,Returning,Storage,Memory Card 256GB,Nora Chen,3,91.8,8%,253.37
+ORD-1924,05-09-26,East,Retail Store,Returning,Office Supplies,Desk Organizer,Nora Chen,7,35,3%,237.65
+ORD-1925,01-01-26,West,Retail Store,New,Storage,External SSD 1TB,Ben Ho,1,468,8%,430.56
+ORD-1926,25-09-26,South,Online,Returning,Accessories,Webcam,Farah Ali,4,80,10%,288
+ORD-1927,22-10-26,North,Online,New,Accessories,Webcam,Mei Tan,1,77.6,15%,65.96
+ORD-1928,10-02-26,South,Online,New,Office Supplies,Pen Pack,Farah Ali,1,12.48,8%,11.48
+ORD-1929,31-01-26,West,Online,Returning,Office Supplies,Printer Paper,Sofia Tan,1,18,0%,18
+ORD-1930,21-09-26,East,Online,Returning,Networking,Network Switch,Nora Chen,1,171,10%,153.9
+ORD-1931,01-03-26,East,Retail Store,Returning,Accessories,Laptop Stand,Nora Chen,6,36.86,0%,221.16
+ORD-1932,24-03-26,West,Online,New,Accessories,Wireless Mouse,Ben Ho,4,45.9,5%,174.42
+ORD-1933,16-10-26,East,Marketplace,Returning,Accessories,Keyboard,Grace Ng,7,65,0%,455
+ORD-1934,26-05-26,North,Corporate Sales,Returning,Monitors,Ultrawide Monitor,Aisha Lim,2,1530,8%,2815.2
+ORD-1935,12-03-26,South,Retail Store,New,Accessories,Wireless Mouse,Jason Lee,3,45,3%,130.95
+ORD-1936,17-12-26,South,Online,New,Computers,Laptop Air 13,Farah Ali,1,2550,5%,2422.5
+ORD-1937,25-05-26,South,Online,Returning,Storage,External HDD 2TB,Raj Kumar,3,339.2,3%,987.07
+ORD-1938,13-08-26,South,Online,New,Monitors,24-inch Monitor,Farah Ali,2,603.2,3%,1170.21
+ORD-1939,02-03-26,Central,Retail Store,Returning,Monitors,24-inch Monitor,Hafiz Rahman,1,614.8,3%,596.36
+ORD-1940,01-04-26,South,Corporate Sales,Returning,Networking,Network Switch,Raj Kumar,3,180,20%,432
+ORD-1941,30-11-26,East,Online,New,Monitors,Portable Monitor,Amir Hassan,1,700,15%,595
+ORD-1942,25-02-26,South,Retail Store,Returning,Storage,Memory Card 256GB,Raj Kumar,5,95.4,20%,381.6
+ORD-1943,20-11-26,North,Online,Returning,Accessories,Laptop Stand,Daniel Wong,1,39.52,3%,38.33
+ORD-1944,12-11-26,Central,Retail Store,New,Storage,External SSD 1TB,Chloe Lim,6,450,0%,2700
+ORD-1945,03-12-26,South,Corporate Sales,Returning,Computers,Laptop Air 13,Farah Ali,1,2500,3%,2425
+ORD-1946,25-11-26,East,Marketplace,Returning,Storage,External SSD 1TB,Amir Hassan,3,450,10%,1215
+ORD-1947,24-05-26,East,Online,Returning,Storage,USB Drive 128GB,Nora Chen,3,60,10%,162
+ORD-1948,03-09-26,Central,Online,New,Accessories,USB-C Hub,Kevin Yap,2,55,3%,106.7
+ORD-1949,17-10-26,Central,Corporate Sales,New,Monitors,27-inch Monitor,Hafiz Rahman,4,824.5,3%,3199.06
+ORD-1950,15-06-26,Central,Retail Store,Returning,Accessories,Laptop Stand,Kevin Yap,1,39.52,5%,37.54
+ORD-1951,05-09-26,East,Online,New,Accessories,USB-C Hub,Grace Ng,2,55,5%,104.5
+ORD-1952,09-06-26,North,Retail Store,New,Accessories,USB-C Hub,Aisha Lim,3,57.2,0%,171.6
+ORD-1953,02-05-26,West,Corporate Sales,Returning,Computers,Gaming Laptop,Ben Ho,1,4200,8%,3864
+ORD-1954,04-07-26,West,Corporate Sales,Returning,Computers,Laptop Pro 14,Priya Shah,1,3040,3%,2948.8
+ORD-1955,08-02-26,Central,Corporate Sales,Returning,Monitors,27-inch Monitor,Chloe Lim,1,850,3%,824.5
+ORD-1956,10-05-26,West,Online,New,Accessories,Mouse Pad,Priya Shah,4,15.9,10%,57.24
+ORD-1957,11-04-26,West,Online,New,Monitors,24-inch Monitor,Ben Ho,1,614.8,0%,614.8
+ORD-1958,06-11-26,West,Marketplace,Returning,Networking,Wi-Fi Router,Sofia Tan,5,296.8,8%,1365.28
+ORD-1959,19-11-26,West,Online,New,Monitors,27-inch Monitor,Ben Ho,1,824.5,15%,700.83
+ORD-1960,24-06-26,South,Retail Store,Returning,Computers,Gaming Laptop,Farah Ali,2,3990,5%,7581
+ORD-1961,25-11-26,West,Marketplace,Returning,Monitors,Ultrawide Monitor,Sofia Tan,1,1425,8%,1311
+ORD-1962,05-09-26,South,Online,Returning,Storage,Memory Card 256GB,Farah Ali,1,91.8,0%,91.8
+ORD-1963,09-09-26,Central,Corporate Sales,Returning,Monitors,27-inch Monitor,Hafiz Rahman,4,850,5%,3230
+ORD-1964,14-06-26,Central,Online,New,Monitors,Ultrawide Monitor,Hafiz Rahman,1,1455,8%,1338.6
+ORD-1965,01-04-26,East,Corporate Sales,Returning,Computers,Desktop Mini,Amir Hassan,1,1800,5%,1710
+ORD-1966,02-01-26,North,Marketplace,New,Monitors,24-inch Monitor,Mei Tan,1,603.2,15%,512.72
+ORD-1967,12-04-26,Central,Corporate Sales,Returning,Networking,Mesh Wi-Fi Set,Kevin Yap,9,727.5,3%,6351.08
+ORD-1968,19-03-26,Central,Online,New,Networking,Mesh Wi-Fi Set,Chloe Lim,2,780,15%,1326
+ORD-1969,30-11-26,South,Online,Returning,Storage,USB Drive 128GB,Raj Kumar,4,60,5%,228
+ORD-1970,07-06-26,South,Online,Returning,Storage,External HDD 2TB,Raj Kumar,4,332.8,15%,1131.52
+ORD-1971,15-02-26,West,Retail Store,Returning,Computers,Desktop Mini,Ben Ho,1,1872,20%,1497.6
+ORD-1972,18-01-26,North,Corporate Sales,New,Computers,Desktop Mini,Daniel Wong,1,1800,5%,1710
+ORD-1973,19-07-26,Central,Online,Returning,Accessories,Mouse Pad,Kevin Yap,2,14.25,10%,25.65
+ORD-1974,02-06-26,North,Online,Returning,Accessories,Webcam,Daniel Wong,5,77.6,10%,349.2
+ORD-1975,02-05-26,North,Retail Store,Returning,Storage,External HDD 2TB,Mei Tan,3,320,20%,768
+ORD-1976,22-03-26,West,Online,Returning,Storage,External SSD 1TB,Sofia Tan,3,477,3%,1388.07
+ORD-1977,20-01-26,Central,Retail Store,New,Accessories,Wireless Mouse,Hafiz Rahman,2,47.7,15%,81.09
+ORD-1978,06-06-26,Central,Marketplace,Returning,Office Supplies,Printer Paper,Chloe Lim,2,17.46,10%,31.43
+ORD-1979,24-03-26,West,Online,Returning,Monitors,Portable Monitor,Priya Shah,1,742,8%,682.64
+ORD-1980,22-07-26,South,Retail Store,Returning,Monitors,Portable Monitor,Jason Lee,1,700,5%,665
+ORD-1981,19-06-26,South,Corporate Sales,Returning,Monitors,24-inch Monitor,Jason Lee,4,591.6,8%,2177.09
+ORD-1982,01-06-26,Central,Online,Returning,Monitors,Ultrawide Monitor,Chloe Lim,2,1560,3%,3026.4
+ORD-1983,24-05-26,East,Retail Store,Returning,Accessories,Mouse Pad,Grace Ng,6,15,0%,90
+ORD-1984,31-07-26,East,Corporate Sales,Returning,Networking,Ethernet Cable,Grace Ng,9,20,8%,165.6
+ORD-1985,20-05-26,Central,Online,New,Storage,External HDD 2TB,Kevin Yap,3,310.4,5%,884.64
+ORD-1986,25-06-26,North,Corporate Sales,Returning,Office Supplies,Notebook Set,Aisha Lim,9,25,8%,207
+ORD-1987,02-12-26,East,Online,Returning,Accessories,Laptop Stand,Grace Ng,6,36.1,5%,205.77
+ORD-1988,05-06-26,Central,Retail Store,New,Computers,Gaming Laptop,Hafiz Rahman,1,4200,15%,3570
+ORD-1989,26-11-26,Central,Online,New,Networking,Wi-Fi Router,Chloe Lim,1,280,3%,271.6
+ORD-1990,14-05-26,East,Marketplace,New,Storage,Memory Card 256GB,Amir Hassan,5,90,8%,414
+ORD-1991,12-07-26,East,Retail Store,New,Accessories,USB-C Hub,Nora Chen,5,57.2,5%,271.7
+ORD-1992,10-10-26,North,Retail Store,New,Monitors,24-inch Monitor,Aisha Lim,3,580,3%,1687.8
+ORD-1993,12-06-26,North,Marketplace,Returning,Accessories,Webcam,Daniel Wong,5,80,20%,320
+ORD-1994,20-05-26,North,Corporate Sales,New,Monitors,Ultrawide Monitor,Mei Tan,1,1425,5%,1353.75
+ORD-1995,25-05-26,North,Online,Returning,Computers,Laptop Pro 14,Daniel Wong,1,3200,10%,2880
+ORD-1996,23-11-26,Central,Marketplace,New,Accessories,USB-C Hub,Chloe Lim,6,53.35,8%,294.49
+ORD-1997,02-04-26,North,Retail Store,New,Computers,Gaming Laptop,Mei Tan,2,4200,10%,7560
+ORD-1998,02-01-26,North,Corporate Sales,New,Monitors,Portable Monitor,Aisha Lim,2,665,0%,1330
+ORD-1999,14-09-26,West,Retail Store,New,Accessories,Webcam,Sofia Tan,2,81.6,3%,158.3
+ORD-2000,03-04-26,East,Online,Returning,Office Supplies,Sticky Notes,Grace Ng,8,7.6,0%,60.8
+ORD-2001,02-04-26,North,Online,New,Accessories,Laptop Stand,Aisha Lim,8,38,0%,304
+ORD-2002,04-06-26,West,Online,Returning,Accessories,Mouse Pad,Ben Ho,6,15.3,15%,78.03
+ORD-2003,12-09-26,Central,Online,Returning,Monitors,Ultrawide Monitor,Chloe Lim,2,1530,5%,2907
+ORD-2004,14-05-26,West,Retail Store,New,Accessories,Keyboard,Sofia Tan,2,65,5%,123.5
+ORD-2005,27-05-26,Central,Online,New,Monitors,Portable Monitor,Hafiz Rahman,1,679,10%,611.1
+ORD-2006,13-04-26,South,Marketplace,New,Office Supplies,Printer Paper,Farah Ali,1,19.08,5%,18.13
+ORD-2007,07-01-26,South,Corporate Sales,Returning,Storage,External SSD 1TB,Farah Ali,13,459,15%,5071.95
+ORD-2008,30-12-26,South,Corporate Sales,New,Accessories,Mouse Pad,Jason Lee,11,15.6,15%,145.86
+ORD-2009,26-10-26,North,Retail Store,Returning,Storage,Memory Card 256GB,Daniel Wong,3,93.6,5%,266.76
+ORD-2010,13-04-26,East,Marketplace,New,Office Supplies,Desk Organizer,Grace Ng,1,35,5%,33.25
+ORD-2011,19-04-26,South,Retail Store,Returning,Storage,External SSD 1TB,Farah Ali,2,436.5,8%,803.16
+ORD-2012,15-11-26,East,Retail Store,Returning,Networking,Network Switch,Nora Chen,2,180,10%,324
+ORD-2013,20-04-26,East,Marketplace,Returning,Accessories,Laptop Stand,Grace Ng,5,38,3%,184.3
+ORD-2014,28-03-26,East,Online,New,Accessories,Mouse Pad,Grace Ng,3,15.9,0%,47.7
+ORD-2015,31-03-26,West,Online,New,Storage,USB Drive 128GB,Sofia Tan,3,57,3%,165.87
+ORD-2016,04-07-26,East,Online,New,Computers,Gaming Laptop,Nora Chen,1,4074,10%,3666.6
+ORD-2017,20-01-26,Central,Online,Returning,Storage,Memory Card 256GB,Chloe Lim,3,90,0%,270
+ORD-2018,05-04-26,Central,Online,Returning,Office Supplies,Sticky Notes,Kevin Yap,6,8.16,5%,46.51
+ORD-2019,24-01-26,North,Corporate Sales,Returning,Networking,Mesh Wi-Fi Set,Daniel Wong,7,780,3%,5296.2
+ORD-2020,20-11-26,East,Retail Store,Returning,Computers,All-in-One PC,Amir Hassan,3,3000,5%,8550
+ORD-2021,11-03-26,West,Online,New,Storage,Memory Card 256GB,Sofia Tan,1,91.8,5%,87.21
+ORD-2022,21-12-26,East,Online,Returning,Accessories,Keyboard,Grace Ng,4,65,8%,239.2
+ORD-2023,20-09-26,South,Online,New,Accessories,USB-C Hub,Raj Kumar,3,55,5%,156.75
+ORD-2024,29-11-26,East,Online,Returning,Storage,Memory Card 256GB,Amir Hassan,1,87.3,0%,87.3
+ORD-2025,06-01-26,Central,Online,Returning,Networking,Network Switch,Chloe Lim,1,183.6,8%,168.91
+ORD-2026,04-09-26,South,Marketplace,New,Storage,External SSD 1TB,Farah Ali,1,427.5,15%,363.38
+ORD-2027,21-12-26,East,Marketplace,New,Monitors,27-inch Monitor,Grace Ng,2,850,10%,1530
+ORD-2028,01-02-26,East,Online,Returning,Computers,Gaming Laptop,Nora Chen,1,4200,8%,3864
+ORD-2029,16-04-26,South,Retail Store,Returning,Monitors,Portable Monitor,Raj Kumar,1,700,3%,679
+ORD-2030,02-12-26,Central,Corporate Sales,Returning,Computers,All-in-One PC,Chloe Lim,1,3000,10%,2700
+ORD-2031,06-05-26,North,Online,Returning,Office Supplies,Desk Organizer,Mei Tan,8,35,10%,252
+ORD-2032,05-09-26,North,Retail Store,Returning,Accessories,Webcam,Mei Tan,7,76,5%,505.4
+ORD-2033,27-01-26,Central,Online,New,Networking,Network Switch,Hafiz Rahman,3,190.8,10%,515.16
+ORD-2034,23-12-26,West,Marketplace,Returning,Computers,Desktop Mini,Priya Shah,2,1746,20%,2793.6
+ORD-2035,12-09-26,Central,Corporate Sales,New,Accessories,Keyboard,Kevin Yap,5,66.3,8%,304.98
+ORD-2036,03-09-26,West,Online,Returning,Computers,All-in-One PC,Priya Shah,1,3060,5%,2907
+ORD-2037,21-01-26,West,Online,Returning,Office Supplies,Pen Pack,Sofia Tan,2,12,0%,24
+ORD-2038,10-10-26,North,Retail Store,New,Monitors,27-inch Monitor,Daniel Wong,1,807.5,5%,767.13
+ORD-2039,06-03-26,North,Corporate Sales,Returning,Storage,External HDD 2TB,Mei Tan,7,326.4,10%,2056.32
+ORD-2040,27-11-26,North,Online,Returning,Storage,Memory Card 256GB,Mei Tan,3,91.8,5%,261.63
+ORD-2041,25-02-26,West,Retail Store,Returning,Computers,Gaming Laptop,Priya Shah,1,4074,20%,3259.2
+ORD-2042,23-02-26,South,Online,Returning,Office Supplies,Printer Paper,Farah Ali,4,18.72,0%,74.88
+ORD-2043,29-07-26,Central,Retail Store,Returning,Computers,Desktop Mini,Hafiz Rahman,1,1872,5%,1778.4
+ORD-2044,02-04-26,South,Corporate Sales,New,Office Supplies,Desk Organizer,Raj Kumar,6,37.1,8%,204.79
+ORD-2045,25-07-26,West,Marketplace,Returning,Accessories,Webcam,Ben Ho,7,76,0%,532
+ORD-2046,23-02-26,South,Online,Returning,Accessories,Wireless Mouse,Raj Kumar,2,45,3%,87.3
+ORD-2047,13-11-26,Central,Online,Returning,Networking,Ethernet Cable,Chloe Lim,1,20.8,10%,18.72
+ORD-2048,01-01-26,West,Retail Store,Returning,Office Supplies,Notebook Set,Priya Shah,2,25,0%,50
+ORD-2049,08-10-26,North,Corporate Sales,Returning,Computers,Gaming Laptop,Mei Tan,2,4200,15%,7140
+ORD-2050,17-02-26,West,Corporate Sales,Returning,Accessories,Webcam,Ben Ho,3,80,8%,220.8
+ORD-2051,20-03-26,Central,Corporate Sales,Returning,Office Supplies,Desk Organizer,Kevin Yap,6,35,0%,210
+ORD-2052,13-08-26,South,Online,Returning,Monitors,Portable Monitor,Raj Kumar,4,700,5%,2660
+ORD-2053,16-06-26,West,Marketplace,Returning,Storage,Memory Card 256GB,Sofia Tan,3,90,0%,270
+ORD-2054,16-06-26,East,Corporate Sales,New,Office Supplies,Notebook Set,Amir Hassan,7,24.25,5%,161.26
+ORD-2055,03-08-26,North,Retail Store,Returning,Office Supplies,Sticky Notes,Aisha Lim,1,8,5%,7.6
+ORD-2056,11-05-26,Central,Online,Returning,Monitors,24-inch Monitor,Hafiz Rahman,2,580,10%,1044
+ORD-2057,11-07-26,Central,Online,Returning,Monitors,24-inch Monitor,Chloe Lim,1,562.6,0%,562.6
+ORD-2058,06-10-26,East,Online,New,Office Supplies,Notebook Set,Grace Ng,6,23.75,5%,135.38
+ORD-2059,16-11-26,North,Marketplace,Returning,Accessories,Wireless Mouse,Daniel Wong,8,46.8,10%,336.96
+ORD-2060,11-04-26,East,Online,Returning,Accessories,Webcam,Amir Hassan,5,80,20%,320
+ORD-2061,09-07-26,East,Online,New,Storage,External HDD 2TB,Nora Chen,3,320,10%,864
+ORD-2062,06-05-26,North,Online,Returning,Computers,Laptop Air 13,Aisha Lim,1,2500,5%,2375
+ORD-2063,20-02-26,East,Online,New,Monitors,27-inch Monitor,Amir Hassan,2,867,15%,1473.9
+ORD-2064,30-04-26,Central,Retail Store,New,Storage,Memory Card 256GB,Chloe Lim,3,90,5%,256.5
+ORD-2065,05-02-26,North,Online,New,Monitors,27-inch Monitor,Daniel Wong,1,884,8%,813.28
+ORD-2066,31-08-26,Central,Marketplace,Returning,Monitors,27-inch Monitor,Chloe Lim,3,807.5,20%,1938
+ORD-2067,20-12-26,North,Online,Returning,Computers,Laptop Pro 14,Daniel Wong,1,3200,8%,2944
+ORD-2068,10-06-26,East,Online,Returning,Computers,Gaming Laptop,Amir Hassan,1,4452,15%,3784.2
+ORD-2069,29-07-26,East,Online,New,Storage,USB Drive 128GB,Amir Hassan,5,60,5%,285
+ORD-2070,09-09-26,West,Retail Store,Returning,Computers,Laptop Pro 14,Ben Ho,2,3264,10%,5875.2
+ORD-2071,07-10-26,East,Marketplace,Returning,Accessories,Laptop Stand,Nora Chen,6,38,20%,182.4
+ORD-2072,17-06-26,North,Retail Store,New,Office Supplies,Desk Organizer,Aisha Lim,3,33.25,0%,99.75
+ORD-2073,13-09-26,North,Corporate Sales,New,Storage,External SSD 1TB,Aisha Lim,15,477,8%,6582.6
+ORD-2074,24-03-26,Central,Corporate Sales,Returning,Accessories,Wireless Mouse,Chloe Lim,9,45,3%,392.85
+ORD-2075,27-02-26,Central,Online,Returning,Accessories,Wireless Mouse,Kevin Yap,8,45,3%,349.2
+ORD-2076,11-10-26,Central,Marketplace,New,Storage,USB Drive 128GB,Kevin Yap,7,57,5%,379.05
+ORD-2077,03-09-26,North,Corporate Sales,New,Computers,Laptop Air 13,Daniel Wong,1,2650,8%,2438
+ORD-2078,06-07-26,West,Marketplace,Returning,Accessories,Webcam,Priya Shah,1,81.6,8%,75.07
+ORD-2079,15-02-26,North,Marketplace,New,Accessories,Laptop Stand,Mei Tan,4,36.1,10%,129.96
+ORD-2080,15-09-26,North,Corporate Sales,New,Office Supplies,Pen Pack,Aisha Lim,5,12,5%,57
+ORD-2081,05-03-26,East,Retail Store,Returning,Computers,Laptop Air 13,Amir Hassan,4,2500,3%,9700
+ORD-2082,16-04-26,South,Online,Returning,Monitors,27-inch Monitor,Raj Kumar,4,807.5,8%,2971.6
+ORD-2083,07-07-26,Central,Retail Store,Returning,Storage,USB Drive 128GB,Kevin Yap,2,60,20%,96
+ORD-2084,26-11-26,South,Retail Store,New,Accessories,Laptop Stand,Jason Lee,6,36.1,8%,199.27
+ORD-2085,05-03-26,East,Online,Returning,Storage,External SSD 1TB,Nora Chen,4,459,8%,1689.12
+ORD-2086,16-03-26,South,Corporate Sales,New,Networking,Ethernet Cable,Raj Kumar,6,20,3%,116.4
+ORD-2087,20-06-26,East,Retail Store,Returning,Computers,Laptop Air 13,Amir Hassan,2,2500,10%,4500
+ORD-2088,10-09-26,North,Marketplace,New,Networking,Wi-Fi Router,Daniel Wong,2,291.2,5%,553.28
+ORD-2089,01-06-26,North,Online,New,Monitors,27-inch Monitor,Mei Tan,1,850,5%,807.5
+ORD-2090,10-12-26,Central,Online,New,Computers,Gaming Laptop,Chloe Lim,1,3990,5%,3790.5
+ORD-2091,03-04-26,North,Marketplace,Returning,Storage,External HDD 2TB,Mei Tan,1,326.4,3%,316.61
+ORD-2092,22-06-26,South,Online,Returning,Computers,Gaming Laptop,Raj Kumar,2,4200,3%,8148
+ORD-2093,30-05-26,North,Corporate Sales,Returning,Office Supplies,Printer Paper,Daniel Wong,7,18.72,5%,124.49
+ORD-2094,19-10-26,North,Marketplace,New,Accessories,Laptop Stand,Daniel Wong,3,38.76,0%,116.28
+ORD-2095,30-10-26,North,Online,Returning,Accessories,Laptop Stand,Mei Tan,1,39.52,5%,37.54
+ORD-2096,10-06-26,South,Corporate Sales,Returning,Computers,Gaming Laptop,Raj Kumar,1,4200,10%,3780
+ORD-2097,03-06-26,South,Corporate Sales,Returning,Monitors,24-inch Monitor,Farah Ali,1,580,10%,522
+ORD-2098,01-09-26,East,Marketplace,Returning,Office Supplies,Desk Organizer,Grace Ng,2,36.4,8%,66.98
+ORD-2099,30-11-26,East,Online,Returning,Computers,All-in-One PC,Amir Hassan,1,3060,3%,2968.2
+ORD-2100,13-07-26,Central,Online,New,Networking,Ethernet Cable,Hafiz Rahman,3,20,5%,57
+ORD-2101,15-06-26,South,Online,Returning,Computers,All-in-One PC,Farah Ali,1,3060,5%,2907
+ORD-2102,01-10-26,East,Online,New,Accessories,Laptop Stand,Amir Hassan,3,38,5%,108.3
+ORD-2103,18-10-26,West,Online,New,Accessories,Mouse Pad,Ben Ho,3,15,3%,43.65
+ORD-2104,15-05-26,West,Online,Returning,Office Supplies,Sticky Notes,Sofia Tan,1,8.48,3%,8.23
+ORD-2105,24-03-26,West,Marketplace,Returning,Networking,Wi-Fi Router,Ben Ho,6,285.6,10%,1542.24
+ORD-2106,06-06-26,Central,Online,Returning,Office Supplies,Printer Paper,Hafiz Rahman,5,17.46,10%,78.57
+ORD-2107,18-08-26,Central,Online,Returning,Computers,Gaming Laptop,Kevin Yap,2,4200,5%,7980
+ORD-2108,06-09-26,South,Corporate Sales,Returning,Networking,Ethernet Cable,Farah Ali,2,20,3%,38.8
+ORD-2109,09-09-26,South,Retail Store,Returning,Computers,Laptop Air 13,Raj Kumar,1,2500,3%,2425
+ORD-2110,24-08-26,West,Marketplace,Returning,Storage,USB Drive 128GB,Ben Ho,2,62.4,8%,114.82
+ORD-2111,12-05-26,Central,Online,Returning,Monitors,27-inch Monitor,Kevin Yap,1,884,0%,884
+ORD-2112,21-12-26,East,Marketplace,New,Storage,USB Drive 128GB,Grace Ng,2,60,5%,114
+ORD-2113,05-06-26,West,Online,New,Computers,Laptop Pro 14,Sofia Tan,1,3200,8%,2944
+ORD-2114,18-05-26,North,Retail Store,Returning,Accessories,Keyboard,Mei Tan,8,65,8%,478.4
+ORD-2115,25-11-26,West,Corporate Sales,Returning,Monitors,27-inch Monitor,Ben Ho,4,884,5%,3359.2
+ORD-2116,22-09-26,Central,Marketplace,Returning,Accessories,Webcam,Hafiz Rahman,1,83.2,5%,79.04
+ORD-2117,30-04-26,East,Marketplace,New,Accessories,Webcam,Grace Ng,4,81.6,10%,293.76
+ORD-2118,13-11-26,East,Retail Store,Returning,Accessories,Wireless Mouse,Nora Chen,1,45,10%,40.5
+ORD-2119,24-08-26,South,Online,Returning,Accessories,Mouse Pad,Raj Kumar,4,15.9,20%,50.88
+ORD-2120,29-10-26,Central,Retail Store,Returning,Accessories,Keyboard,Chloe Lim,2,68.9,15%,117.13
+ORD-2121,23-06-26,Central,Online,New,Office Supplies,Pen Pack,Hafiz Rahman,2,12.72,10%,22.9
+ORD-2122,26-12-26,North,Retail Store,Returning,Office Supplies,Desk Organizer,Mei Tan,1,35,10%,31.5
+ORD-2123,02-01-26,West,Retail Store,Returning,Monitors,Portable Monitor,Priya Shah,3,679,20%,1629.6
+ORD-2124,23-07-26,West,Corporate Sales,Returning,Accessories,USB-C Hub,Priya Shah,5,52.25,5%,248.19
+ORD-2125,12-10-26,South,Marketplace,Returning,Computers,Laptop Pro 14,Jason Lee,1,3104,5%,2948.8
+ORD-2126,04-10-26,West,Online,Returning,Accessories,Keyboard,Priya Shah,1,68.9,0%,68.9
+ORD-2127,15-09-26,Central,Retail Store,New,Computers,Desktop Mini,Hafiz Rahman,1,1908,5%,1812.6
+ORD-2128,20-08-26,North,Online,Returning,Accessories,Laptop Stand,Daniel Wong,4,38.76,3%,150.39
+ORD-2129,21-03-26,South,Corporate Sales,Returning,Computers,Laptop Air 13,Farah Ali,1,2500,15%,2125
+ORD-2130,01-09-26,Central,Retail Store,New,Accessories,Laptop Stand,Hafiz Rahman,2,39.52,15%,67.18
+ORD-2131,19-09-26,Central,Online,Returning,Office Supplies,Printer Paper,Hafiz Rahman,5,18,5%,85.5
+ORD-2132,01-11-26,West,Online,New,Accessories,Keyboard,Sofia Tan,3,65,10%,175.5
+ORD-2133,12-09-26,East,Retail Store,Returning,Accessories,Mouse Pad,Nora Chen,4,15,5%,57
+ORD-2134,04-06-26,Central,Retail Store,New,Networking,Wi-Fi Router,Chloe Lim,2,266,8%,489.44
+ORD-2135,24-04-26,North,Marketplace,Returning,Accessories,Mouse Pad,Aisha Lim,1,15.9,20%,12.72
+ORD-2136,03-07-26,West,Corporate Sales,Returning,Networking,Mesh Wi-Fi Set,Priya Shah,3,750,3%,2182.5
+ORD-2137,16-10-26,East,Retail Store,Returning,Computers,Laptop Pro 14,Amir Hassan,1,3200,5%,3040
+ORD-2138,18-03-26,East,Retail Store,New,Accessories,USB-C Hub,Grace Ng,4,53.35,5%,202.73
+ORD-2139,26-03-26,West,Corporate Sales,Returning,Computers,Gaming Laptop,Priya Shah,1,4200,3%,4074
+ORD-2140,10-07-26,Central,Online,Returning,Accessories,Laptop Stand,Chloe Lim,3,38,0%,114
+ORD-2141,11-07-26,Central,Retail Store,Returning,Accessories,USB-C Hub,Hafiz Rahman,1,55,15%,46.75
+ORD-2142,18-09-26,Central,Online,New,Accessories,Laptop Stand,Chloe Lim,2,38,5%,72.2
+ORD-2143,30-09-26,East,Retail Store,New,Accessories,USB-C Hub,Nora Chen,5,55,5%,261.25
+ORD-2144,17-05-26,Central,Corporate Sales,Returning,Office Supplies,Desk Organizer,Hafiz Rahman,13,35,8%,418.6
+ORD-2145,10-05-26,South,Online,Returning,Monitors,Portable Monitor,Farah Ali,2,728,0%,1456
+ORD-2146,14-01-26,South,Marketplace,Returning,Storage,External SSD 1TB,Farah Ali,1,450,10%,405
+ORD-2147,01-11-26,South,Corporate Sales,New,Monitors,27-inch Monitor,Farah Ali,2,850,8%,1564
+ORD-2148,08-02-26,North,Corporate Sales,Returning,Monitors,24-inch Monitor,Aisha Lim,2,603.2,15%,1025.44
+ORD-2149,20-04-26,East,Online,New,Computers,All-in-One PC,Amir Hassan,1,3060,3%,2968.2
+ORD-2150,24-02-26,North,Marketplace,Returning,Office Supplies,Pen Pack,Aisha Lim,3,12,8%,33.12
+ORD-2151,19-04-26,East,Corporate Sales,Returning,Office Supplies,Notebook Set,Grace Ng,10,25,0%,250
+ORD-2152,11-09-26,Central,Online,Returning,Storage,External HDD 2TB,Hafiz Rahman,2,320,3%,620.8
+ORD-2153,22-05-26,Central,Online,Returning,Networking,Mesh Wi-Fi Set,Hafiz Rahman,3,727.5,5%,2073.38
+ORD-2154,27-11-26,East,Marketplace,Returning,Accessories,USB-C Hub,Amir Hassan,7,52.25,15%,310.89
+ORD-2155,16-10-26,South,Online,New,Accessories,Wireless Mouse,Raj Kumar,3,43.65,8%,120.47
+ORD-2156,15-08-26,East,Marketplace,Returning,Storage,Memory Card 256GB,Grace Ng,2,90,15%,153
+ORD-2157,11-03-26,North,Corporate Sales,New,Monitors,Portable Monitor,Daniel Wong,1,665,5%,631.75
+ORD-2158,01-11-26,North,Online,New,Office Supplies,Sticky Notes,Mei Tan,3,8.16,10%,22.03
+ORD-2159,19-10-26,Central,Marketplace,Returning,Storage,External HDD 2TB,Chloe Lim,1,320,3%,310.4
+ORD-2160,31-07-26,Central,Corporate Sales,Returning,Networking,Ethernet Cable,Chloe Lim,12,20.4,10%,220.32
+ORD-2161,14-04-26,Central,Online,Returning,Storage,External SSD 1TB,Chloe Lim,5,450,15%,1912.5
+ORD-2162,13-11-26,North,Marketplace,Returning,Accessories,Wireless Mouse,Aisha Lim,2,47.7,5%,90.63
+ORD-2163,04-08-26,North,Online,Returning,Storage,External SSD 1TB,Aisha Lim,4,450,0%,1800
+ORD-2164,12-10-26,West,Online,New,Networking,Ethernet Cable,Ben Ho,2,21.2,0%,42.4
+ORD-2165,13-01-26,Central,Retail Store,Returning,Computers,Desktop Mini,Hafiz Rahman,1,1746,10%,1571.4
+ORD-2166,23-03-26,North,Corporate Sales,Returning,Monitors,Ultrawide Monitor,Mei Tan,1,1530,15%,1300.5
+ORD-2167,05-08-26,East,Online,Returning,Accessories,Webcam,Amir Hassan,5,80,8%,368
+ORD-2168,27-08-26,North,Online,Returning,Networking,Mesh Wi-Fi Set,Mei Tan,5,765,0%,3825
+ORD-2169,07-01-26,South,Retail Store,Returning,Computers,Desktop Mini,Farah Ali,2,1710,5%,3249
+ORD-2170,28-01-26,North,Retail Store,Returning,Office Supplies,Sticky Notes,Mei Tan,1,8,0%,8
+ORD-2171,03-02-26,North,Retail Store,Returning,Office Supplies,Sticky Notes,Daniel Wong,1,8.48,8%,7.8
+ORD-2172,16-01-26,East,Marketplace,New,Storage,USB Drive 128GB,Grace Ng,2,58.2,10%,104.76
+ORD-2173,08-03-26,East,Marketplace,New,Storage,External SSD 1TB,Nora Chen,2,468,8%,861.12
+ORD-2174,06-03-26,West,Online,Returning,Monitors,Ultrawide Monitor,Sofia Tan,1,1500,5%,1425
+ORD-2175,30-08-26,Central,Corporate Sales,Returning,Storage,External HDD 2TB,Chloe Lim,2,320,8%,588.8
+ORD-2176,11-03-26,North,Retail Store,Returning,Accessories,Webcam,Daniel Wong,2,83.2,3%,161.41
+ORD-2177,15-04-26,North,Online,Returning,Networking,Ethernet Cable,Aisha Lim,2,20,10%,36
+ORD-2178,15-10-26,West,Corporate Sales,New,Monitors,24-inch Monitor,Priya Shah,1,591.6,0%,591.6
+ORD-2179,08-02-26,Central,Marketplace,New,Storage,External HDD 2TB,Chloe Lim,2,326.4,5%,620.16
+ORD-2180,17-12-26,North,Marketplace,Returning,Monitors,27-inch Monitor,Daniel Wong,2,850,5%,1615
+ORD-2181,20-05-26,West,Retail Store,Returning,Accessories,Webcam,Priya Shah,3,81.6,8%,225.22
+ORD-2182,06-03-26,North,Online,Returning,Storage,External HDD 2TB,Aisha Lim,5,332.8,3%,1614.08
+ORD-2183,29-04-26,East,Retail Store,Returning,Computers,Desktop Mini,Grace Ng,1,1710,8%,1573.2
+ORD-2184,30-05-26,West,Retail Store,New,Office Supplies,Pen Pack,Sofia Tan,2,12,0%,24
+ORD-2185,06-06-26,West,Retail Store,New,Office Supplies,Notebook Set,Ben Ho,7,25,5%,166.25
+ORD-2186,24-02-26,East,Corporate Sales,New,Computers,Desktop Mini,Amir Hassan,1,1836,0%,1836
+ORD-2187,25-07-26,West,Retail Store,Returning,Computers,Laptop Pro 14,Priya Shah,1,3392,15%,2883.2
+ORD-2188,09-05-26,Central,Online,Returning,Accessories,Mouse Pad,Kevin Yap,2,15.9,0%,31.8
+ORD-2189,26-09-26,East,Online,Returning,Accessories,Mouse Pad,Amir Hassan,1,15.3,10%,13.77
+ORD-2190,14-11-26,East,Retail Store,Returning,Computers,Desktop Mini,Grace Ng,1,1800,5%,1710
+ORD-2191,12-11-26,North,Online,Returning,Accessories,USB-C Hub,Mei Tan,3,55,10%,148.5
+ORD-2192,27-12-26,West,Retail Store,Returning,Computers,All-in-One PC,Priya Shah,1,3120,3%,3026.4
+ORD-2193,19-12-26,North,Marketplace,New,Storage,Memory Card 256GB,Daniel Wong,4,93.6,0%,374.4
+ORD-2194,28-10-26,East,Marketplace,New,Computers,Gaming Laptop,Grace Ng,1,3990,3%,3870.3
+ORD-2195,04-12-26,South,Retail Store,New,Monitors,Ultrawide Monitor,Raj Kumar,3,1530,5%,4360.5
+ORD-2196,26-04-26,North,Retail Store,Returning,Computers,Laptop Air 13,Daniel Wong,1,2500,15%,2125
+ORD-2197,13-05-26,West,Corporate Sales,New,Monitors,24-inch Monitor,Sofia Tan,1,591.6,8%,544.27
+ORD-2198,10-05-26,North,Corporate Sales,Returning,Computers,Gaming Laptop,Daniel Wong,2,4200,3%,8148
+ORD-2199,11-07-26,Central,Marketplace,Returning,Networking,Ethernet Cable,Kevin Yap,1,19,8%,17.48
+ORD-2200,18-09-26,South,Retail Store,New,Storage,External SSD 1TB,Jason Lee,1,450,8%,414
+ORD-2201,09-06-26,North,Online,New,Accessories,USB-C Hub,Aisha Lim,5,53.35,10%,240.08
+ORD-2202,03-08-26,South,Online,Returning,Accessories,Keyboard,Jason Lee,1,65,3%,63.05
+ORD-2203,08-12-26,Central,Retail Store,Returning,Accessories,Laptop Stand,Hafiz Rahman,7,38,15%,226.1
+ORD-2204,14-11-26,East,Marketplace,New,Accessories,Webcam,Amir Hassan,3,83.2,15%,212.16
+ORD-2205,23-10-26,Central,Online,Returning,Computers,Desktop Mini,Kevin Yap,1,1800,5%,1710
+ORD-2206,28-02-26,Central,Corporate Sales,Returning,Monitors,24-inch Monitor,Kevin Yap,2,614.8,0%,1229.6
+ORD-2207,12-03-26,West,Corporate Sales,Returning,Networking,Network Switch,Priya Shah,7,180,0%,1260
+ORD-2208,19-06-26,East,Marketplace,New,Monitors,24-inch Monitor,Nora Chen,1,591.6,10%,532.44
+ORD-2209,03-09-26,Central,Online,New,Office Supplies,Notebook Set,Chloe Lim,2,26.5,8%,48.76
+ORD-2210,07-12-26,West,Online,Returning,Computers,Laptop Air 13,Priya Shah,1,2600,8%,2392
+ORD-2211,28-08-26,North,Retail Store,Returning,Computers,Laptop Pro 14,Daniel Wong,1,3104,5%,2948.8
+ORD-2212,07-03-26,South,Retail Store,Returning,Accessories,Keyboard,Raj Kumar,3,61.75,5%,175.99
+ORD-2213,04-05-26,Central,Retail Store,Returning,Computers,Gaming Laptop,Hafiz Rahman,1,4368,0%,4368
+ORD-2214,10-03-26,South,Corporate Sales,Returning,Monitors,27-inch Monitor,Jason Lee,1,850,3%,824.5
+ORD-2215,11-09-26,East,Online,New,Office Supplies,Notebook Set,Nora Chen,4,23.75,0%,95
+ORD-2216,17-12-26,North,Online,New,Office Supplies,Sticky Notes,Mei Tan,5,8.16,20%,32.64
+ORD-2217,16-09-26,North,Online,New,Office Supplies,Pen Pack,Daniel Wong,3,12.24,10%,33.05
+ORD-2218,25-11-26,North,Online,Returning,Accessories,Wireless Mouse,Aisha Lim,5,43.65,5%,207.34
+ORD-2219,22-02-26,North,Retail Store,Returning,Monitors,27-inch Monitor,Daniel Wong,4,867,15%,2947.8
+ORD-2220,26-11-26,East,Online,Returning,Computers,Desktop Mini,Nora Chen,1,1800,15%,1530
+ORD-2221,02-10-26,South,Marketplace,Returning,Office Supplies,Sticky Notes,Jason Lee,5,7.76,0%,38.8
+ORD-2222,17-05-26,East,Corporate Sales,Returning,Office Supplies,Pen Pack,Nora Chen,5,12,5%,57
+ORD-2223,21-04-26,East,Retail Store,New,Accessories,Wireless Mouse,Amir Hassan,3,45.9,5%,130.82
+ORD-2224,26-07-26,West,Corporate Sales,Returning,Monitors,24-inch Monitor,Priya Shah,4,580,5%,2204
+ORD-2225,19-10-26,East,Corporate Sales,Returning,Monitors,24-inch Monitor,Grace Ng,1,580,5%,551
+ORD-2226,27-01-26,West,Retail Store,Returning,Office Supplies,Sticky Notes,Sofia Tan,4,8.16,0%,32.64
+ORD-2227,06-02-26,Central,Corporate Sales,New,Computers,Laptop Air 13,Kevin Yap,1,2375,5%,2256.25
+ORD-2228,10-02-26,North,Online,Returning,Office Supplies,Pen Pack,Aisha Lim,5,12.48,5%,59.28
+ORD-2229,05-01-26,East,Retail Store,New,Networking,Ethernet Cable,Amir Hassan,7,20,5%,133
+ORD-2230,01-06-26,South,Retail Store,New,Office Supplies,Printer Paper,Farah Ali,3,18,10%,48.6
+ORD-2231,25-01-26,East,Corporate Sales,New,Storage,External SSD 1TB,Nora Chen,12,450,8%,4968
+ORD-2232,06-07-26,Central,Online,Returning,Networking,Network Switch,Kevin Yap,3,180,3%,523.8
+ORD-2233,25-04-26,North,Marketplace,Returning,Networking,Network Switch,Aisha Lim,1,180,20%,144
+ORD-2234,04-06-26,North,Marketplace,New,Storage,External SSD 1TB,Daniel Wong,2,450,8%,828
+ORD-2235,20-03-26,West,Corporate Sales,Returning,Networking,Mesh Wi-Fi Set,Sofia Tan,2,765,0%,1530
+ORD-2236,31-05-26,South,Online,Returning,Networking,Wi-Fi Router,Jason Lee,2,291.2,15%,495.04
+ORD-2237,06-01-26,West,Online,Returning,Accessories,USB-C Hub,Ben Ho,5,53.35,8%,245.41
+ORD-2238,05-08-26,East,Online,New,Accessories,Webcam,Amir Hassan,3,76,0%,228
+ORD-2239,05-05-26,Central,Corporate Sales,New,Accessories,Wireless Mouse,Chloe Lim,10,46.8,0%,468
+ORD-2240,02-10-26,East,Online,Returning,Networking,Network Switch,Grace Ng,4,180,5%,684
+ORD-2241,16-04-26,East,Online,Returning,Monitors,27-inch Monitor,Nora Chen,2,901,5%,1711.9
+ORD-2242,24-04-26,North,Marketplace,Returning,Office Supplies,Desk Organizer,Mei Tan,2,33.25,5%,63.18
+ORD-2243,23-06-26,Central,Marketplace,Returning,Accessories,Mouse Pad,Hafiz Rahman,1,15.3,8%,14.08
+ORD-2244,15-06-26,East,Retail Store,Returning,Computers,Gaming Laptop,Nora Chen,2,4200,5%,7980
+ORD-2245,19-09-26,North,Marketplace,Returning,Storage,Memory Card 256GB,Aisha Lim,2,93.6,5%,177.84
+ORD-2246,04-03-26,East,Retail Store,Returning,Networking,Network Switch,Nora Chen,1,171,5%,162.45
+ORD-2247,30-09-26,East,Online,Returning,Storage,Memory Card 256GB,Grace Ng,2,90,10%,162
+ORD-2248,21-10-26,South,Corporate Sales,New,Monitors,Portable Monitor,Farah Ali,3,700,3%,2037
+ORD-2249,30-05-26,West,Retail Store,Returning,Accessories,Wireless Mouse,Sofia Tan,1,43.65,0%,43.65
+ORD-2250,03-05-26,South,Marketplace,New,Accessories,Keyboard,Farah Ali,5,65,5%,308.75
+ORD-2251,27-08-26,East,Online,New,Computers,All-in-One PC,Amir Hassan,3,3000,0%,9000
+ORD-2252,20-02-26,South,Retail Store,Returning,Storage,USB Drive 128GB,Raj Kumar,7,60,8%,386.4
+ORD-2253,04-12-26,West,Online,Returning,Computers,Laptop Air 13,Ben Ho,1,2375,20%,1900
+ORD-2254,19-12-26,East,Retail Store,New,Monitors,Ultrawide Monitor,Nora Chen,5,1530,15%,6502.5
+ORD-2255,20-03-26,South,Retail Store,New,Networking,Mesh Wi-Fi Set,Raj Kumar,2,765,8%,1407.6
+ORD-2256,26-05-26,East,Retail Store,Returning,Networking,Ethernet Cable,Grace Ng,1,20,3%,19.4
+ORD-2257,01-11-26,East,Marketplace,New,Accessories,Laptop Stand,Nora Chen,2,38,8%,69.92
+ORD-2258,25-04-26,West,Corporate Sales,New,Accessories,Webcam,Ben Ho,9,76,0%,684
+ORD-2259,16-03-26,South,Online,Returning,Storage,USB Drive 128GB,Farah Ali,5,61.2,10%,275.4
+ORD-2260,11-06-26,North,Online,New,Accessories,Laptop Stand,Daniel Wong,1,38,8%,34.96
+ORD-2261,22-02-26,Central,Marketplace,Returning,Accessories,Keyboard,Chloe Lim,1,63.05,3%,61.16
+ORD-2262,26-03-26,North,Online,New,Storage,USB Drive 128GB,Aisha Lim,1,58.2,5%,55.29
+ORD-2263,11-09-26,Central,Online,New,Storage,External HDD 2TB,Chloe Lim,1,310.4,8%,285.57
+ORD-2264,26-01-26,West,Online,Returning,Computers,All-in-One PC,Ben Ho,1,3000,3%,2910
+ORD-2265,06-08-26,East,Corporate Sales,Returning,Networking,Network Switch,Nora Chen,7,180,0%,1260
+ORD-2266,29-04-26,East,Marketplace,Returning,Storage,External SSD 1TB,Nora Chen,1,450,5%,427.5
+ORD-2267,21-03-26,Central,Online,Returning,Storage,External HDD 2TB,Chloe Lim,2,332.8,5%,632.32
+ORD-2268,21-07-26,Central,Corporate Sales,New,Computers,Laptop Pro 14,Chloe Lim,1,3104,15%,2638.4
+ORD-2269,27-08-26,East,Corporate Sales,Returning,Monitors,24-inch Monitor,Amir Hassan,2,591.6,15%,1005.72
+ORD-2270,20-09-26,West,Online,New,Office Supplies,Printer Paper,Ben Ho,4,18.36,5%,69.77
+ORD-2271,16-04-26,South,Marketplace,New,Storage,External SSD 1TB,Farah Ali,2,459,15%,780.3
+ORD-2272,28-12-26,Central,Retail Store,Returning,Monitors,27-inch Monitor,Chloe Lim,2,850,8%,1564
+ORD-2273,26-11-26,South,Marketplace,Returning,Computers,Laptop Pro 14,Raj Kumar,2,3328,10%,5990.4
+ORD-2274,31-03-26,North,Online,Returning,Accessories,Laptop Stand,Aisha Lim,1,38,5%,36.1
+ORD-2275,28-11-26,East,Online,Returning,Storage,Memory Card 256GB,Grace Ng,7,93.6,3%,635.54
+ORD-2276,31-01-26,North,Marketplace,Returning,Storage,External HDD 2TB,Mei Tan,3,320,8%,883.2
+ORD-2277,01-06-26,Central,Retail Store,New,Computers,All-in-One PC,Kevin Yap,1,3120,10%,2808
+ORD-2278,24-04-26,South,Corporate Sales,New,Monitors,Portable Monitor,Raj Kumar,1,679,5%,645.05
+ORD-2279,11-03-26,West,Marketplace,Returning,Storage,Memory Card 256GB,Ben Ho,3,90,8%,248.4
+ORD-2280,29-09-26,North,Online,Returning,Networking,Mesh Wi-Fi Set,Daniel Wong,5,750,3%,3637.5
+ORD-2281,01-06-26,South,Marketplace,Returning,Accessories,Laptop Stand,Jason Lee,3,36.86,8%,101.73
+ORD-2282,15-04-26,South,Online,Returning,Storage,USB Drive 128GB,Raj Kumar,2,57,3%,110.58
+ORD-2283,27-05-26,West,Retail Store,Returning,Networking,Network Switch,Priya Shah,3,183.6,5%,523.26
+ORD-2284,30-03-26,East,Online,Returning,Storage,External HDD 2TB,Grace Ng,1,320,5%,304
+ORD-2285,01-11-26,South,Online,New,Accessories,Mouse Pad,Raj Kumar,1,15.6,8%,14.35
+ORD-2286,13-06-26,East,Retail Store,Returning,Accessories,Laptop Stand,Amir Hassan,2,40.28,10%,72.5
+ORD-2287,19-04-26,North,Marketplace,New,Office Supplies,Sticky Notes,Daniel Wong,2,8.48,5%,16.11
+ORD-2288,01-05-26,West,Corporate Sales,Returning,Computers,Laptop Pro 14,Sofia Tan,1,3200,10%,2880
+ORD-2289,02-11-26,West,Corporate Sales,Returning,Networking,Mesh Wi-Fi Set,Priya Shah,3,750,3%,2182.5
+ORD-2290,25-04-26,South,Online,New,Computers,Laptop Pro 14,Farah Ali,1,3392,0%,3392
+ORD-2291,13-09-26,West,Retail Store,New,Accessories,Keyboard,Sofia Tan,4,63.05,10%,226.98
+ORD-2292,21-04-26,West,Online,Returning,Storage,Memory Card 256GB,Sofia Tan,1,85.5,10%,76.95
+ORD-2293,05-12-26,East,Online,Returning,Storage,External SSD 1TB,Grace Ng,3,450,10%,1215
+ORD-2294,03-06-26,North,Retail Store,New,Monitors,24-inch Monitor,Aisha Lim,2,591.6,10%,1064.88
+ORD-2295,27-07-26,North,Online,Returning,Networking,Ethernet Cable,Mei Tan,3,20,5%,57
+ORD-2296,25-11-26,East,Online,New,Accessories,Wireless Mouse,Grace Ng,2,45,8%,82.8
+ORD-2297,25-09-26,South,Online,New,Office Supplies,Pen Pack,Farah Ali,4,12,8%,44.16
+ORD-2298,22-11-26,North,Retail Store,New,Monitors,27-inch Monitor,Mei Tan,1,850,0%,850
+ORD-2299,06-03-26,Central,Online,Returning,Computers,Desktop Mini,Chloe Lim,4,1908,8%,7021.44
+ORD-2300,16-12-26,East,Online,Returning,Office Supplies,Pen Pack,Nora Chen,3,11.64,15%,29.68
+ORD-2301,28-08-26,North,Online,New,Monitors,27-inch Monitor,Mei Tan,1,824.5,0%,824.5
+ORD-2302,24-12-26,Central,Online,Returning,Accessories,Wireless Mouse,Chloe Lim,2,43.65,5%,82.94
+ORD-2303,21-02-26,West,Corporate Sales,New,Networking,Network Switch,Sofia Tan,2,180,0%,360
+ORD-2304,29-06-26,East,Retail Store,New,Storage,Memory Card 256GB,Nora Chen,4,87.3,3%,338.72
+ORD-2305,13-06-26,North,Retail Store,Returning,Computers,Laptop Pro 14,Aisha Lim,1,3040,20%,2432
+ORD-2306,24-09-26,East,Marketplace,New,Accessories,Keyboard,Grace Ng,4,65,15%,221
+ORD-2307,19-01-26,Central,Retail Store,Returning,Monitors,27-inch Monitor,Hafiz Rahman,1,807.5,0%,807.5
+ORD-2308,16-06-26,East,Online,Returning,Storage,External HDD 2TB,Nora Chen,4,326.4,5%,1240.32
+ORD-2309,12-08-26,East,Online,New,Office Supplies,Printer Paper,Grace Ng,2,18.72,3%,36.32
+ORD-2310,05-04-26,South,Online,Returning,Storage,External HDD 2TB,Jason Lee,2,304,15%,516.8
+ORD-2311,11-03-26,East,Marketplace,New,Office Supplies,Pen Pack,Amir Hassan,5,12,5%,57
+ORD-2312,17-11-26,East,Retail Store,Returning,Computers,All-in-One PC,Amir Hassan,2,3000,10%,5400
+ORD-2313,11-07-26,West,Corporate Sales,Returning,Monitors,Portable Monitor,Priya Shah,2,700,10%,1260
+ORD-2314,04-10-26,North,Corporate Sales,New,Storage,External HDD 2TB,Mei Tan,12,304,20%,2918.4
+ORD-2315,30-07-26,North,Marketplace,New,Computers,Laptop Air 13,Mei Tan,3,2425,3%,7056.75
+ORD-2316,04-01-26,North,Marketplace,Returning,Accessories,USB-C Hub,Aisha Lim,2,53.35,5%,101.37
+ORD-2317,20-01-26,South,Retail Store,New,Monitors,Portable Monitor,Farah Ali,2,665,20%,1064
+ORD-2318,01-05-26,South,Retail Store,Returning,Office Supplies,Notebook Set,Farah Ali,4,26,8%,95.68
+ORD-2319,22-12-26,East,Online,New,Monitors,24-inch Monitor,Nora Chen,1,614.8,3%,596.36
+ORD-2320,23-10-26,West,Online,Returning,Computers,All-in-One PC,Priya Shah,1,3180,3%,3084.6
+ORD-2321,07-11-26,East,Online,Returning,Monitors,24-inch Monitor,Amir Hassan,1,614.8,5%,584.06
+ORD-2322,13-09-26,Central,Retail Store,Returning,Computers,Laptop Pro 14,Chloe Lim,1,3392,5%,3222.4
+ORD-2323,20-01-26,South,Online,New,Office Supplies,Pen Pack,Jason Lee,2,12.72,0%,25.44
+ORD-2324,29-11-26,North,Online,New,Accessories,Mouse Pad,Daniel Wong,1,15.9,8%,14.63
+ORD-2325,04-12-26,North,Online,Returning,Networking,Wi-Fi Router,Aisha Lim,3,296.8,15%,756.84
+ORD-2326,17-01-26,Central,Online,Returning,Computers,Laptop Pro 14,Chloe Lim,1,3200,8%,2944
+ORD-2327,09-01-26,Central,Corporate Sales,Returning,Monitors,27-inch Monitor,Kevin Yap,1,850,3%,824.5
+ORD-2328,07-03-26,East,Marketplace,Returning,Accessories,Wireless Mouse,Nora Chen,3,45,0%,135
+ORD-2329,05-04-26,South,Corporate Sales,Returning,Computers,All-in-One PC,Jason Lee,1,2850,10%,2565
+ORD-2330,10-07-26,Central,Online,Returning,Office Supplies,Pen Pack,Chloe Lim,3,12,5%,34.2
+ORD-2331,13-02-26,East,Retail Store,Returning,Accessories,Mouse Pad,Nora Chen,5,15,0%,75
+ORD-2332,03-06-26,East,Online,Returning,Office Supplies,Desk Organizer,Amir Hassan,5,35,8%,161
+ORD-2333,11-01-26,Central,Online,Returning,Networking,Network Switch,Kevin Yap,3,190.8,15%,486.54
+ORD-2334,16-12-26,East,Corporate Sales,Returning,Storage,External HDD 2TB,Nora Chen,8,320,5%,2432
+ORD-2335,01-06-26,South,Retail Store,Returning,Office Supplies,Notebook Set,Jason Lee,2,25.5,5%,48.45
+ORD-2336,30-11-26,South,Marketplace,Returning,Office Supplies,Printer Paper,Jason Lee,2,19.08,15%,32.44
+ORD-2337,18-08-26,Central,Retail Store,Returning,Monitors,Portable Monitor,Hafiz Rahman,1,714,5%,678.3
+ORD-2338,20-07-26,West,Online,New,Accessories,Laptop Stand,Sofia Tan,2,38,15%,64.6
+ORD-2339,12-08-26,Central,Online,New,Storage,USB Drive 128GB,Chloe Lim,3,60,8%,165.6
+ORD-2340,29-10-26,Central,Marketplace,Returning,Accessories,Mouse Pad,Chloe Lim,4,15.3,8%,56.3
+ORD-2341,19-11-26,East,Online,Returning,Accessories,Keyboard,Amir Hassan,3,65,10%,175.5
+ORD-2342,21-03-26,Central,Online,Returning,Storage,Memory Card 256GB,Hafiz Rahman,1,91.8,8%,84.46
+ORD-2343,13-02-26,Central,Marketplace,New,Accessories,Laptop Stand,Kevin Yap,2,40.28,20%,64.45
+ORD-2344,17-11-26,East,Online,New,Computers,Gaming Laptop,Nora Chen,1,4074,8%,3748.08
+ORD-2345,04-03-26,South,Marketplace,New,Office Supplies,Desk Organizer,Raj Kumar,3,33.95,5%,96.76
+ORD-2346,22-12-26,East,Online,Returning,Accessories,Wireless Mouse,Amir Hassan,7,45.9,10%,289.17
+ORD-2347,08-06-26,North,Retail Store,Returning,Networking,Ethernet Cable,Aisha Lim,1,20,8%,18.4
+ORD-2348,06-10-26,Central,Marketplace,New,Storage,External HDD 2TB,Hafiz Rahman,3,310.4,8%,856.7
+ORD-2349,04-11-26,North,Marketplace,New,Monitors,27-inch Monitor,Mei Tan,4,850,5%,3230
+ORD-2350,10-04-26,East,Marketplace,Returning,Computers,Laptop Air 13,Amir Hassan,2,2425,5%,4607.5
+ORD-2351,24-06-26,Central,Marketplace,Returning,Accessories,Laptop Stand,Kevin Yap,6,38,8%,209.76
+ORD-2352,01-05-26,East,Retail Store,Returning,Storage,USB Drive 128GB,Grace Ng,4,60,8%,220.8
+ORD-2353,06-09-26,Central,Online,New,Computers,Laptop Air 13,Hafiz Rahman,2,2500,3%,4850
+ORD-2354,22-12-26,Central,Online,Returning,Monitors,24-inch Monitor,Chloe Lim,2,603.2,5%,1146.08
+ORD-2355,24-07-26,East,Retail Store,Returning,Computers,Desktop Mini,Nora Chen,3,1836,3%,5342.76
+ORD-2356,28-03-26,East,Retail Store,Returning,Accessories,Wireless Mouse,Nora Chen,2,46.8,10%,84.24
+ORD-2357,06-09-26,North,Corporate Sales,New,Accessories,Laptop Stand,Aisha Lim,4,40.28,3%,156.29
+ORD-2358,30-04-26,North,Retail Store,New,Accessories,Wireless Mouse,Daniel Wong,3,42.75,8%,117.99
+ORD-2359,18-03-26,East,Retail Store,New,Accessories,Keyboard,Nora Chen,1,63.05,0%,63.05
+ORD-2360,25-07-26,East,Corporate Sales,Returning,Computers,Laptop Air 13,Nora Chen,2,2500,5%,4750
+ORD-2361,17-10-26,Central,Retail Store,Returning,Computers,Laptop Air 13,Chloe Lim,1,2375,10%,2137.5
+ORD-2362,27-11-26,South,Corporate Sales,Returning,Monitors,24-inch Monitor,Raj Kumar,1,580,10%,522
+ORD-2363,13-01-26,North,Online,Returning,Monitors,Portable Monitor,Daniel Wong,3,728,5%,2074.8
+ORD-2364,12-12-26,Central,Retail Store,Returning,Computers,Desktop Mini,Chloe Lim,1,1872,15%,1591.2
+ORD-2365,07-11-26,North,Marketplace,Returning,Accessories,USB-C Hub,Aisha Lim,2,57.2,8%,105.25
+ORD-2366,25-07-26,North,Retail Store,Returning,Accessories,Webcam,Mei Tan,3,80,3%,232.8
+ORD-2367,29-03-26,North,Retail Store,Returning,Monitors,Portable Monitor,Aisha Lim,3,714,5%,2034.9
+ORD-2368,08-12-26,Central,Marketplace,Returning,Accessories,Wireless Mouse,Kevin Yap,2,45.9,8%,84.46
+ORD-2369,03-11-26,East,Online,Returning,Monitors,Portable Monitor,Grace Ng,1,679,5%,645.05
+ORD-2370,04-03-26,North,Corporate Sales,New,Accessories,Keyboard,Daniel Wong,2,66.3,5%,125.97
+ORD-2371,20-06-26,South,Online,Returning,Monitors,Portable Monitor,Jason Lee,1,742,8%,682.64
+ORD-2372,24-10-26,West,Retail Store,Returning,Accessories,USB-C Hub,Priya Shah,3,56.1,5%,159.89
+ORD-2373,05-09-26,North,Marketplace,New,Computers,Gaming Laptop,Mei Tan,1,4200,5%,3990
+ORD-2374,19-03-26,North,Corporate Sales,Returning,Monitors,Ultrawide Monitor,Mei Tan,1,1500,0%,1500
+ORD-2375,16-04-26,Central,Online,Returning,Accessories,Mouse Pad,Hafiz Rahman,1,15.9,8%,14.63
+ORD-2376,12-08-26,Central,Marketplace,New,Monitors,Ultrawide Monitor,Kevin Yap,2,1530,10%,2754
+ORD-2377,22-08-26,South,Retail Store,Returning,Computers,Laptop Pro 14,Jason Lee,1,3328,3%,3228.16
+ORD-2378,24-04-26,Central,Online,Returning,Office Supplies,Desk Organizer,Chloe Lim,5,33.95,5%,161.26
+ORD-2379,08-11-26,East,Online,New,Monitors,Ultrawide Monitor,Amir Hassan,2,1560,8%,2870.4
+ORD-2380,08-04-26,North,Retail Store,Returning,Accessories,Laptop Stand,Mei Tan,2,36.1,10%,64.98
+ORD-2381,01-06-26,South,Online,New,Monitors,Portable Monitor,Raj Kumar,2,728,8%,1339.52
+ORD-2382,20-04-26,Central,Online,Returning,Monitors,24-inch Monitor,Chloe Lim,1,562.6,10%,506.34
+ORD-2383,14-03-26,East,Online,Returning,Office Supplies,Pen Pack,Nora Chen,1,11.4,0%,11.4
+ORD-2384,27-04-26,South,Corporate Sales,Returning,Computers,All-in-One PC,Farah Ali,1,2910,15%,2473.5
+ORD-2385,19-02-26,North,Online,New,Networking,Mesh Wi-Fi Set,Aisha Lim,5,780,5%,3705
+ORD-2386,20-08-26,Central,Online,Returning,Accessories,USB-C Hub,Kevin Yap,1,55,10%,49.5
+ORD-2387,20-02-26,North,Online,Returning,Computers,Laptop Air 13,Daniel Wong,2,2650,5%,5035
+ORD-2388,21-05-26,West,Retail Store,Returning,Computers,Desktop Mini,Priya Shah,1,1836,5%,1744.2
+ORD-2389,03-03-26,North,Marketplace,New,Networking,Mesh Wi-Fi Set,Aisha Lim,4,750,5%,2850
+ORD-2390,19-09-26,North,Retail Store,Returning,Networking,Ethernet Cable,Aisha Lim,6,20,8%,110.4
+ORD-2391,07-03-26,South,Online,Returning,Office Supplies,Printer Paper,Farah Ali,5,18,5%,85.5
+ORD-2392,28-10-26,South,Online,New,Networking,Network Switch,Jason Lee,7,183.6,8%,1182.38
+ORD-2393,28-03-26,Central,Marketplace,Returning,Monitors,Ultrawide Monitor,Kevin Yap,1,1500,3%,1455
+ORD-2394,31-08-26,South,Online,New,Accessories,Wireless Mouse,Farah Ali,4,45.9,10%,165.24
+ORD-2395,04-05-26,East,Marketplace,Returning,Accessories,Laptop Stand,Grace Ng,3,38,15%,96.9
+ORD-2396,20-08-26,North,Corporate Sales,Returning,Accessories,Mouse Pad,Mei Tan,7,15,10%,94.5
+ORD-2397,01-04-26,South,Retail Store,Returning,Monitors,Portable Monitor,Raj Kumar,4,742,8%,2730.56
+ORD-2398,27-12-26,East,Retail Store,New,Storage,External SSD 1TB,Amir Hassan,3,450,10%,1215
+ORD-2399,17-04-26,North,Online,Returning,Accessories,Wireless Mouse,Aisha Lim,1,46.8,0%,46.8
+ORD-2400,29-07-26,East,Retail Store,Returning,Networking,Ethernet Cable,Grace Ng,3,19,8%,52.44
+ORD-2401,10-09-26,West,Marketplace,Returning,Computers,Desktop Mini,Priya Shah,1,1800,3%,1746
+ORD-2402,11-06-26,West,Marketplace,New,Accessories,Mouse Pad,Ben Ho,1,15,5%,14.25
+ORD-2403,29-06-26,East,Corporate Sales,Returning,Office Supplies,Desk Organizer,Grace Ng,15,35,10%,472.5
+ORD-2404,05-01-26,Central,Marketplace,New,Accessories,Laptop Stand,Chloe Lim,1,38,5%,36.1
+ORD-2405,27-07-26,West,Retail Store,New,Storage,USB Drive 128GB,Sofia Tan,2,58.2,0%,116.4
+ORD-2406,07-06-26,East,Online,New,Networking,Wi-Fi Router,Grace Ng,1,271.6,5%,258.02
+ORD-2407,18-11-26,North,Marketplace,Returning,Computers,Desktop Mini,Daniel Wong,2,1872,8%,3444.48
+ORD-2408,13-10-26,North,Online,Returning,Storage,External SSD 1TB,Aisha Lim,5,450,15%,1912.5
+ORD-2409,15-08-26,South,Corporate Sales,New,Accessories,USB-C Hub,Jason Lee,2,55,5%,104.5
+ORD-2410,21-12-26,South,Corporate Sales,New,Computers,Gaming Laptop,Jason Lee,1,4074,3%,3951.78
+ORD-2411,04-08-26,East,Retail Store,Returning,Monitors,Ultrawide Monitor,Grace Ng,2,1455,0%,2910
+ORD-2412,10-05-26,East,Retail Store,New,Accessories,Laptop Stand,Nora Chen,4,38,10%,136.8
+ORD-2413,28-04-26,South,Online,Returning,Accessories,Laptop Stand,Farah Ali,2,38,0%,76
+ORD-2414,23-05-26,North,Online,Returning,Monitors,24-inch Monitor,Aisha Lim,1,591.6,20%,473.28
+ORD-2415,04-05-26,North,Online,Returning,Accessories,Laptop Stand,Daniel Wong,5,38,5%,180.5
+ORD-2416,03-12-26,Central,Retail Store,Returning,Storage,USB Drive 128GB,Chloe Lim,1,60,8%,55.2
+ORD-2417,29-05-26,East,Corporate Sales,New,Accessories,Wireless Mouse,Nora Chen,13,43.65,8%,522.05
+ORD-2418,02-11-26,East,Online,Returning,Accessories,Webcam,Grace Ng,1,80,3%,77.6
+ORD-2419,23-12-26,Central,Retail Store,New,Accessories,Mouse Pad,Kevin Yap,1,15,20%,12
+ORD-2420,14-07-26,North,Retail Store,New,Office Supplies,Pen Pack,Mei Tan,3,12.72,0%,38.16
+ORD-2421,13-08-26,North,Retail Store,New,Computers,All-in-One PC,Mei Tan,3,3120,3%,9079.2
+ORD-2422,29-08-26,North,Retail Store,Returning,Monitors,24-inch Monitor,Daniel Wong,2,603.2,10%,1085.76
+ORD-2423,06-02-26,Central,Retail Store,Returning,Computers,Laptop Pro 14,Kevin Yap,4,3200,10%,11520
+ORD-2424,13-01-26,North,Online,Returning,Monitors,27-inch Monitor,Mei Tan,3,824.5,0%,2473.5
+ORD-2425,15-05-26,North,Corporate Sales,Returning,Networking,Ethernet Cable,Aisha Lim,6,20.8,8%,114.82
+ORD-2426,07-06-26,Central,Online,Returning,Accessories,Mouse Pad,Hafiz Rahman,2,15,20%,24
+ORD-2427,01-01-26,East,Online,Returning,Office Supplies,Printer Paper,Amir Hassan,1,18,0%,18
+ORD-2428,09-03-26,North,Corporate Sales,Returning,Office Supplies,Notebook Set,Aisha Lim,5,26.5,10%,119.25
+ORD-2429,28-03-26,South,Retail Store,Returning,Accessories,Keyboard,Raj Kumar,6,68.9,0%,413.4
+ORD-2430,13-09-26,North,Marketplace,Returning,Networking,Wi-Fi Router,Daniel Wong,4,280,8%,1030.4
+ORD-2431,28-02-26,West,Corporate Sales,Returning,Accessories,Webcam,Sofia Tan,5,77.6,5%,368.6
+ORD-2432,22-10-26,Central,Marketplace,Returning,Networking,Mesh Wi-Fi Set,Chloe Lim,7,795,0%,5565
+ORD-2433,23-05-26,West,Retail Store,New,Monitors,27-inch Monitor,Ben Ho,2,824.5,8%,1517.08
+ORD-2434,26-04-26,South,Online,Returning,Office Supplies,Sticky Notes,Raj Kumar,1,8.16,5%,7.75
+ORD-2435,11-11-26,North,Online,Returning,Accessories,Laptop Stand,Mei Tan,1,40.28,20%,32.22
+ORD-2436,04-09-26,East,Online,Returning,Accessories,USB-C Hub,Nora Chen,3,57.2,10%,154.44
+ORD-2437,18-09-26,East,Online,Returning,Accessories,Wireless Mouse,Amir Hassan,2,42.75,15%,72.68
+ORD-2438,09-02-26,West,Marketplace,Returning,Accessories,Keyboard,Priya Shah,1,63.05,5%,59.9
+ORD-2439,21-07-26,Central,Online,Returning,Accessories,Keyboard,Chloe Lim,6,61.75,5%,351.98
+ORD-2440,29-10-26,South,Online,Returning,Networking,Ethernet Cable,Farah Ali,2,19,5%,36.1
+ORD-2441,18-10-26,West,Online,New,Storage,External SSD 1TB,Sofia Tan,1,450,10%,405
+ORD-2442,24-10-26,North,Marketplace,New,Accessories,Wireless Mouse,Mei Tan,1,47.7,3%,46.27
+ORD-2443,24-10-26,North,Retail Store,Returning,Computers,Gaming Laptop,Mei Tan,1,4200,10%,3780
+ORD-2444,01-06-26,North,Online,New,Office Supplies,Printer Paper,Mei Tan,1,17.46,3%,16.94
+ORD-2445,04-03-26,East,Corporate Sales,New,Storage,USB Drive 128GB,Grace Ng,4,63.6,20%,203.52
+ORD-2446,07-09-26,Central,Retail Store,Returning,Office Supplies,Desk Organizer,Kevin Yap,2,35.7,3%,69.26
+ORD-2447,27-11-26,North,Retail Store,Returning,Monitors,24-inch Monitor,Mei Tan,3,562.6,3%,1637.17
+ORD-2448,23-03-26,East,Marketplace,Returning,Computers,All-in-One PC,Nora Chen,1,3000,3%,2910
+ORD-2449,08-11-26,Central,Retail Store,Returning,Office Supplies,Pen Pack,Hafiz Rahman,2,11.64,8%,21.42
+ORD-2450,18-04-26,North,Online,Returning,Office Supplies,Pen Pack,Daniel Wong,5,12,3%,58.2
+ORD-2451,05-02-26,West,Online,Returning,Monitors,Ultrawide Monitor,Ben Ho,1,1590,3%,1542.3
+ORD-2452,25-01-26,North,Online,Returning,Accessories,Mouse Pad,Daniel Wong,1,14.25,0%,14.25
+ORD-2453,19-11-26,North,Corporate Sales,Returning,Office Supplies,Printer Paper,Daniel Wong,2,18.36,10%,33.05
+ORD-2454,05-01-26,Central,Online,Returning,Storage,USB Drive 128GB,Chloe Lim,2,60,0%,120
+ORD-2455,19-08-26,East,Online,Returning,Storage,External HDD 2TB,Grace Ng,5,320,3%,1552
+ORD-2456,11-10-26,South,Online,Returning,Accessories,Webcam,Raj Kumar,1,76,3%,73.72
+ORD-2457,21-05-26,South,Online,Returning,Monitors,Portable Monitor,Raj Kumar,2,728,3%,1412.32
+ORD-2458,17-11-26,North,Online,Returning,Computers,Laptop Air 13,Mei Tan,2,2600,8%,4784
+ORD-2459,02-08-26,South,Online,Returning,Storage,Memory Card 256GB,Jason Lee,4,91.8,0%,367.2
+ORD-2460,31-10-26,Central,Marketplace,New,Accessories,Laptop Stand,Hafiz Rahman,6,36.1,15%,184.11
+ORD-2461,04-11-26,Central,Marketplace,Returning,Accessories,Mouse Pad,Kevin Yap,7,15,10%,94.5
+ORD-2462,16-12-26,Central,Online,New,Storage,External HDD 2TB,Kevin Yap,2,310.4,5%,589.76
+ORD-2463,23-01-26,South,Corporate Sales,Returning,Monitors,Ultrawide Monitor,Farah Ali,1,1560,0%,1560
+ORD-2464,05-10-26,South,Corporate Sales,Returning,Computers,Desktop Mini,Farah Ali,1,1800,15%,1530
+ORD-2465,21-04-26,South,Online,Returning,Storage,External SSD 1TB,Jason Lee,2,450,3%,873
+ORD-2466,18-05-26,West,Online,Returning,Networking,Wi-Fi Router,Ben Ho,2,271.6,3%,526.9
+ORD-2467,17-11-26,East,Marketplace,Returning,Office Supplies,Pen Pack,Grace Ng,2,11.64,8%,21.42
+ORD-2468,27-07-26,Central,Online,Returning,Monitors,24-inch Monitor,Chloe Lim,1,591.6,8%,544.27
+ORD-2469,10-12-26,North,Marketplace,New,Storage,USB Drive 128GB,Aisha Lim,5,60,5%,285
+ORD-2470,04-11-26,South,Online,New,Accessories,Wireless Mouse,Raj Kumar,3,47.7,10%,128.79
+ORD-2471,20-07-26,Central,Online,New,Storage,Memory Card 256GB,Chloe Lim,1,90,5%,85.5
+ORD-2472,14-01-26,Central,Corporate Sales,Returning,Networking,Network Switch,Kevin Yap,15,183.6,0%,2754
+ORD-2473,25-11-26,East,Marketplace,Returning,Accessories,Keyboard,Nora Chen,5,65,20%,260
+ORD-2474,11-08-26,West,Online,New,Monitors,24-inch Monitor,Priya Shah,2,580,3%,1125.2
+ORD-2475,09-09-26,West,Marketplace,Returning,Networking,Network Switch,Ben Ho,6,171,10%,923.4
+ORD-2476,26-05-26,South,Marketplace,New,Storage,External SSD 1TB,Raj Kumar,1,450,5%,427.5
+ORD-2477,16-06-26,South,Online,New,Networking,Mesh Wi-Fi Set,Raj Kumar,5,750,3%,3637.5
+ORD-2478,17-08-26,North,Online,New,Computers,Laptop Pro 14,Daniel Wong,1,3104,0%,3104
+ORD-2479,10-11-26,North,Retail Store,Returning,Accessories,Laptop Stand,Aisha Lim,4,36.1,5%,137.18
+ORD-2480,14-12-26,East,Corporate Sales,New,Storage,External SSD 1TB,Nora Chen,6,450,15%,2295
+ORD-2481,28-12-26,Central,Retail Store,New,Computers,All-in-One PC,Hafiz Rahman,2,2910,15%,4947
+ORD-2482,15-03-26,North,Marketplace,New,Networking,Mesh Wi-Fi Set,Aisha Lim,6,750,5%,4275
+ORD-2483,06-07-26,East,Online,Returning,Monitors,27-inch Monitor,Amir Hassan,5,850,10%,3825
+ORD-2484,02-10-26,North,Online,Returning,Storage,Memory Card 256GB,Daniel Wong,2,90,3%,174.6
+ORD-2485,24-12-26,Central,Online,New,Accessories,Laptop Stand,Hafiz Rahman,1,36.86,10%,33.17
+ORD-2486,01-09-26,East,Online,Returning,Monitors,24-inch Monitor,Nora Chen,1,580,3%,562.6
+ORD-2487,15-09-26,Central,Retail Store,New,Office Supplies,Sticky Notes,Hafiz Rahman,4,8.32,5%,31.62
+ORD-2488,22-11-26,South,Retail Store,Returning,Storage,Memory Card 256GB,Jason Lee,6,87.3,5%,497.61
+ORD-2489,19-10-26,South,Marketplace,New,Accessories,Wireless Mouse,Farah Ali,1,45,8%,41.4
+ORD-2490,26-08-26,Central,Online,New,Accessories,Keyboard,Hafiz Rahman,2,65,0%,130
+ORD-2491,18-06-26,Central,Online,Returning,Accessories,Webcam,Hafiz Rahman,1,84.8,10%,76.32
+ORD-2492,29-10-26,North,Retail Store,Returning,Computers,Laptop Air 13,Aisha Lim,1,2500,8%,2300
+ORD-2493,29-09-26,Central,Online,Returning,Storage,USB Drive 128GB,Kevin Yap,6,57,20%,273.6
+ORD-2494,05-02-26,Central,Retail Store,Returning,Accessories,Keyboard,Kevin Yap,3,67.6,5%,192.66
+ORD-2495,22-03-26,South,Corporate Sales,Returning,Computers,Gaming Laptop,Jason Lee,3,4074,3%,11855.34
+ORD-2496,14-07-26,North,Marketplace,Returning,Storage,USB Drive 128GB,Aisha Lim,8,61.2,10%,440.64
+ORD-2497,25-11-26,South,Retail Store,New,Office Supplies,Desk Organizer,Raj Kumar,3,35,0%,105
+ORD-2498,06-11-26,East,Online,New,Office Supplies,Printer Paper,Nora Chen,6,18.72,8%,103.33
+ORD-2499,25-02-26,South,Online,New,Accessories,Webcam,Raj Kumar,5,81.6,10%,367.2
+ORD-2500,03-01-26,South,Online,Returning,Accessories,Mouse Pad,Farah Ali,5,14.55,3%,70.57
+ORD-2501,06-06-26,Central,Retail Store,Returning,Networking,Network Switch,Kevin Yap,1,180,8%,165.6
+ORD-2502,01-04-26,Central,Retail Store,Returning,Computers,Laptop Pro 14,Hafiz Rahman,2,3392,8%,6241.28
+ORD-2503,20-09-26,North,Online,Returning,Storage,Memory Card 256GB,Mei Tan,6,95.4,15%,486.54
+ORD-2504,30-08-26,East,Corporate Sales,New,Monitors,Ultrawide Monitor,Amir Hassan,5,1455,3%,7056.75
+ORD-2505,30-04-26,North,Marketplace,New,Networking,Mesh Wi-Fi Set,Aisha Lim,6,765,5%,4360.5
+ORD-2506,03-07-26,East,Online,Returning,Networking,Wi-Fi Router,Nora Chen,3,271.6,0%,814.8
+ORD-2507,14-03-26,North,Retail Store,Returning,Accessories,USB-C Hub,Aisha Lim,2,56.1,3%,108.83
+ORD-2508,22-02-26,East,Online,Returning,Storage,External HDD 2TB,Amir Hassan,1,326.4,15%,277.44
+ORD-2509,27-07-26,North,Online,Returning,Accessories,Keyboard,Daniel Wong,5,65,5%,308.75
+ORD-2510,05-02-26,Central,Corporate Sales,Returning,Monitors,27-inch Monitor,Chloe Lim,1,824.5,3%,799.77
+ORD-2511,29-11-26,Central,Retail Store,New,Storage,USB Drive 128GB,Kevin Yap,1,62.4,8%,57.41
+ORD-2512,26-11-26,West,Retail Store,New,Monitors,27-inch Monitor,Sofia Tan,3,850,15%,2167.5
+ORD-2513,11-07-26,South,Online,Returning,Monitors,24-inch Monitor,Jason Lee,3,614.8,8%,1696.85
+ORD-2514,13-09-26,West,Marketplace,Returning,Storage,Memory Card 256GB,Sofia Tan,1,95.4,5%,90.63
+ORD-2515,01-11-26,South,Online,Returning,Accessories,Keyboard,Jason Lee,1,65,5%,61.75
+ORD-2516,13-03-26,West,Corporate Sales,New,Computers,Gaming Laptop,Sofia Tan,1,4074,5%,3870.3
+ORD-2517,17-10-26,West,Marketplace,New,Storage,USB Drive 128GB,Sofia Tan,7,62.4,10%,393.12
+ORD-2518,18-08-26,West,Online,Returning,Storage,USB Drive 128GB,Sofia Tan,7,57,0%,399
+ORD-2519,26-11-26,North,Retail Store,Returning,Storage,Memory Card 256GB,Mei Tan,3,90,5%,256.5
+ORD-2520,20-04-26,South,Corporate Sales,Returning,Storage,External SSD 1TB,Jason Lee,5,450,8%,2070
+ORD-2521,26-06-26,West,Online,Returning,Accessories,Keyboard,Ben Ho,6,65,8%,358.8
+ORD-2522,18-06-26,West,Corporate Sales,New,Monitors,Ultrawide Monitor,Sofia Tan,3,1560,20%,3744
+ORD-2523,22-09-26,Central,Retail Store,Returning,Computers,Laptop Air 13,Chloe Lim,1,2600,8%,2392
+ORD-2524,05-11-26,South,Retail Store,Returning,Office Supplies,Sticky Notes,Jason Lee,4,8.16,0%,32.64
+ORD-2525,21-03-26,Central,Online,Returning,Office Supplies,Desk Organizer,Kevin Yap,2,36.4,8%,66.98
+ORD-2526,02-06-26,North,Online,New,Monitors,Ultrawide Monitor,Daniel Wong,1,1530,5%,1453.5
+ORD-2527,19-06-26,South,Online,Returning,Storage,External HDD 2TB,Jason Lee,3,320,3%,931.2
+ORD-2528,28-10-26,South,Retail Store,Returning,Office Supplies,Pen Pack,Raj Kumar,2,11.64,0%,23.28
+ORD-2529,30-09-26,South,Retail Store,New,Networking,Network Switch,Raj Kumar,6,180,3%,1047.6
+ORD-2530,06-12-26,South,Retail Store,Returning,Computers,All-in-One PC,Jason Lee,1,3060,15%,2601
+ORD-2531,23-02-26,South,Online,Returning,Monitors,Ultrawide Monitor,Raj Kumar,4,1560,5%,5928
+ORD-2532,25-08-26,East,Corporate Sales,Returning,Computers,Laptop Air 13,Grace Ng,1,2500,0%,2500
+ORD-2533,27-11-26,East,Marketplace,New,Monitors,Portable Monitor,Grace Ng,1,700,8%,644
+ORD-2534,08-05-26,South,Online,Returning,Accessories,Laptop Stand,Farah Ali,2,36.86,5%,70.03
+ORD-2535,07-11-26,North,Corporate Sales,Returning,Networking,Network Switch,Mei Tan,9,190.8,20%,1373.76
+ORD-2536,14-04-26,East,Online,New,Storage,External HDD 2TB,Nora Chen,2,310.4,8%,571.14
+ORD-2537,12-01-26,North,Retail Store,Returning,Networking,Network Switch,Aisha Lim,3,171,10%,461.7
+ORD-2538,12-01-26,North,Marketplace,Returning,Office Supplies,Desk Organizer,Aisha Lim,1,36.4,3%,35.31
+ORD-2539,30-08-26,Central,Retail Store,New,Computers,All-in-One PC,Hafiz Rahman,2,3120,5%,5928
+ORD-2540,28-04-26,North,Retail Store,New,Computers,Desktop Mini,Aisha Lim,2,1836,3%,3561.84
+ORD-2541,11-11-26,Central,Marketplace,New,Monitors,Ultrawide Monitor,Hafiz Rahman,4,1455,15%,4947
+ORD-2542,01-12-26,North,Marketplace,Returning,Accessories,Laptop Stand,Mei Tan,3,38.76,10%,104.65
+ORD-2543,08-01-26,North,Marketplace,Returning,Office Supplies,Desk Organizer,Aisha Lim,1,35.7,0%,35.7
+ORD-2544,17-06-26,North,Retail Store,Returning,Accessories,Wireless Mouse,Daniel Wong,2,45,15%,76.5
+ORD-2545,13-08-26,East,Marketplace,Returning,Monitors,27-inch Monitor,Amir Hassan,1,884,8%,813.28
+ORD-2546,10-09-26,West,Online,New,Computers,All-in-One PC,Sofia Tan,3,3000,3%,8730
+ORD-2547,26-07-26,Central,Corporate Sales,Returning,Computers,Laptop Air 13,Kevin Yap,2,2500,3%,4850
+ORD-2548,27-03-26,West,Retail Store,Returning,Accessories,Mouse Pad,Ben Ho,6,14.25,5%,81.23
+ORD-2549,06-04-26,North,Retail Store,New,Monitors,Portable Monitor,Aisha Lim,2,728,0%,1456
+ORD-2550,06-03-26,Central,Retail Store,New,Office Supplies,Desk Organizer,Kevin Yap,2,35,3%,67.9
+ORD-2551,11-12-26,North,Online,Returning,Office Supplies,Printer Paper,Daniel Wong,6,18.72,8%,103.33
+ORD-2552,02-02-26,East,Online,Returning,Accessories,USB-C Hub,Nora Chen,1,55,8%,50.6
+ORD-2553,23-06-26,West,Marketplace,Returning,Networking,Wi-Fi Router,Priya Shah,1,285.6,3%,277.03
+ORD-2554,07-12-26,West,Marketplace,Returning,Storage,USB Drive 128GB,Priya Shah,3,58.2,5%,165.87
+ORD-2555,29-03-26,North,Corporate Sales,Returning,Computers,All-in-One PC,Aisha Lim,1,3000,20%,2400
+ORD-2556,16-06-26,West,Retail Store,Returning,Monitors,27-inch Monitor,Priya Shah,1,884,20%,707.2
+ORD-2557,28-05-26,South,Marketplace,Returning,Storage,External SSD 1TB,Jason Lee,6,450,8%,2484
+ORD-2558,06-06-26,East,Retail Store,New,Computers,All-in-One PC,Grace Ng,2,3180,20%,5088
+ORD-2559,16-02-26,West,Marketplace,New,Networking,Mesh Wi-Fi Set,Sofia Tan,1,750,15%,637.5
+ORD-2560,12-02-26,South,Corporate Sales,Returning,Monitors,27-inch Monitor,Jason Lee,3,807.5,5%,2301.38
+ORD-2561,26-07-26,Central,Marketplace,Returning,Monitors,Portable Monitor,Kevin Yap,2,714,10%,1285.2
+ORD-2562,12-09-26,West,Online,New,Monitors,24-inch Monitor,Ben Ho,1,551,0%,551
+ORD-2563,13-04-26,West,Marketplace,Returning,Storage,External SSD 1TB,Sofia Tan,1,477,15%,405.45
+ORD-2564,28-12-26,West,Marketplace,Returning,Accessories,Keyboard,Priya Shah,4,65,10%,234
+ORD-2565,22-10-26,North,Online,Returning,Storage,External HDD 2TB,Mei Tan,3,304,3%,884.64
+ORD-2566,16-08-26,North,Corporate Sales,Returning,Monitors,24-inch Monitor,Daniel Wong,1,580,8%,533.6
+ORD-2567,07-03-26,North,Marketplace,Returning,Networking,Network Switch,Mei Tan,4,190.8,3%,740.3
+ORD-2568,24-08-26,West,Online,Returning,Accessories,Keyboard,Ben Ho,1,61.75,8%,56.81
+ORD-2569,11-02-26,West,Marketplace,Returning,Networking,Mesh Wi-Fi Set,Ben Ho,1,750,8%,690
+ORD-2570,07-06-26,East,Corporate Sales,Returning,Networking,Ethernet Cable,Nora Chen,4,19.4,15%,65.96
+ORD-2571,10-02-26,North,Retail Store,Returning,Monitors,Ultrawide Monitor,Mei Tan,2,1425,3%,2764.5
+ORD-2572,10-03-26,South,Online,Returning,Accessories,Laptop Stand,Raj Kumar,4,38.76,10%,139.54
+ORD-2573,24-11-26,West,Marketplace,New,Storage,USB Drive 128GB,Sofia Tan,4,60,10%,216
+ORD-2574,08-10-26,Central,Online,New,Computers,Desktop Mini,Chloe Lim,1,1836,3%,1780.92
+ORD-2575,01-03-26,South,Online,Returning,Accessories,Keyboard,Farah Ali,6,68.9,5%,392.73
+ORD-2576,16-08-26,North,Retail Store,New,Monitors,24-inch Monitor,Aisha Lim,2,614.8,15%,1045.16
+ORD-2577,19-06-26,North,Online,New,Accessories,Mouse Pad,Mei Tan,2,14.55,5%,27.65
+ORD-2578,22-11-26,West,Online,Returning,Office Supplies,Notebook Set,Ben Ho,1,25,0%,25
+ORD-2579,13-12-26,Central,Retail Store,Returning,Monitors,Portable Monitor,Kevin Yap,2,700,8%,1288
+ORD-2580,12-09-26,South,Retail Store,New,Computers,Gaming Laptop,Farah Ali,1,4074,10%,3666.6
+ORD-2581,04-06-26,North,Online,New,Storage,External SSD 1TB,Daniel Wong,1,427.5,15%,363.38
+ORD-2582,18-10-26,North,Retail Store,New,Networking,Network Switch,Mei Tan,2,180,0%,360
+ORD-2583,26-07-26,West,Online,New,Monitors,24-inch Monitor,Sofia Tan,2,591.6,5%,1124.04
+ORD-2584,14-07-26,East,Online,Returning,Accessories,Wireless Mouse,Grace Ng,5,42.75,3%,207.34
+ORD-2585,16-12-26,South,Marketplace,New,Storage,External SSD 1TB,Jason Lee,3,427.5,5%,1218.38
+ORD-2586,22-11-26,South,Retail Store,Returning,Computers,Laptop Pro 14,Raj Kumar,1,3200,0%,3200
+ORD-2587,26-12-26,Central,Online,Returning,Office Supplies,Printer Paper,Hafiz Rahman,5,18,15%,76.5
+ORD-2588,03-11-26,South,Online,New,Accessories,USB-C Hub,Farah Ali,1,52.25,20%,41.8
+ORD-2589,04-06-26,South,Online,Returning,Storage,External SSD 1TB,Farah Ali,2,427.5,8%,786.6
+ORD-2590,09-02-26,North,Corporate Sales,New,Computers,All-in-One PC,Daniel Wong,2,2910,8%,5354.4
+ORD-2591,21-11-26,West,Retail Store,New,Storage,External SSD 1TB,Priya Shah,4,459,0%,1836
+ORD-2592,02-08-26,Central,Online,Returning,Office Supplies,Printer Paper,Chloe Lim,3,19.08,8%,52.66
+ORD-2593,15-06-26,West,Marketplace,Returning,Monitors,Ultrawide Monitor,Sofia Tan,1,1455,8%,1338.6
+ORD-2594,16-03-26,South,Online,Returning,Accessories,Keyboard,Raj Kumar,4,65,5%,247
+ORD-2595,31-10-26,East,Retail Store,New,Monitors,24-inch Monitor,Amir Hassan,3,614.8,0%,1844.4
+ORD-2596,14-03-26,Central,Marketplace,New,Accessories,Wireless Mouse,Chloe Lim,5,47.7,8%,219.42
+ORD-2597,14-02-26,North,Online,Returning,Accessories,Mouse Pad,Daniel Wong,1,15,15%,12.75
+ORD-2598,26-12-26,North,Online,Returning,Storage,Memory Card 256GB,Aisha Lim,6,90,3%,523.8
+ORD-2599,24-12-26,Central,Retail Store,Returning,Computers,All-in-One PC,Kevin Yap,2,2850,15%,4845
+ORD-2600,29-12-26,South,Retail Store,New,Accessories,Laptop Stand,Jason Lee,3,38,8%,104.88
+ORD-2601,30-05-26,North,Online,Returning,Accessories,Wireless Mouse,Mei Tan,2,46.8,5%,88.92
+ORD-2602,06-11-26,Central,Retail Store,New,Monitors,24-inch Monitor,Hafiz Rahman,4,562.6,8%,2070.37
+ORD-2603,19-09-26,South,Online,Returning,Monitors,27-inch Monitor,Jason Lee,2,901,5%,1711.9
+ORD-2604,16-12-26,West,Online,New,Computers,Laptop Pro 14,Priya Shah,3,3200,3%,9312
+ORD-2605,12-06-26,East,Retail Store,Returning,Computers,Gaming Laptop,Grace Ng,1,4200,15%,3570
+ORD-2606,11-08-26,West,Online,Returning,Monitors,Portable Monitor,Priya Shah,1,700,0%,700
+ORD-2607,23-12-26,West,Marketplace,Returning,Monitors,Ultrawide Monitor,Ben Ho,1,1560,8%,1435.2
+ORD-2608,15-03-26,North,Retail Store,New,Accessories,Laptop Stand,Daniel Wong,5,38,3%,184.3
+ORD-2609,01-07-26,East,Retail Store,Returning,Computers,All-in-One PC,Grace Ng,1,3120,5%,2964
+ORD-2610,14-01-26,North,Online,Returning,Networking,Network Switch,Mei Tan,2,174.6,8%,321.26
+ORD-2611,03-02-26,North,Marketplace,Returning,Storage,External HDD 2TB,Daniel Wong,3,326.4,20%,783.36
+ORD-2612,27-11-26,Central,Corporate Sales,New,Computers,Gaming Laptop,Chloe Lim,1,3990,20%,3192
+ORD-2613,11-12-26,East,Online,New,Office Supplies,Notebook Set,Amir Hassan,2,25,20%,40
+ORD-2614,09-07-26,North,Online,New,Accessories,Keyboard,Aisha Lim,2,65,8%,119.6
+ORD-2615,03-06-26,East,Corporate Sales,Returning,Networking,Wi-Fi Router,Grace Ng,9,280,10%,2268
+ORD-2616,21-10-26,North,Retail Store,Returning,Accessories,USB-C Hub,Aisha Lim,5,58.3,0%,291.5
+ORD-2617,09-02-26,South,Marketplace,New,Accessories,Laptop Stand,Farah Ali,6,38,8%,209.76
+ORD-2618,20-07-26,West,Retail Store,Returning,Storage,Memory Card 256GB,Priya Shah,2,95.4,5%,181.26
+ORD-2619,29-05-26,Central,Online,Returning,Networking,Wi-Fi Router,Kevin Yap,1,271.6,0%,271.6
+ORD-2620,02-09-26,Central,Corporate Sales,Returning,Computers,Gaming Laptop,Chloe Lim,1,3990,0%,3990
+ORD-2621,24-06-26,North,Marketplace,Returning,Office Supplies,Printer Paper,Daniel Wong,2,18,5%,34.2
+ORD-2622,04-09-26,East,Online,Returning,Accessories,USB-C Hub,Grace Ng,1,52.25,8%,48.07
+ORD-2623,26-08-26,North,Retail Store,Returning,Accessories,Laptop Stand,Aisha Lim,8,39.52,8%,290.87
+ORD-2624,24-10-26,Central,Retail Store,Returning,Computers,Desktop Mini,Hafiz Rahman,1,1872,0%,1872
+ORD-2625,28-05-26,South,Corporate Sales,New,Networking,Network Switch,Raj Kumar,10,180,20%,1440
+ORD-2626,26-10-26,East,Retail Store,New,Office Supplies,Desk Organizer,Grace Ng,5,36.4,8%,167.44
+ORD-2627,14-03-26,South,Online,New,Storage,USB Drive 128GB,Jason Lee,6,60,0%,360
+ORD-2628,28-06-26,North,Online,New,Networking,Network Switch,Daniel Wong,7,187.2,8%,1205.57
+ORD-2629,13-06-26,North,Online,New,Accessories,Wireless Mouse,Mei Tan,2,45,20%,72
+ORD-2630,28-05-26,East,Marketplace,Returning,Monitors,Portable Monitor,Grace Ng,1,665,15%,565.25
+ORD-2631,16-01-26,East,Marketplace,Returning,Monitors,27-inch Monitor,Grace Ng,3,850,3%,2473.5
+ORD-2632,12-11-26,East,Corporate Sales,New,Office Supplies,Printer Paper,Amir Hassan,15,18,8%,248.4
+ORD-2633,21-11-26,Central,Online,Returning,Networking,Wi-Fi Router,Hafiz Rahman,3,280,5%,798
+ORD-2634,14-05-26,South,Retail Store,Returning,Office Supplies,Notebook Set,Jason Lee,3,26.5,20%,63.6
+ORD-2635,09-03-26,Central,Online,New,Storage,External HDD 2TB,Hafiz Rahman,5,326.4,3%,1583.04
+ORD-2636,22-01-26,Central,Online,Returning,Accessories,USB-C Hub,Chloe Lim,4,56.1,15%,190.74
+ORD-2637,07-02-26,North,Corporate Sales,Returning,Office Supplies,Sticky Notes,Mei Tan,9,8.48,8%,70.21
+ORD-2638,29-06-26,West,Corporate Sales,New,Computers,Laptop Air 13,Priya Shah,1,2650,5%,2517.5
+ORD-2639,22-07-26,North,Online,Returning,Storage,External SSD 1TB,Mei Tan,3,436.5,5%,1244.03
+ORD-2640,09-11-26,South,Retail Store,New,Storage,External HDD 2TB,Raj Kumar,4,326.4,8%,1201.15
+ORD-2641,29-04-26,North,Marketplace,Returning,Accessories,Mouse Pad,Aisha Lim,3,14.55,10%,39.29
+ORD-2642,17-06-26,South,Marketplace,Returning,Accessories,Keyboard,Farah Ali,2,65,20%,104
+ORD-2643,14-04-26,North,Retail Store,Returning,Office Supplies,Notebook Set,Daniel Wong,3,26.5,3%,77.12
+ORD-2644,04-10-26,North,Corporate Sales,Returning,Office Supplies,Desk Organizer,Daniel Wong,8,35,3%,271.6
+ORD-2645,17-06-26,East,Online,Returning,Computers,All-in-One PC,Nora Chen,4,3120,8%,11481.6
+ORD-2646,25-11-26,West,Online,Returning,Computers,All-in-One PC,Ben Ho,2,3000,3%,5820
+ORD-2647,09-09-26,South,Online,New,Storage,Memory Card 256GB,Raj Kumar,1,90,0%,90
+ORD-2648,21-11-26,North,Retail Store,Returning,Computers,Laptop Pro 14,Daniel Wong,4,3200,20%,10240
+ORD-2649,01-07-26,South,Marketplace,Returning,Monitors,27-inch Monitor,Raj Kumar,2,807.5,8%,1485.8
+ORD-2650,04-03-26,North,Online,New,Accessories,Wireless Mouse,Aisha Lim,1,42.75,5%,40.61
+ORD-2651,04-06-26,North,Online,Returning,Monitors,Portable Monitor,Aisha Lim,1,728,8%,669.76
+ORD-2652,13-03-26,Central,Online,Returning,Accessories,Webcam,Kevin Yap,6,80,8%,441.6
+ORD-2653,19-12-26,East,Online,Returning,Computers,All-in-One PC,Grace Ng,1,3000,5%,2850
+ORD-2654,22-05-26,Central,Online,New,Storage,External SSD 1TB,Chloe Lim,5,477,3%,2313.45
+ORD-2655,27-01-26,Central,Marketplace,Returning,Storage,Memory Card 256GB,Chloe Lim,2,87.3,15%,148.41
+ORD-2656,29-06-26,West,Retail Store,New,Accessories,Mouse Pad,Sofia Tan,6,15.6,5%,88.92
+ORD-2657,23-09-26,Central,Marketplace,New,Accessories,USB-C Hub,Kevin Yap,1,56.1,8%,51.61
+ORD-2658,20-04-26,East,Retail Store,New,Office Supplies,Pen Pack,Grace Ng,2,12.48,0%,24.96
+ORD-2659,18-03-26,West,Retail Store,Returning,Computers,Gaming Laptop,Priya Shah,1,3990,5%,3790.5
+ORD-2660,29-07-26,West,Online,Returning,Storage,Memory Card 256GB,Priya Shah,2,87.3,5%,165.87
+ORD-2661,12-06-26,East,Online,Returning,Computers,All-in-One PC,Nora Chen,1,3000,20%,2400
+ORD-2662,23-06-26,West,Online,Returning,Storage,External HDD 2TB,Priya Shah,1,332.8,20%,266.24
+ORD-2663,25-11-26,Central,Marketplace,Returning,Accessories,Wireless Mouse,Chloe Lim,2,47.7,8%,87.77
+ORD-2664,15-06-26,South,Online,Returning,Monitors,Portable Monitor,Jason Lee,3,700,3%,2037
+ORD-2665,21-11-26,East,Online,Returning,Monitors,27-inch Monitor,Grace Ng,1,884,3%,857.48
+ORD-2666,11-12-26,East,Online,New,Storage,USB Drive 128GB,Grace Ng,2,61.2,3%,118.73
+ORD-2667,10-05-26,South,Marketplace,New,Computers,All-in-One PC,Raj Kumar,1,3000,8%,2760
+ORD-2668,12-11-26,East,Online,Returning,Networking,Wi-Fi Router,Grace Ng,3,271.6,5%,774.06
+ORD-2669,14-11-26,South,Online,New,Office Supplies,Desk Organizer,Jason Lee,8,37.1,8%,273.06
+ORD-2670,29-08-26,West,Corporate Sales,New,Computers,All-in-One PC,Ben Ho,1,3000,5%,2850
+ORD-2671,05-04-26,Central,Online,Returning,Monitors,Ultrawide Monitor,Hafiz Rahman,1,1425,0%,1425
+ORD-2672,21-12-26,West,Marketplace,New,Storage,External SSD 1TB,Sofia Tan,5,450,15%,1912.5
+ORD-2673,22-12-26,North,Online,New,Office Supplies,Desk Organizer,Aisha Lim,7,35,15%,208.25
+ORD-2674,19-01-26,North,Online,Returning,Office Supplies,Sticky Notes,Aisha Lim,4,8.16,0%,32.64
+ORD-2675,23-04-26,Central,Corporate Sales,Returning,Monitors,Ultrawide Monitor,Kevin Yap,2,1530,3%,2968.2
+ORD-2676,19-03-26,East,Retail Store,Returning,Accessories,USB-C Hub,Amir Hassan,1,56.1,3%,54.42
+ORD-2677,14-10-26,Central,Online,Returning,Storage,External HDD 2TB,Kevin Yap,1,339.2,3%,329.02
+ORD-2678,25-02-26,West,Online,New,Accessories,Laptop Stand,Ben Ho,1,39.52,0%,39.52
+ORD-2679,07-11-26,Central,Corporate Sales,Returning,Monitors,27-inch Monitor,Kevin Yap,3,867,3%,2522.97
+ORD-2680,28-01-26,South,Retail Store,New,Monitors,27-inch Monitor,Farah Ali,5,850,20%,3400
+ORD-2681,17-12-26,North,Online,New,Office Supplies,Printer Paper,Mei Tan,2,18,3%,34.92
+ORD-2682,02-05-26,East,Retail Store,New,Accessories,Laptop Stand,Amir Hassan,3,40.28,3%,117.21
+ORD-2683,06-12-26,North,Online,Returning,Monitors,Ultrawide Monitor,Daniel Wong,1,1530,8%,1407.6
+ORD-2684,01-05-26,West,Retail Store,Returning,Accessories,Wireless Mouse,Ben Ho,2,43.65,5%,82.94
+ORD-2685,22-02-26,North,Online,New,Networking,Network Switch,Daniel Wong,4,171,0%,684
+ORD-2686,23-01-26,West,Marketplace,New,Office Supplies,Desk Organizer,Sofia Tan,4,33.95,20%,108.64
+ORD-2687,06-09-26,East,Online,Returning,Monitors,24-inch Monitor,Grace Ng,1,551,5%,523.45
+ORD-2688,03-12-26,South,Online,Returning,Networking,Ethernet Cable,Farah Ali,2,20,15%,34
+ORD-2689,10-01-26,North,Marketplace,New,Computers,Laptop Air 13,Aisha Lim,1,2500,8%,2300
+ORD-2690,19-09-26,West,Corporate Sales,Returning,Storage,External SSD 1TB,Priya Shah,2,427.5,5%,812.25
+ORD-2691,10-08-26,West,Online,Returning,Monitors,24-inch Monitor,Sofia Tan,1,580,15%,493
+ORD-2692,17-06-26,East,Marketplace,New,Accessories,Laptop Stand,Amir Hassan,7,36.86,20%,206.42
+ORD-2693,20-11-26,Central,Marketplace,New,Storage,External HDD 2TB,Chloe Lim,4,326.4,5%,1240.32
+ORD-2694,03-05-26,North,Retail Store,Returning,Networking,Wi-Fi Router,Daniel Wong,2,266,5%,505.4
+ORD-2695,18-01-26,South,Retail Store,New,Office Supplies,Pen Pack,Raj Kumar,3,12.72,8%,35.11
+ORD-2696,07-09-26,West,Retail Store,New,Monitors,Ultrawide Monitor,Ben Ho,1,1500,3%,1455
+ORD-2697,28-05-26,Central,Online,New,Accessories,Laptop Stand,Hafiz Rahman,1,36.1,0%,36.1
+ORD-2698,05-05-26,Central,Online,New,Monitors,27-inch Monitor,Kevin Yap,2,807.5,8%,1485.8
+ORD-2699,05-09-26,North,Online,New,Accessories,Wireless Mouse,Aisha Lim,3,42.75,5%,121.84
+ORD-2700,02-11-26,South,Online,Returning,Monitors,Portable Monitor,Raj Kumar,1,700,3%,679
+ORD-2701,13-02-26,East,Corporate Sales,Returning,Accessories,Mouse Pad,Amir Hassan,13,15.3,15%,169.07
+ORD-2702,29-05-26,Central,Retail Store,Returning,Monitors,27-inch Monitor,Hafiz Rahman,1,824.5,10%,742.05
+ORD-2703,13-05-26,North,Marketplace,New,Storage,External HDD 2TB,Aisha Lim,6,304,3%,1769.28
+ORD-2704,06-05-26,North,Retail Store,Returning,Accessories,Webcam,Mei Tan,1,80,5%,76
+ORD-2705,27-11-26,North,Corporate Sales,Returning,Computers,Gaming Laptop,Daniel Wong,1,4200,15%,3570
+ORD-2706,03-09-26,South,Marketplace,Returning,Monitors,Portable Monitor,Farah Ali,2,665,8%,1223.6
+ORD-2707,04-02-26,East,Online,Returning,Monitors,24-inch Monitor,Amir Hassan,2,591.6,5%,1124.04
+ORD-2708,23-03-26,North,Retail Store,New,Accessories,Laptop Stand,Daniel Wong,2,38,8%,69.92
+ORD-2709,07-08-26,North,Marketplace,Returning,Accessories,Webcam,Aisha Lim,6,84.8,15%,432.48
+ORD-2710,29-05-26,South,Online,New,Monitors,27-inch Monitor,Jason Lee,1,901,0%,901
+ORD-2711,10-03-26,East,Retail Store,Returning,Computers,Laptop Air 13,Amir Hassan,1,2375,3%,2303.75
+ORD-2712,21-12-26,North,Online,Returning,Monitors,24-inch Monitor,Aisha Lim,1,562.6,20%,450.08
+ORD-2713,23-08-26,North,Online,New,Storage,External SSD 1TB,Mei Tan,1,450,0%,450
+ORD-2714,23-04-26,West,Online,New,Storage,Memory Card 256GB,Sofia Tan,5,91.8,0%,459
+ORD-2715,23-04-26,North,Marketplace,Returning,Monitors,Portable Monitor,Aisha Lim,3,714,5%,2034.9
+ORD-2716,22-03-26,Central,Online,Returning,Monitors,Portable Monitor,Kevin Yap,1,742,5%,704.9
+ORD-2717,18-02-26,North,Corporate Sales,Returning,Storage,External SSD 1TB,Daniel Wong,9,468,15%,3580.2
+ORD-2718,10-01-26,South,Retail Store,Returning,Accessories,Mouse Pad,Farah Ali,1,15,10%,13.5
+ORD-2719,24-04-26,East,Online,Returning,Computers,Laptop Air 13,Nora Chen,2,2425,3%,4704.5
+ORD-2720,01-06-26,East,Online,Returning,Computers,Gaming Laptop,Nora Chen,1,4368,15%,3712.8
+ORD-2721,23-06-26,South,Online,Returning,Office Supplies,Desk Organizer,Farah Ali,1,35.7,10%,32.13
+ORD-2722,02-04-26,East,Retail Store,Returning,Storage,External HDD 2TB,Amir Hassan,3,320,5%,912
+ORD-2723,13-09-26,North,Online,Returning,Computers,Gaming Laptop,Aisha Lim,1,4074,20%,3259.2
+ORD-2724,14-03-26,West,Marketplace,Returning,Networking,Ethernet Cable,Priya Shah,4,20,0%,80
+ORD-2725,21-11-26,Central,Online,Returning,Networking,Wi-Fi Router,Hafiz Rahman,1,291.2,5%,276.64
+ORD-2726,23-12-26,North,Retail Store,Returning,Computers,Laptop Air 13,Daniel Wong,2,2550,15%,4335
+ORD-2727,10-12-26,Central,Marketplace,New,Computers,Laptop Pro 14,Hafiz Rahman,1,3264,5%,3100.8
+ORD-2728,31-12-26,Central,Marketplace,New,Accessories,Laptop Stand,Kevin Yap,2,40.28,8%,74.12
+ORD-2729,28-04-26,East,Corporate Sales,Returning,Monitors,Ultrawide Monitor,Grace Ng,1,1590,5%,1510.5
+ORD-2730,24-09-26,Central,Online,Returning,Networking,Ethernet Cable,Hafiz Rahman,2,20,3%,38.8
+ORD-2731,28-08-26,South,Retail Store,Returning,Office Supplies,Printer Paper,Raj Kumar,2,17.46,15%,29.68
+ORD-2732,11-02-26,South,Online,Returning,Accessories,Laptop Stand,Raj Kumar,3,38,10%,102.6
+ORD-2733,20-10-26,North,Corporate Sales,Returning,Monitors,Ultrawide Monitor,Mei Tan,1,1590,15%,1351.5
+ORD-2734,28-01-26,Central,Online,Returning,Storage,External SSD 1TB,Hafiz Rahman,1,450,0%,450
+ORD-2735,22-01-26,Central,Corporate Sales,Returning,Computers,Laptop Air 13,Hafiz Rahman,2,2600,5%,4940
+ORD-2736,07-11-26,West,Online,Returning,Accessories,USB-C Hub,Sofia Tan,1,55,20%,44
+ORD-2737,21-01-26,West,Online,Returning,Office Supplies,Pen Pack,Priya Shah,6,12,0%,72
+ORD-2738,03-07-26,Central,Retail Store,New,Accessories,Mouse Pad,Kevin Yap,4,15,0%,60
+ORD-2739,09-11-26,South,Corporate Sales,Returning,Monitors,24-inch Monitor,Jason Lee,1,614.8,20%,491.84
+ORD-2740,22-12-26,North,Retail Store,Returning,Office Supplies,Pen Pack,Mei Tan,6,12,8%,66.24
+ORD-2741,13-08-26,West,Retail Store,New,Accessories,Laptop Stand,Priya Shah,3,36.1,0%,108.3
+ORD-2742,27-09-26,North,Retail Store,Returning,Accessories,Laptop Stand,Mei Tan,3,38.76,8%,106.98
+ORD-2743,30-01-26,North,Marketplace,New,Accessories,Laptop Stand,Mei Tan,2,38,10%,68.4
+ORD-2744,01-02-26,East,Online,Returning,Storage,External HDD 2TB,Nora Chen,3,332.8,8%,918.53
+ORD-2745,06-07-26,Central,Online,New,Storage,USB Drive 128GB,Kevin Yap,3,60,3%,174.6
+ORD-2746,21-01-26,North,Corporate Sales,Returning,Office Supplies,Desk Organizer,Aisha Lim,9,35,20%,252
+ORD-2747,28-11-26,West,Online,New,Accessories,Mouse Pad,Priya Shah,1,15.9,10%,14.31
+ORD-2748,06-08-26,North,Online,Returning,Storage,External HDD 2TB,Aisha Lim,1,326.4,3%,316.61
+ORD-2749,12-02-26,Central,Retail Store,New,Accessories,USB-C Hub,Hafiz Rahman,3,52.25,3%,152.05
+ORD-2750,04-10-26,West,Marketplace,Returning,Accessories,Wireless Mouse,Ben Ho,1,43.65,3%,42.34
+ORD-2751,21-02-26,Central,Marketplace,Returning,Office Supplies,Sticky Notes,Hafiz Rahman,4,8,20%,25.6
+ORD-2752,27-09-26,West,Marketplace,Returning,Monitors,Ultrawide Monitor,Ben Ho,1,1560,5%,1482
+ORD-2753,07-02-26,Central,Marketplace,Returning,Networking,Mesh Wi-Fi Set,Kevin Yap,6,750,8%,4140
+ORD-2754,20-02-26,South,Marketplace,New,Networking,Mesh Wi-Fi Set,Farah Ali,1,750,20%,600
+ORD-2755,06-01-26,Central,Retail Store,Returning,Accessories,Mouse Pad,Kevin Yap,6,14.25,3%,82.94
+ORD-2756,16-10-26,Central,Online,Returning,Accessories,Wireless Mouse,Hafiz Rahman,2,45,10%,81
+ORD-2757,08-02-26,North,Corporate Sales,New,Monitors,Ultrawide Monitor,Mei Tan,2,1455,5%,2764.5
+ORD-2758,03-11-26,North,Retail Store,Returning,Accessories,Laptop Stand,Aisha Lim,1,39.52,15%,33.59
+ORD-2759,13-09-26,North,Corporate Sales,Returning,Accessories,Laptop Stand,Daniel Wong,7,38,10%,239.4
+ORD-2760,12-09-26,North,Marketplace,New,Accessories,Mouse Pad,Daniel Wong,2,15.3,5%,29.07
+ORD-2761,03-12-26,East,Online,Returning,Monitors,Portable Monitor,Amir Hassan,1,742,5%,704.9
+ORD-2762,26-11-26,North,Online,Returning,Accessories,Wireless Mouse,Mei Tan,3,43.65,10%,117.86
+ORD-2763,22-02-26,North,Online,Returning,Monitors,Portable Monitor,Aisha Lim,1,728,5%,691.6
+ORD-2764,19-06-26,Central,Retail Store,New,Monitors,Portable Monitor,Chloe Lim,1,700,10%,630
+ORD-2765,21-02-26,South,Corporate Sales,Returning,Computers,All-in-One PC,Raj Kumar,1,3180,5%,3021
+ORD-2766,30-11-26,North,Retail Store,Returning,Office Supplies,Desk Organizer,Aisha Lim,1,35,3%,33.95
+ORD-2767,07-05-26,North,Retail Store,Returning,Monitors,Ultrawide Monitor,Mei Tan,1,1500,0%,1500
+ORD-2768,03-02-26,South,Online,New,Office Supplies,Desk Organizer,Farah Ali,3,35,5%,99.75
+ORD-2769,23-06-26,North,Online,Returning,Monitors,Ultrawide Monitor,Aisha Lim,2,1500,15%,2550
+ORD-2770,19-06-26,East,Retail Store,New,Networking,Network Switch,Grace Ng,2,180,5%,342
+ORD-2771,09-12-26,Central,Online,Returning,Computers,Laptop Air 13,Hafiz Rahman,1,2650,10%,2385
+ORD-2772,19-12-26,East,Online,Returning,Accessories,Mouse Pad,Nora Chen,1,15.3,10%,13.77
+ORD-2773,02-05-26,West,Retail Store,Returning,Accessories,Laptop Stand,Ben Ho,1,36.86,0%,36.86
+ORD-2774,14-09-26,South,Marketplace,Returning,Storage,USB Drive 128GB,Jason Lee,2,62.4,5%,118.56
+ORD-2775,10-06-26,Central,Corporate Sales,Returning,Networking,Ethernet Cable,Chloe Lim,5,20,5%,95
+ORD-2776,10-10-26,East,Retail Store,Returning,Monitors,27-inch Monitor,Nora Chen,1,850,5%,807.5
+ORD-2777,09-08-26,Central,Online,Returning,Storage,External HDD 2TB,Kevin Yap,1,320,8%,294.4
+ORD-2778,20-06-26,West,Corporate Sales,New,Monitors,Ultrawide Monitor,Sofia Tan,1,1455,3%,1411.35
+ORD-2779,25-12-26,East,Online,Returning,Accessories,USB-C Hub,Grace Ng,2,52.25,5%,99.28
+ORD-2780,10-05-26,West,Corporate Sales,Returning,Monitors,27-inch Monitor,Ben Ho,1,850,0%,850
+ORD-2781,14-04-26,Central,Retail Store,New,Office Supplies,Pen Pack,Kevin Yap,5,11.4,0%,57
+ORD-2782,04-11-26,North,Online,Returning,Monitors,Portable Monitor,Mei Tan,2,714,10%,1285.2
+ORD-2783,11-05-26,West,Marketplace,Returning,Monitors,Portable Monitor,Sofia Tan,4,679,8%,2498.72
+ORD-2784,12-04-26,East,Online,Returning,Computers,Laptop Air 13,Grace Ng,1,2425,15%,2061.25
+ORD-2785,29-05-26,North,Marketplace,New,Computers,Laptop Air 13,Aisha Lim,2,2375,3%,4607.5
+ORD-2786,09-04-26,South,Corporate Sales,New,Computers,Gaming Laptop,Jason Lee,1,4368,10%,3931.2
+ORD-2787,27-06-26,East,Online,Returning,Networking,Ethernet Cable,Grace Ng,3,20,5%,57
+ORD-2788,05-12-26,Central,Corporate Sales,Returning,Networking,Network Switch,Chloe Lim,3,180,5%,513
+ORD-2789,27-04-26,South,Online,Returning,Storage,USB Drive 128GB,Jason Lee,1,57,10%,51.3
+ORD-2790,14-12-26,South,Online,Returning,Storage,External HDD 2TB,Raj Kumar,1,320,8%,294.4
+ORD-2791,08-08-26,North,Online,New,Monitors,24-inch Monitor,Mei Tan,1,580,0%,580
+ORD-2792,09-03-26,South,Retail Store,Returning,Accessories,USB-C Hub,Farah Ali,2,58.3,10%,104.94
+ORD-2793,05-11-26,West,Retail Store,New,Office Supplies,Pen Pack,Sofia Tan,1,11.4,10%,10.26
+ORD-2794,31-01-26,Central,Marketplace,Returning,Monitors,Ultrawide Monitor,Hafiz Rahman,1,1590,0%,1590
+ORD-2795,26-09-26,North,Online,New,Accessories,Webcam,Mei Tan,1,76,8%,69.92
+ORD-2796,05-09-26,South,Marketplace,New,Office Supplies,Printer Paper,Jason Lee,3,18,8%,49.68
+ORD-2797,04-10-26,Central,Retail Store,Returning,Monitors,Ultrawide Monitor,Kevin Yap,1,1560,10%,1404
+ORD-2798,06-12-26,Central,Online,New,Monitors,Portable Monitor,Chloe Lim,3,700,8%,1932
+ORD-2799,28-05-26,Central,Online,New,Accessories,Webcam,Hafiz Rahman,2,81.6,8%,150.14
+ORD-2800,30-09-26,East,Corporate Sales,Returning,Monitors,27-inch Monitor,Nora Chen,2,901,20%,1441.6
+ORD-2801,03-02-26,North,Online,Returning,Networking,Wi-Fi Router,Daniel Wong,4,280,20%,896
+ORD-2802,30-06-26,West,Online,Returning,Networking,Wi-Fi Router,Ben Ho,5,296.8,15%,1261.4
+ORD-2803,02-04-26,Central,Marketplace,Returning,Computers,All-in-One PC,Hafiz Rahman,1,3000,3%,2910
+ORD-2804,29-10-26,West,Retail Store,New,Accessories,USB-C Hub,Priya Shah,4,57.2,0%,228.8
+ORD-2805,06-06-26,North,Marketplace,New,Accessories,Keyboard,Aisha Lim,4,67.6,10%,243.36
+ORD-2806,21-08-26,South,Marketplace,Returning,Storage,External SSD 1TB,Farah Ali,1,450,5%,427.5
+ORD-2807,29-06-26,Central,Online,Returning,Monitors,Ultrawide Monitor,Chloe Lim,1,1425,0%,1425
+ORD-2808,12-01-26,East,Online,Returning,Computers,All-in-One PC,Amir Hassan,1,3060,8%,2815.2
+ORD-2809,23-04-26,Central,Retail Store,Returning,Accessories,Webcam,Hafiz Rahman,2,81.6,3%,158.3
+ORD-2810,16-12-26,South,Online,Returning,Monitors,24-inch Monitor,Jason Lee,1,603.2,8%,554.94
+ORD-2811,26-02-26,East,Online,Returning,Storage,External HDD 2TB,Amir Hassan,3,320,0%,960
+ORD-2812,31-12-26,Central,Retail Store,New,Monitors,Ultrawide Monitor,Kevin Yap,1,1560,5%,1482
+ORD-2813,05-09-26,West,Online,Returning,Accessories,Keyboard,Priya Shah,2,61.75,0%,123.5
+ORD-2814,17-04-26,North,Corporate Sales,New,Computers,Laptop Pro 14,Mei Tan,1,3200,10%,2880
+ORD-2815,19-01-26,East,Marketplace,Returning,Accessories,Mouse Pad,Nora Chen,1,14.55,3%,14.11
+ORD-2816,12-10-26,West,Retail Store,Returning,Accessories,Laptop Stand,Priya Shah,5,38,5%,180.5
+ORD-2817,13-07-26,South,Online,Returning,Accessories,Laptop Stand,Farah Ali,3,38,0%,114
+ORD-2818,25-12-26,North,Marketplace,New,Office Supplies,Pen Pack,Mei Tan,2,12.72,8%,23.4
+ORD-2819,17-11-26,South,Corporate Sales,Returning,Monitors,Portable Monitor,Farah Ali,2,700,3%,1358
+ORD-2820,07-10-26,South,Online,Returning,Storage,Memory Card 256GB,Raj Kumar,1,90,3%,87.3
+ORD-2821,03-05-26,North,Online,New,Accessories,Wireless Mouse,Daniel Wong,4,45,15%,153
+ORD-2822,23-10-26,Central,Online,Returning,Monitors,Portable Monitor,Kevin Yap,2,700,5%,1330
+ORD-2823,23-03-26,North,Corporate Sales,New,Computers,Gaming Laptop,Daniel Wong,1,4368,10%,3931.2
+ORD-2824,01-03-26,North,Online,New,Accessories,Laptop Stand,Mei Tan,3,38,0%,114
+ORD-2825,21-01-26,North,Marketplace,New,Office Supplies,Pen Pack,Mei Tan,6,11.4,8%,62.93
+ORD-2826,27-12-26,Central,Online,Returning,Storage,External SSD 1TB,Hafiz Rahman,2,427.5,8%,786.6
+ORD-2827,15-03-26,West,Marketplace,Returning,Accessories,Webcam,Ben Ho,6,80,8%,441.6
+ORD-2828,29-09-26,Central,Online,Returning,Networking,Wi-Fi Router,Kevin Yap,3,285.6,15%,728.28
+ORD-2829,25-12-26,Central,Retail Store,Returning,Accessories,USB-C Hub,Chloe Lim,7,55,3%,373.45
+ORD-2830,22-03-26,East,Online,Returning,Storage,External HDD 2TB,Grace Ng,4,310.4,10%,1117.44
+ORD-2831,12-12-26,Central,Retail Store,Returning,Office Supplies,Sticky Notes,Kevin Yap,2,8.48,20%,13.57
+ORD-2832,01-12-26,South,Marketplace,Returning,Accessories,Wireless Mouse,Jason Lee,4,46.8,10%,168.48
+ORD-2833,21-03-26,Central,Retail Store,New,Storage,USB Drive 128GB,Hafiz Rahman,4,60,5%,228
+ORD-2834,31-08-26,South,Retail Store,Returning,Accessories,Webcam,Raj Kumar,3,83.2,5%,237.12
+ORD-2835,10-07-26,South,Retail Store,Returning,Accessories,Mouse Pad,Jason Lee,4,15,5%,57
+ORD-2836,13-12-26,East,Corporate Sales,Returning,Computers,Laptop Pro 14,Grace Ng,1,3200,5%,3040
+ORD-2837,19-07-26,Central,Online,New,Storage,Memory Card 256GB,Chloe Lim,4,85.5,8%,314.64
+ORD-2838,20-08-26,North,Online,Returning,Storage,Memory Card 256GB,Mei Tan,3,93.6,20%,224.64
+ORD-2839,19-10-26,East,Retail Store,Returning,Monitors,Portable Monitor,Grace Ng,2,700,5%,1330
+ORD-2840,20-05-26,Central,Online,New,Networking,Mesh Wi-Fi Set,Hafiz Rahman,1,750,5%,712.5
+ORD-2841,17-11-26,Central,Online,Returning,Monitors,24-inch Monitor,Chloe Lim,1,603.2,10%,542.88
+ORD-2842,11-04-26,North,Retail Store,Returning,Monitors,Portable Monitor,Mei Tan,1,665,0%,665
+ORD-2843,05-03-26,Central,Online,Returning,Monitors,24-inch Monitor,Kevin Yap,3,551,0%,1653
+ORD-2844,12-11-26,East,Corporate Sales,New,Networking,Mesh Wi-Fi Set,Grace Ng,5,712.5,5%,3384.38
+ORD-2845,20-07-26,East,Retail Store,Returning,Office Supplies,Notebook Set,Nora Chen,2,25.5,15%,43.35
+ORD-2846,31-03-26,East,Online,New,Accessories,Wireless Mouse,Amir Hassan,4,45.9,8%,168.91
+ORD-2847,28-02-26,West,Online,New,Networking,Ethernet Cable,Priya Shah,2,20.8,5%,39.52
+ORD-2848,15-03-26,Central,Corporate Sales,Returning,Computers,Gaming Laptop,Kevin Yap,1,3990,8%,3670.8
+ORD-2849,21-12-26,North,Retail Store,Returning,Storage,External SSD 1TB,Aisha Lim,1,427.5,15%,363.38
+ORD-2850,23-05-26,North,Online,Returning,Computers,Desktop Mini,Aisha Lim,1,1800,15%,1530
+ORD-2851,22-07-26,South,Retail Store,Returning,Computers,Desktop Mini,Raj Kumar,1,1800,0%,1800
+ORD-2852,05-10-26,North,Marketplace,Returning,Computers,Gaming Laptop,Mei Tan,1,4200,5%,3990
+ORD-2853,28-03-26,North,Retail Store,New,Accessories,Mouse Pad,Aisha Lim,2,15,0%,30
+ORD-2854,29-05-26,South,Retail Store,Returning,Computers,All-in-One PC,Raj Kumar,1,3000,3%,2910
+ORD-2855,27-11-26,North,Online,New,Office Supplies,Pen Pack,Mei Tan,2,12,5%,22.8
+ORD-2856,27-03-26,Central,Retail Store,New,Computers,Laptop Air 13,Chloe Lim,3,2500,15%,6375
+ORD-2857,25-12-26,East,Marketplace,Returning,Storage,Memory Card 256GB,Grace Ng,1,95.4,15%,81.09
+ORD-2858,24-09-26,South,Online,New,Storage,USB Drive 128GB,Raj Kumar,1,60,8%,55.2
+ORD-2859,12-09-26,North,Marketplace,New,Accessories,Webcam,Aisha Lim,2,81.6,8%,150.14
+ORD-2860,11-01-26,Central,Retail Store,Returning,Computers,All-in-One PC,Hafiz Rahman,1,2910,5%,2764.5
+ORD-2861,25-06-26,South,Online,Returning,Accessories,Webcam,Farah Ali,1,80,15%,68
+ORD-2862,19-02-26,South,Marketplace,Returning,Accessories,Laptop Stand,Jason Lee,1,38,3%,36.86
+ORD-2863,08-07-26,North,Retail Store,Returning,Office Supplies,Notebook Set,Daniel Wong,1,25,8%,23
+ORD-2864,14-12-26,Central,Retail Store,Returning,Office Supplies,Sticky Notes,Kevin Yap,2,7.76,3%,15.05
+ORD-2865,01-06-26,South,Retail Store,New,Storage,USB Drive 128GB,Farah Ali,1,60,10%,54
+ORD-2866,22-05-26,North,Online,New,Office Supplies,Sticky Notes,Mei Tan,1,7.6,5%,7.22
+ORD-2867,22-05-26,East,Online,Returning,Monitors,Portable Monitor,Grace Ng,2,742,15%,1261.4
+ORD-2868,19-11-26,Central,Marketplace,New,Office Supplies,Pen Pack,Hafiz Rahman,6,12,10%,64.8
+ORD-2869,29-04-26,South,Retail Store,Returning,Office Supplies,Notebook Set,Farah Ali,1,24.25,8%,22.31
+ORD-2870,19-06-26,North,Marketplace,Returning,Storage,USB Drive 128GB,Daniel Wong,1,60,3%,58.2
+ORD-2871,17-06-26,South,Online,Returning,Computers,All-in-One PC,Jason Lee,1,3000,20%,2400
+ORD-2872,15-08-26,East,Retail Store,Returning,Office Supplies,Printer Paper,Grace Ng,3,18.36,8%,50.67
+ORD-2873,17-02-26,West,Marketplace,New,Accessories,USB-C Hub,Priya Shah,4,58.3,8%,214.54
+ORD-2874,27-11-26,North,Online,Returning,Accessories,Webcam,Aisha Lim,6,84.8,8%,468.1
+ORD-2875,17-10-26,South,Marketplace,Returning,Office Supplies,Desk Organizer,Raj Kumar,2,35,10%,63
+ORD-2876,13-07-26,Central,Online,New,Accessories,Wireless Mouse,Hafiz Rahman,3,45,3%,130.95
+ORD-2877,04-11-26,West,Retail Store,Returning,Networking,Wi-Fi Router,Sofia Tan,7,280,5%,1862
+ORD-2878,01-11-26,West,Retail Store,Returning,Networking,Mesh Wi-Fi Set,Ben Ho,2,727.5,10%,1309.5
+ORD-2879,18-05-26,Central,Marketplace,Returning,Accessories,Laptop Stand,Kevin Yap,3,36.86,10%,99.52
+ORD-2880,25-07-26,North,Corporate Sales,Returning,Accessories,Mouse Pad,Mei Tan,4,15.3,10%,55.08
+ORD-2881,04-10-26,North,Online,Returning,Accessories,Webcam,Aisha Lim,5,80,20%,320
+ORD-2882,28-02-26,South,Online,Returning,Accessories,Wireless Mouse,Jason Lee,5,45.9,10%,206.55
+ORD-2883,02-09-26,South,Online,New,Accessories,USB-C Hub,Jason Lee,2,55,15%,93.5
+ORD-2884,17-10-26,East,Online,Returning,Networking,Wi-Fi Router,Grace Ng,4,280,5%,1064
+ORD-2885,08-06-26,North,Online,Returning,Storage,USB Drive 128GB,Aisha Lim,7,61.2,20%,342.72
+ORD-2886,21-02-26,Central,Retail Store,New,Storage,Memory Card 256GB,Chloe Lim,1,93.6,5%,88.92
+ORD-2887,26-05-26,Central,Online,New,Computers,All-in-One PC,Chloe Lim,1,2850,10%,2565
+ORD-2888,06-06-26,East,Marketplace,Returning,Computers,Gaming Laptop,Amir Hassan,1,4368,20%,3494.4
+ORD-2889,03-03-26,South,Online,New,Storage,Memory Card 256GB,Jason Lee,1,87.3,0%,87.3
+ORD-2890,11-06-26,West,Online,Returning,Office Supplies,Desk Organizer,Ben Ho,5,36.4,0%,182
+ORD-2891,02-12-26,North,Retail Store,New,Monitors,27-inch Monitor,Mei Tan,1,807.5,8%,742.9
+ORD-2892,30-06-26,Central,Marketplace,New,Accessories,Laptop Stand,Chloe Lim,1,40.28,15%,34.24
+ORD-2893,26-08-26,North,Online,Returning,Storage,Memory Card 256GB,Daniel Wong,2,95.4,8%,175.54
+ORD-2894,21-11-26,Central,Marketplace,Returning,Accessories,Webcam,Hafiz Rahman,6,80,8%,441.6
+ORD-2895,25-11-26,Central,Online,Returning,Office Supplies,Desk Organizer,Hafiz Rahman,1,37.1,8%,34.13
+ORD-2896,07-04-26,North,Marketplace,Returning,Networking,Wi-Fi Router,Aisha Lim,4,271.6,15%,923.44
+ORD-2897,25-10-26,Central,Online,Returning,Monitors,24-inch Monitor,Kevin Yap,1,614.8,5%,584.06
+ORD-2898,31-10-26,East,Corporate Sales,New,Computers,Gaming Laptop,Nora Chen,1,4452,5%,4229.4
+ORD-2899,20-09-26,North,Marketplace,Returning,Accessories,Webcam,Mei Tan,7,83.2,3%,564.93
+ORD-2900,12-06-26,South,Online,New,Accessories,Mouse Pad,Raj Kumar,5,15,5%,71.25
+ORD-2901,24-08-26,West,Retail Store,New,Computers,Desktop Mini,Ben Ho,1,1746,8%,1606.32
+ORD-2902,27-09-26,West,Online,New,Accessories,Keyboard,Priya Shah,1,63.05,5%,59.9
+ORD-2903,31-05-26,West,Online,Returning,Monitors,Portable Monitor,Ben Ho,2,665,10%,1197
+ORD-2904,13-03-26,Central,Marketplace,Returning,Accessories,Keyboard,Hafiz Rahman,1,66.3,8%,61
+ORD-2905,06-10-26,South,Online,Returning,Storage,External HDD 2TB,Jason Lee,2,320,0%,640
+ORD-2906,07-01-26,South,Retail Store,New,Computers,Laptop Pro 14,Farah Ali,1,3392,5%,3222.4
+ORD-2907,06-09-26,North,Marketplace,Returning,Accessories,Laptop Stand,Daniel Wong,2,38,15%,64.6
+ORD-2908,19-02-26,South,Retail Store,Returning,Accessories,Laptop Stand,Raj Kumar,2,40.28,3%,78.14
+ORD-2909,08-02-26,North,Marketplace,Returning,Accessories,USB-C Hub,Mei Tan,3,55,0%,165
+ORD-2910,06-09-26,North,Online,Returning,Computers,Laptop Pro 14,Aisha Lim,2,3392,8%,6241.28
+ORD-2911,04-03-26,North,Marketplace,New,Networking,Ethernet Cable,Mei Tan,5,20.8,20%,83.2
+ORD-2912,18-08-26,Central,Marketplace,Returning,Accessories,Laptop Stand,Chloe Lim,1,38,0%,38
+ORD-2913,25-11-26,South,Marketplace,Returning,Accessories,Laptop Stand,Raj Kumar,1,38,8%,34.96
+ORD-2914,07-05-26,Central,Online,New,Networking,Wi-Fi Router,Hafiz Rahman,2,280,10%,504
+ORD-2915,13-11-26,East,Online,New,Storage,USB Drive 128GB,Amir Hassan,1,61.2,20%,48.96
+ORD-2916,21-06-26,East,Marketplace,Returning,Accessories,Mouse Pad,Grace Ng,2,15,5%,28.5
+ORD-2917,18-05-26,South,Retail Store,New,Accessories,Mouse Pad,Jason Lee,2,14.55,15%,24.74
+ORD-2918,03-12-26,North,Retail Store,Returning,Networking,Ethernet Cable,Daniel Wong,2,20.8,8%,38.27
+ORD-2919,05-09-26,North,Online,New,Accessories,Webcam,Daniel Wong,2,80,0%,160
+ORD-2920,15-10-26,Central,Retail Store,New,Monitors,24-inch Monitor,Chloe Lim,1,614.8,10%,553.32
+ORD-2921,10-02-26,North,Retail Store,Returning,Office Supplies,Pen Pack,Mei Tan,3,12.48,10%,33.7
+ORD-2922,26-11-26,South,Online,Returning,Monitors,Ultrawide Monitor,Raj Kumar,4,1590,0%,6360
+ORD-2923,19-02-26,Central,Retail Store,New,Accessories,Mouse Pad,Chloe Lim,1,14.25,20%,11.4
+ORD-2924,16-10-26,West,Corporate Sales,Returning,Computers,Desktop Mini,Sofia Tan,2,1710,10%,3078
+ORD-2925,01-01-26,East,Online,Returning,Storage,Memory Card 256GB,Nora Chen,1,95.4,0%,95.4
+ORD-2926,17-01-26,East,Corporate Sales,Returning,Computers,Laptop Pro 14,Nora Chen,2,3328,0%,6656
+ORD-2927,25-06-26,West,Online,New,Storage,External HDD 2TB,Priya Shah,4,339.2,10%,1221.12
+ORD-2928,19-12-26,West,Corporate Sales,Returning,Monitors,Ultrawide Monitor,Sofia Tan,2,1500,15%,2550
+ORD-2929,28-12-26,Central,Retail Store,Returning,Computers,Laptop Pro 14,Kevin Yap,1,3040,10%,2736
+ORD-2930,22-07-26,North,Retail Store,Returning,Office Supplies,Pen Pack,Mei Tan,1,12.72,0%,12.72
+ORD-2931,22-05-26,East,Corporate Sales,Returning,Computers,Laptop Air 13,Grace Ng,1,2500,0%,2500
+ORD-2932,28-04-26,West,Online,New,Storage,USB Drive 128GB,Ben Ho,2,62.4,5%,118.56
+ORD-2933,20-12-26,East,Online,Returning,Accessories,USB-C Hub,Nora Chen,2,57.2,10%,102.96
+ORD-2934,05-01-26,South,Corporate Sales,New,Computers,All-in-One PC,Raj Kumar,1,2910,3%,2822.7
+ORD-2935,17-09-26,East,Marketplace,New,Accessories,USB-C Hub,Nora Chen,1,55,5%,52.25
+ORD-2936,23-07-26,South,Online,New,Networking,Mesh Wi-Fi Set,Raj Kumar,2,780,15%,1326
+ORD-2937,15-05-26,North,Online,New,Accessories,Webcam,Daniel Wong,3,80,3%,232.8
+ORD-2938,14-02-26,Central,Retail Store,Returning,Networking,Ethernet Cable,Hafiz Rahman,2,19,15%,32.3
+ORD-2939,02-02-26,North,Retail Store,New,Computers,Gaming Laptop,Mei Tan,1,3990,0%,3990
+ORD-2940,15-07-26,North,Online,Returning,Networking,Mesh Wi-Fi Set,Daniel Wong,3,750,20%,1800
+ORD-2941,12-06-26,North,Online,Returning,Networking,Ethernet Cable,Aisha Lim,3,19,8%,52.44
+ORD-2942,27-03-26,West,Corporate Sales,Returning,Computers,Gaming Laptop,Sofia Tan,4,3990,5%,15162
+ORD-2943,15-11-26,South,Online,Returning,Computers,Laptop Pro 14,Raj Kumar,1,3104,5%,2948.8
+ORD-2944,24-05-26,West,Retail Store,New,Office Supplies,Printer Paper,Ben Ho,2,18,3%,34.92
+ORD-2945,14-02-26,East,Online,New,Accessories,Mouse Pad,Nora Chen,5,15,8%,69
+ORD-2946,01-06-26,East,Marketplace,Returning,Computers,Desktop Mini,Amir Hassan,3,1872,15%,4773.6
+ORD-2947,31-12-26,Central,Marketplace,Returning,Computers,All-in-One PC,Kevin Yap,1,3180,15%,2703
+ORD-2948,15-04-26,Central,Corporate Sales,Returning,Storage,USB Drive 128GB,Chloe Lim,2,57,20%,91.2
+ORD-2949,10-11-26,East,Retail Store,New,Accessories,Keyboard,Amir Hassan,5,66.3,15%,281.78
+ORD-2950,24-01-26,South,Corporate Sales,Returning,Computers,Laptop Pro 14,Farah Ali,1,3200,10%,2880
+ORD-2951,20-11-26,West,Online,New,Monitors,27-inch Monitor,Ben Ho,4,807.5,10%,2907
+ORD-2952,21-11-26,Central,Corporate Sales,New,Storage,Memory Card 256GB,Chloe Lim,7,90,3%,611.1
+ORD-2953,01-06-26,Central,Retail Store,New,Computers,All-in-One PC,Chloe Lim,1,3000,15%,2550
+ORD-2954,17-10-26,East,Retail Store,Returning,Accessories,USB-C Hub,Amir Hassan,2,57.2,10%,102.96
+ORD-2955,27-11-26,North,Online,New,Office Supplies,Desk Organizer,Mei Tan,1,35,15%,29.75
+ORD-2956,06-11-26,South,Online,Returning,Accessories,Webcam,Farah Ali,1,83.2,20%,66.56
+ORD-2957,23-03-26,West,Marketplace,Returning,Networking,Mesh Wi-Fi Set,Sofia Tan,1,750,10%,675
+ORD-2958,18-08-26,Central,Retail Store,Returning,Accessories,Wireless Mouse,Hafiz Rahman,1,45,0%,45
+ORD-2959,16-12-26,Central,Online,Returning,Monitors,24-inch Monitor,Chloe Lim,2,614.8,8%,1131.23
+ORD-2960,04-10-26,Central,Corporate Sales,Returning,Computers,Desktop Mini,Kevin Yap,2,1710,5%,3249
+ORD-2961,28-09-26,Central,Retail Store,Returning,Office Supplies,Notebook Set,Hafiz Rahman,1,24.25,20%,19.4
+ORD-2962,17-03-26,North,Online,Returning,Accessories,Webcam,Mei Tan,3,84.8,0%,254.4
+ORD-2963,20-10-26,West,Corporate Sales,Returning,Networking,Wi-Fi Router,Sofia Tan,2,291.2,10%,524.16
+ORD-2964,16-10-26,Central,Online,Returning,Storage,Memory Card 256GB,Kevin Yap,2,90,10%,162
+ORD-2965,11-03-26,Central,Online,Returning,Monitors,24-inch Monitor,Chloe Lim,1,551,3%,534.47
+ORD-2966,23-09-26,East,Corporate Sales,Returning,Networking,Wi-Fi Router,Amir Hassan,4,266,5%,1010.8
+ORD-2967,25-03-26,North,Marketplace,Returning,Accessories,Wireless Mouse,Aisha Lim,3,46.8,10%,126.36
+ORD-2968,25-08-26,South,Online,Returning,Computers,Gaming Laptop,Jason Lee,1,3990,5%,3790.5
+ORD-2969,14-05-26,East,Online,Returning,Networking,Ethernet Cable,Nora Chen,1,20,0%,20
+ORD-2970,29-11-26,South,Online,New,Monitors,24-inch Monitor,Jason Lee,1,580,0%,580
+ORD-2971,09-07-26,Central,Online,Returning,Storage,External SSD 1TB,Hafiz Rahman,3,450,3%,1309.5
+ORD-2972,08-07-26,North,Online,New,Computers,Laptop Pro 14,Mei Tan,1,3040,0%,3040
+ORD-2973,03-02-26,South,Corporate Sales,Returning,Storage,Memory Card 256GB,Raj Kumar,6,90,10%,486
+ORD-2974,30-09-26,East,Online,New,Accessories,Wireless Mouse,Amir Hassan,1,45.9,0%,45.9
+ORD-2975,14-12-26,South,Marketplace,Returning,Office Supplies,Sticky Notes,Farah Ali,5,8.32,3%,40.35
+ORD-2976,11-04-26,South,Corporate Sales,Returning,Computers,Laptop Pro 14,Raj Kumar,3,3392,5%,9667.2
+ORD-2977,19-02-26,South,Retail Store,Returning,Computers,Desktop Mini,Raj Kumar,1,1800,15%,1530
+ORD-2978,26-10-26,East,Online,Returning,Accessories,Laptop Stand,Amir Hassan,2,38,10%,68.4
+ORD-2979,14-10-26,West,Retail Store,New,Accessories,Wireless Mouse,Priya Shah,2,42.75,0%,85.5
+ORD-2980,12-06-26,South,Online,Returning,Monitors,27-inch Monitor,Raj Kumar,2,901,0%,1802
+ORD-2981,10-07-26,Central,Retail Store,Returning,Office Supplies,Desk Organizer,Hafiz Rahman,5,33.95,5%,161.26
+ORD-2982,22-09-26,North,Online,Returning,Computers,Gaming Laptop,Mei Tan,4,4368,15%,14851.2
+ORD-2983,27-07-26,South,Online,Returning,Accessories,Wireless Mouse,Raj Kumar,3,47.7,5%,135.95
+ORD-2984,31-03-26,North,Marketplace,New,Accessories,Mouse Pad,Aisha Lim,2,15.6,10%,28.08
+ORD-2985,07-08-26,Central,Retail Store,Returning,Monitors,24-inch Monitor,Hafiz Rahman,3,603.2,8%,1664.83
+ORD-2986,30-07-26,East,Retail Store,Returning,Accessories,Mouse Pad,Amir Hassan,4,15.3,10%,55.08
+ORD-2987,26-01-26,North,Retail Store,Returning,Office Supplies,Printer Paper,Aisha Lim,3,18,10%,48.6
+ORD-2988,15-08-26,East,Online,New,Accessories,Mouse Pad,Amir Hassan,2,15.3,0%,30.6
+ORD-2989,29-07-26,East,Corporate Sales,New,Computers,Laptop Pro 14,Amir Hassan,1,3040,10%,2736
+ORD-2990,06-03-26,East,Marketplace,Returning,Accessories,Mouse Pad,Nora Chen,1,15,10%,13.5
+ORD-2991,05-12-26,East,Online,New,Monitors,Ultrawide Monitor,Amir Hassan,1,1590,3%,1542.3
+ORD-2992,06-02-26,North,Online,Returning,Monitors,24-inch Monitor,Daniel Wong,1,580,5%,551
+ORD-2993,02-07-26,South,Marketplace,Returning,Networking,Wi-Fi Router,Raj Kumar,3,280,15%,714
+ORD-2994,06-01-26,West,Marketplace,Returning,Office Supplies,Notebook Set,Sofia Tan,8,24.25,15%,164.9
+ORD-2995,09-09-26,East,Online,Returning,Accessories,Wireless Mouse,Nora Chen,2,47.7,15%,81.09
+ORD-2996,26-12-26,Central,Retail Store,New,Office Supplies,Notebook Set,Hafiz Rahman,4,25.5,20%,81.6
+ORD-2997,07-08-26,North,Marketplace,New,Office Supplies,Printer Paper,Aisha Lim,5,18,15%,76.5
+ORD-2998,09-03-26,Central,Retail Store,New,Monitors,27-inch Monitor,Hafiz Rahman,2,807.5,8%,1485.8
+ORD-2999,06-04-26,Central,Retail Store,Returning,Networking,Ethernet Cable,Kevin Yap,4,19.4,3%,75.27
+ORD-3000,15-03-26,West,Marketplace,Returning,Monitors,24-inch Monitor,Ben Ho,3,580,0%,1740
