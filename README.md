@@ -30,7 +30,7 @@ The dashboard brings these questions together in one interactive reporting view.
 
 ## 🖼️ Dashboard Preview
 
-![Sales dashboard preview](dashboard.png)
+![Sales dashboard preview](Dashboard.png)
 
 ## 📈 Dashboard Features
 
