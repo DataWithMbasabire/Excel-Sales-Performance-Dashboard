@@ -82,14 +82,12 @@ The dashboard brings these questions together in one interactive reporting view.
 
 ## 🚀 How to Explore the Dashboard
 
-1. Download [`Excel_Sales_Performance_Dashboard.xlsx`](Excel_Sales_Performance_Dashboard.xlsx) from this repository.
+1. Download [**Sales_Performance_Dashboard.xlsx**) from this repository.
 2. Open the workbook in **Microsoft Excel**.
 3. Start with the `README` and `Dashboard_Plan` worksheets.
 4. Review `Sales_Data` and `Supporting_Pivots` to understand the reporting structure.
 5. Open `Sales_Dashboard` to explore the final report.
 6. Use the slicers and timeline controls to filter the analysis.
-
-> **Tip:** Download and open the workbook in desktop Excel for the intended interactive experience. GitHub's file preview does not provide the full dashboard functionality.
 
 ## 💡 What This Project Demonstrates
 
